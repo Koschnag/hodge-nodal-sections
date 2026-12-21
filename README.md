@@ -28,12 +28,22 @@ For the first row, replacing single binary factors by triples preserves the span
 
 For $t=5/3$, the invariant primitive $(2,2)$ line lies outside the 1170 directions. Its rationality and algebraicity remain unresolved here. The following results narrow the search.
 
+For a proposed integral surface $S$ of degree $d$, specialize at 5 and intersect with the 27 planes cut out together by $y_i^3=3x_i^3$ for $i=0,1,2$ on the Fermat fiber, in two blocks of three coordinates. Write $T$ for their union. The intersection includes multiplicities and any excess terms.
+
+$$
+D_5(S) = 2\deg(S_5\cdot T)-9d .
+$$
+
+[Supplement J](papers/fermat-five.md) detects nonzero projection by $D_5(S)\ne0$. In particular **any surface of odd degree would suffice**. For $d\le10^{15}$, [Supplement K](papers/five-period.md) derives $\|P[S]\|^2=19D_5(S)^2/1944$ using 5-adic congruences and a height bound. Both degree-12 controls have intersection 54 and give zero. No surface with nonzero signal is established.
+
+* [The marked conic component](papers/conic-sign.md) has a sign obstruction on a quotient of degree at most 328 over the displayed parameter. Whether the square root exists there remains open.
+* [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. A span stable under all permutations of four coordinates is ruled out for smooth nonzero members of the pencil.
 * [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. No positive example is known here. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
 * [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
 * [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
 * [The mixed trace calculation](papers/mixed-completion.md) now includes the quartic numerator and accounts for singular pivots and triple poles. It excludes one class of rational sections over fields with the specified pole orders.
 
-The current priority is a special-fiber cycle with positive projected square on $X$ or $X^3$. A positive symmetric test $J$ on $X^2$ would already settle rationality. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
+The current priority is to isolate the marked component and evaluate its one special-fiber intersection, or construct an odd-degree cycle. Four linear intersections test cycles on the cube. A positive symmetric test $J$ on $X^2$ would already settle rationality. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
 
 ## Which nodes carry the class?
 
@@ -56,6 +66,10 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [G · Two Frobenius operators](papers/frobenius-obstruction.md) | Restriction on all algebraic correspondence actions at coefficient 10 | [Python](checks/frobenius_obstruction.py), [Lean](checks/TwoPrimes.lean) |
 | [H · From powers to a projector](papers/tensor-reduction.md) | Stabilizer of an algebraic tensor and an explicit contraction | [Python](checks/tensor_reduction.py) |
 | [I · Odd powers and descent](papers/odd-tensors.md) | Five finite-field trace pairs, inertia at 19, descent and a direct test on the cube | [Python](checks/odd_tensors.py) |
+| [J · One intersection in characteristic five](papers/fermat-five.md) | Surface and cube tests, two degree-12 controls | [Python](checks/fermat_five.py) |
+| [K · A bounded-degree norm formula](papers/five-period.md) | Period congruences and height proof | [Python](checks/five_period.py), [PARI/GP](checks/five_period.gp), [Lean](checks/FiveBounds.lean) |
+| [L · Sign of the marked conic](papers/conic-sign.md) | Arithmetic symmetry obstruction and quotient bound | [Python](checks/conic_sign.py) |
+| [M · Four permuted coordinates](papers/four-symmetry.md) | Exclusion for a stable six-dimensional span of cubics | [Python](checks/four_symmetry.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -106,9 +120,10 @@ python3 checks/Hodge_X10_Pruefung.py --alle-bloecke
 lean checks/Patterns.lean
 lean checks/Residual.lean
 lean checks/TwoPrimes.lean
+lean checks/FiveBounds.lean
 ```
 
-[TwoPrimes.lean](checks/TwoPrimes.lean) verifies residue enumerations and integer identities from Supplement G with Std. [Residual.lean](checks/Residual.lean) checks six integer recovery identities and the degree calculation in Supplement A. The four statements in Patterns.lean cover the six sorted exponent patterns, the sum of their multinomial weights, an integer inequality for fourfolds and the degree calculation. The file prints their axiom dependencies. The enumeration uses kernel reduction. The inequality uses `omega`. The bridge from these finite computations to cohomology, the cycle constructions and the Hodge-theoretic arguments remain mathematical proofs in prose.
+[FiveBounds.lean](checks/FiveBounds.lean) verifies the integer deductions from the period congruences and the height bound. [TwoPrimes.lean](checks/TwoPrimes.lean) verifies residue enumerations and integer identities from Supplement G with Std. [Residual.lean](checks/Residual.lean) checks six integer recovery identities and the degree calculation in Supplement A. The four statements in Patterns.lean cover the six sorted exponent patterns, the sum of their multinomial weights, an integer inequality for fourfolds and the degree calculation. The file prints their axiom dependencies. The enumeration uses kernel reduction. The inequality uses `omega`. The bridge from these finite computations to cohomology, the cycle constructions and the Hodge-theoretic arguments remain mathematical proofs in prose.
 
 ## Prior work and scope
 

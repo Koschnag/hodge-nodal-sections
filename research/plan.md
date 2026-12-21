@@ -16,12 +16,16 @@
 | Determine allowed endomorphisms | [Supplement G](../papers/frobenius-obstruction.md) | Point counts, both splitting types and power stability. The skew action vanishes for every algebraic correspondence at coefficient 10. |
 | Reduce tensors on powers | [Supplement H](../papers/tensor-reduction.md) | An algebraic tensor breaking special orthogonal symmetry gives a rank-one projector. The three-case generator table uses the volume input. |
 | Test odd powers and fields of definition | [Supplement I](../papers/odd-tensors.md) | Projected classes descend to $\mathbf Q(\sqrt{19})$. A nonzero projected algebraic class on the cube suffices even over $\mathbf C$. A positive example is still missing. |
+| Detect surface and cube projections | [Supplement J](../papers/fermat-five.md) | One fixed intersection for a surface and four for the cube. Both degree-12 controls vanish. |
+| Compute a projected norm | [Supplement K](../papers/five-period.md) | The precision $5^{60}$ and degree bound $10^{15}$ give an exact formula for the stated integral surfaces. Algebraic liftability is still open. |
+| Select the marked conic component | [Supplement L](../papers/conic-sign.md) | The 576 chart images give a quotient of degree at most 328. The global square class is unknown. |
+| Seek an odd-degree witness | [Supplement M](../papers/four-symmetry.md) | A rank-six Gram solution would suffice. Spans stable under a full four-coordinate permutation group are excluded. |
 
 ## Next research questions in order
 
-1. **Direct test on the cube.** Seek a codimension-six cycle $Z$ on $X_{5/3}^3$ with $\deg(Z\cdot(P^{\otimes3})_*Z)>0$. Verify all excess and boundary contributions. Supplement I reduces such a witness to an algebraic vector on the original fourfold. A cycle extending over the smooth pencil faces the monodromy obstruction since $\mathrm{SO}_5$ has no cubic invariants. For larger odd powers, check the field of definition or the four-slot alternations.
-2. **Special fiber.** On $X_{5/3}$ look for a correspondence $C$ for which $A=PCP$ has $J(A)=5\operatorname{tr}(A^2)-\operatorname{tr}(A)^2>0$. Check cycle support, both intersection degrees and every projector in the construction. Supplement G proves rationality if the test succeeds. A representative supported over a proper closed subset of the second factor would suffice for algebraicity. Seek a geometric incidence confined to this parameter. A class extending flatly over the open pencil has the monodromy obstruction of Supplement C.
-3. **Direct surface route.** For the [marked conic surface](../archive/continuation/notes/Gradintervall.md), justify component selection and compute the self-intersection of the projected cycle, including contributions on the boundary. A positive value would give a nonzero invariant Hodge vector by Hodge–Riemann. A degree bound, numerical period or one local intersection is insufficient.
+1. **Marked conic surface.** On the quotient in [L](../papers/conic-sign.md) compute the minimal polynomial of the marked component over $\mathbf Q(d^6+d^{-6})$, using the orbit coefficients to separate components if needed. Determine the square class of $\omega^2$ in that field. An odd valuation proves the projected class zero. If the obstruction disappears, specialize the selected surface at 5 with its multiplicities and compute $\deg(S_5\cdot T)$, including any excess. Degree parity or a nonzero $D_5$ would suffice. The unconstrained orbit sum always vanishes. By K, §7 a reduction consisting of prime-field planes and their diagonal sixth-root translates would also give zero.
+2. **Odd degree.** Look for a surface of odd degree or an integral cycle with odd middle multidegree on the cube. A rank-six Gram representation of $F_{10}$ would give degree 27. Retain the cyclic and smaller stabilizer cases from the [archived Gram search](../archive/continuation/notes/Kubikflaechen-Fermatkontrolle-und-Isolation.md). Use the exclusion of full four-coordinate symmetry to prune candidates. Check equality of all 462 sextic coefficients before accepting a representation.
+3. **Incidences on powers.** For a codimension-six cycle on $X_{5/3}^3$ use the four special-fiber intersections of J. A positive projected square is equivalent to at least one nonzero entry. On $X_{5/3}^2$, seek $J(PCP)>0$ as in G. A representative supported over a proper closed subset of the second factor would suffice for algebraicity. A cycle extending over the smooth pencil faces the monodromy obstruction in C.
 4. **Higher powers and auxiliary equations.** Apply the infinitesimal action in Supplement H before attempting to interpret a large algebraic tensor. A zero result places that tensor in the full special orthogonal invariants. For the twist equations, record pole orders in the actual coefficient field. Repeating the degree-three noncube search with all $d$-pole orders 3 or 6 is ruled out by F. A higher-degree chart or a genuinely different field would require fresh analysis.
 5. **Universal problem.** Work backwards from condition 3 of Supplement B. Find a construction of a nodal divisor and a lifting homology class from Hodge data alone. Audit every use of algebraic bundles, supports, inverses of Lefschetz maps and extension from a family. A proof for one parameter, all sextics, or all hypersurfaces would still need a valid reduction covering arbitrary varieties.
 
@@ -44,9 +48,11 @@ OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
 lean checks/Patterns.lean
 lean checks/Residual.lean
 lean checks/TwoPrimes.lean
+lean checks/FiveBounds.lean
+gp -q -f checks/five_period.gp
 ```
 
-The second command requires PARI/GP. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The three main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
+The second command requires PARI/GP. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The four main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
 
 | Tool | Appropriate use here | Limit |
 | --- | --- | --- |

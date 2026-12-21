@@ -52,7 +52,8 @@ def main():
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
-                 "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors"):
+                 "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors",
+                 "fermat_five", "five_period", "conic_sign", "four_symmetry"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")
@@ -63,7 +64,7 @@ def main():
     if args.archive:
         archive()
     if args.lean:
-        for name in ("Patterns.lean", "Residual.lean", "TwoPrimes.lean"):
+        for name in ("Patterns.lean", "Residual.lean", "TwoPrimes.lean", "FiveBounds.lean"):
             output = run("lean", name, cwd=HERE)
             if "sorryAx" in output or "declaration uses 'sorry'" in output:
                 raise ArithmeticError("Incomplete Lean proof")
