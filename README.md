@@ -5,11 +5,13 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
-## Next construction target on the marked sextic
+## An explicit three-form on the marked sextic at the center
 
-[Rational primitives and controls](research/rational-primitive.md) · [Limits of supporting divisors and coordinate pencils](research/pencil-screen.md) · [Next run](research/next-run.md)
+[Central primitive and moving residue](research/sextic-primitive.md) · [A finite test for a nodal divisor](research/nodal-pole-bound.md) · [Rational primitives](research/rational-primitive.md) · [Next run](research/next-run.md)
 
-The next test asks for a rational three-form whose derivative represents the marked class on an affine chart. Fixing a candidate pole divisor and degree bounds gives linear equations. On the mixed curve we have a degree-36 starting divisor at the center, assembled from 18 quadrics, and 2,882 section coordinates in a symmetry-restricted search. A moving solution and a general existence argument are both missing. A separate calculation gives a rational primitive on affine quadrics in all even dimensions after removing a tangent section.
+At the coefficient-ten fiber a polynomial vector gives a primitive on the complement of a quadric in an affine chart. Combining 18 terms gives the full marked class up to scale. The calculation matches all 1,751 middle moments and all 30 coordinates of a separate residue reconstruction. Along the mixed curve we obtain the target top form, with no known moving primitive.
+
+A bounded Čech argument gives a proposed finite criterion for vanishing on the complement of a **specified nodal divisor**. For a degree-36 nodal section of a sextic fourfold the homogeneous test uses 15 polynomials of degree 104. Four small examples on a quadric fourfold test both outcomes. The reducible central product is handled separately. Finding the supporting divisor remains open.
 
 ## Moving 729 planes to first order
 

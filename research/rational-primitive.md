@@ -68,7 +68,9 @@ Each factor is the product of the three quadrics $p_1+\omega^b p_2+\omega^{-b}p_
 
 The mixed family and $Q_0$ are preserved by product-one cube roots separately in each triple and simultaneous permutations of the triples' indices. As a first search use the invariant degree-36 sections. Phase invariance means the exponents within each triple have a common residue modulo three. Simultaneous permutations then permute three ordered pairs of exponents. Counting these orbits gives 5,291 invariant degree-36 polynomials and 2,409 invariant degree-30 polynomials. Quotient by multiples of the invariant sextic, using exactness of finite group invariants. This gives **2,882** invariant section coordinates before projectivizing, out of 424,766 in the full linear system. This restriction is optional and is imposed on the denominator, with no symmetry assumption on affine numerators.
 
-## 5. Next run and stopping rule
+## 5. Original plan and stopping rule
+
+**Update.** The [central certificate and moving residue](sextic-primitive.md) address the first two steps. The [projective pole bound](nodal-pole-bound.md) gives a finite test for specified nodal sections. The [current search](next-run.md) begins with a coupled moving divisor.
 
 1. Recover a top-form representative $f_s\Omega_s$ of the marked line over the function field of the mixed curve, up to verified nonzero scale. Fix a chart with smooth infinity at the center. Compare against the known periods and the horizontal equations. Do not use the algebraicity of a class on nearby fibers as input.
 2. Run the quadric and holomorphic-form controls. For $Q_0$ first calibrate the pole order and a numerator bound at the center. Use sparse reduction modulo the affine equation. Preserve kernels of choices. The section count in §4 is not an estimate of the size of the numerator system.

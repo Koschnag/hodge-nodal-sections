@@ -2,14 +2,14 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — find a rational primitive on the mixed curve
+## Current priority — find a coupled moving support
 
-[Polynomial identity and positive controls](rational-primitive.md) · [Specialization and pencil exclusions](pencil-screen.md) · [Universal existence problem](detection-in-families.md)
+[Central primitive and moving target](sextic-primitive.md) · [Nodal pole bound](nodal-pole-bound.md) · [Specialization and pencil exclusions](pencil-screen.md) · [Universal problem](detection-in-families.md)
 
-1. Work with the full marked line on the mixed curve $(h,b,w)=(1+s,s,0)$. Recover the affine top form by residue reduction, independently checking the marked moments and transport. Keep the invariant projection separate.
-2. Run the exact quadric controls. Calibrate the numerator and pole bounds at $s=0$ on the degree-36 product of 18 quadrics. The search is linear for a fixed denominator. If a candidate fails, check whether the failure is a degree cutoff, a bad representative or an obstruction to the given support before increasing the search.
-3. Vary the support as one divisor. Start with the 2,882 invariant section coordinates. Retain the kernel when solving the first variation. A positive certificate requires an exact identity over the function field or a finite extension, with a nonzero denominator. Do not equate finite jets with a moving solution.
-4. For the general theorem, seek a way to find the poles from a rational Hodge class without a supplied algebraic support. Require a second example with the known support withheld. Even success on the whole mixed curve would leave this step open.
+1. Use the corrected numerator $\widetilde P_s$ of the full marked line on $(h,b,w)=(1+s,s,0)$. Its specialization is the 18-term numerator $P_*$. The rational affine primitive at zero has explicit degree bounds. Keep it as a positive control.
+2. Seek a single section $Q_s$ of degree 36 specializing to the product $Q_0$, allowing ramification. The [2,882 invariant coordinates](rational-primitive.md#4-a-starting-denominator-of-degree-36) are an optional first restriction. Investigate singular loci of candidate smoothings before building a large matrix. An ample smooth section cannot carry this primitive class.
+3. For a generic nodal candidate use [equation (4)](nodal-pole-bound.md#3-one-homogeneous-linear-system-on-a-hypersurface). Work modulo syzygies and project to symmetry blocks only when equivariance is verified. For a non-nodal candidate a solution still suffices, but a failed bounded test gives no exclusion. The product at zero is non-nodal. Even if the generic fiber is nodal, the linear-system solutions can have poles in the base parameter, so failure of a regular lift at zero is insufficient.
+4. Require an exact generic-fiber certificate with nonzero denominator. Initial jets, period transport and the known central support alone cannot establish one. A solution on this curve would leave open the existence of suitable supports for general rational Hodge classes.
 
 ## Independent route — break the symmetry on the double contacts
 
