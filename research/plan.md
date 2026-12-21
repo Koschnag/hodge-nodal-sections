@@ -33,17 +33,20 @@
 | Find moving line components | [Supplement X](../papers/split-lines.md) | 729 nonics contributing 334611 in total from the selected planes. Y determines the residual sum without computing the global grouping. |
 | Test all curves of lines | [Supplement Y](../papers/line-exclusion.md) | Every curve of lines gives zero after projection. The residual sum in X is exactly $-334611$ and the total vanishes on each horizontal component. |
 | Decide the sign for the marked conic | [Supplement Z](../papers/conic-exclusion.md) | Four exact rank tests force an odd symmetry and zero projection. Other conic components have not been exhausted. |
+| Cover the dihedral chart | [Supplement AA](../papers/dihedral-exclusion.md) | All ten partitions fail a joint determinant test. A valuation argument controls reduction. Cyclic spans remain open. |
+| Minimize a split representative | [Supplement AB](../papers/split-minimum.md) | An integral third of the earlier class on 135 planes, optimal among plane sums. The reduced minimizers do not lift as embedded schemes along the curve. |
+| Test reduced complete intersections | [Supplement AC](../papers/split-incidence.md) | Under the stated degree and Hodge conditions the remaining plane unions would be three-cubic intersections with projected multiplicity 1 up to sign. |
 
 ## Next run
 
-The [four-hour construction plan](next-run.md) prioritizes a degree-27 witness directly on the target. It includes a two-branch dihedral reduction, an original-coordinate verifier and a fallback using mixed complete intersections at the split fiber. The preflight checks pass. Both construction tasks are open.
+The [construction log and next search](next-run.md) starts with the remaining degree-27 configurations in AC. Enforce the full incidence counts, all first derivatives and then the scheme and flatness conditions. A second route is to construct a semi-regular pair with the class from AB, allowing an ambient correction. A direct cubic representation on the target outside AA is also open.
 
 ## Longer-term research questions
 
 1. **Seek a different cycle for U.** The line construction is exhausted by Y. The marked conic component of L is also excluded by Z. Try a different component or higher-degree curves. For a relative construction, find a horizontal family whose full specialization at the split fiber pairs nontrivially with the graph sum. Include the degree of the incidence map, all residual curves and their scheme multiplicities. Use the explicit three-parameter locus of W to test whether a proposed cycle can deform with the marked class. Algebraicity at the single target fiber would also be useful even if the representative does not deform.
 2. **Algebraize a representative.** The exact period identities are now accounted for in T. The remaining step is to realize a nonzero projection by an algebraic cycle. For a formal approach, seek actual compatible perfect complexes of bounded presentation or a flat subscheme with a specified Hilbert polynomial. Verify their cycle classes. The continuous group statements do not produce those objects. With the four large orbits fixed, up to 107 monomial planes cannot repair the contact obstruction of O. For unramified lifting the exclusion covers every reduced choice of monomial planes.
 3. **Other conic surfaces.** Separate the remaining intrinsic conic components from the orbit treated in Z. A starting test is to bound both degrees of the plane image in Z from below by independent ranks, using the full bounds for the union. Subtract the resulting lower bounds from the compact intersection numbers before searching further. For variants with different symmetry, check the sign action and generic multiplicity afresh. A candidate needs a nonzero projection on an individual surface.
-4. **Odd degree.** Look for a surface of odd degree or an integral cycle with odd middle multidegree on the cube. A rank-six Gram representation of $F_{10}$ would give degree 27. Retain the cyclic and smaller stabilizer cases from the [archived Gram search](../archive/continuation/notes/Kubikflaechen-Fermatkontrolle-und-Isolation.md). Use the exclusions of M and Q to prune candidates, checking the integral model before applying Q. Check equality of all 462 sextic coefficients before accepting a representation.
+4. **Odd degree.** Look for a surface of odd degree or an integral cycle with odd middle multidegree on the cube. A rank-six Gram representation of $F_{10}$ would give degree 27. Retain the cyclic and smaller stabilizer cases from the [archived Gram search](../archive/continuation/notes/Kubikflaechen-Fermatkontrolle-und-Isolation.md). Use the exclusions of M, Q and AA to prune candidates, checking the integral model before applying Q. Check equality of all 462 sextic coefficients before accepting a representation.
 5. **Incidences on powers.** For a codimension-six cycle on $X_{5/3}^3$ use the four special-fiber intersections of J. A positive projected square is equivalent to at least one nonzero entry. On $X_{5/3}^2$, seek $J(PCP)>0$ as in G. A representative supported over a proper closed subset of the second factor would suffice for algebraicity. A cycle extending over the smooth pencil faces the monodromy obstruction in C.
 6. **Higher powers and auxiliary equations.** Apply the infinitesimal action in Supplement H before attempting to interpret a large algebraic tensor. A zero result places that tensor in the full special orthogonal invariants. For the twist equations, record pole orders in the actual coefficient field. Repeating the degree-three noncube search with all $d$-pole orders 3 or 6 is ruled out by F. A higher-degree chart or a genuinely different field would require fresh analysis.
 7. **Universal problem.** Work backwards from condition 3 of Supplement B. Find a construction of a nodal divisor and a lifting homology class from Hodge data alone. Audit every use of algebraic bundles, supports, inverses of Lefschetz maps and extension from a family. A proof for one parameter, all sextics, or all hypersurfaces would still need a valid reduction covering arbitrary varieties.
@@ -59,11 +62,11 @@ The [four-hour construction plan](next-run.md) prioritizes a degree-27 witness d
 
 ## Tools and checks
 
-The [replay driver](../checks/replay.py) covers the new exact Python calculations by default. From the repository root, with the dependencies in [requirements.txt](../requirements.txt), run
+The [replay driver](../checks/replay.py) includes AB and AC by default. AA uses the `--dihedral` option. From the repository root, with the dependencies in [requirements.txt](../requirements.txt), run
 
 ```sh
 python3 -B checks/replay.py
-OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family --conic
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family --conic --dihedral
 lean checks/Patterns.lean
 lean checks/Residual.lean
 lean checks/TwoPrimes.lean
@@ -71,7 +74,7 @@ lean checks/FiveBounds.lean
 gp -q -f checks/five_period.gp
 ```
 
-The second command requires PARI/GP, a C17 compiler named `cc` and the GMP development library for W. The option `--conic` for Z also needs C++17 and the FLINT 3 development library. The option `--family` selects the full polynomial certificate. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with an OpenMP compiler. The optional floating-point exploration in Q runs separately and does not count as a proof. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The four main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
+The second command requires Singular for AA, PARI/GP, a C17 compiler named `cc` and the GMP development library for W. The option `--conic` for Z also needs C++17 and the FLINT 3 development library. The option `--family` selects the full polynomial certificate. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with an OpenMP compiler. The optional floating-point exploration in Q runs separately and does not count as a proof. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The four main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
 
 | Tool | Appropriate use here | Limit |
 | --- | --- | --- |

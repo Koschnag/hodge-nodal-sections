@@ -7,7 +7,7 @@ These research notes give a construction when suitable algebraic representatives
 
 ## Current results
 
-[Next constructive run](research/next-run.md) · [Research plan and proof standards](research/plan.md) · [Recovered calculations](archive/continuation/README.md) · [Reproduction driver](checks/replay.py)
+[Construction results and next search](research/next-run.md) · [Research plan and proof standards](research/plan.md) · [Recovered calculations](archive/continuation/README.md) · [Reproduction driver](checks/replay.py)
 
 Let $X$ be a smooth complex hypersurface of dimension $2p$ and degree $d$, with $p,d\ge2$. Suppose a subspace $W$ has a basis consisting of $r$ primitive projections of middle-dimensional complete intersection cycles contained in $X$, taken in its ambient projective space. [Supplement A](papers/residual.md) gives a sufficient bound on the degree $m$ of one section with at worst ordinary double points, primitive Gysin image $W$ and defect exactly $r$.
 
@@ -36,6 +36,8 @@ $$
 
 * At $u=1$ the coefficient of $M$ is $-10$. [R](papers/horizontal.md) constructs a horizontal functional with nonzero value on the $M^2$ residue. The calculation checks 589 reduction identities and 13 derivative identities as polynomials. The fixed part theorem and a rank calculation give Betti rationality.
 * At $u=3i$ the equation splits. [S](papers/split-transport.md) identifies the flat class with the primitive part of a sum of 405 graph planes by all 31 invariant middle pairings. Principle B then gives absolute Hodge transport. The integral class including the ambient part has degree 405 and square 45927. Its invariant primitive projection at $1$ has square $41553/8$.
+* [AB](papers/split-minimum.md) gives an explicit sum of **135 planes** on this split fiber representing one third of the 405-plane class in cohomology. The draft proves saturation with the ambient class and minimality among integral plane sums on this primitive line. The proof classifies all 1296 planes on the split fiber. The reduced minimizing unions have an embedded deformation obstruction.
+* [AC](papers/split-incidence.md) narrows the search for mixed classes among reduced unions of planes that are complete intersections of equation degrees at most three. For nonzero projection and a class staying Hodge along the curve, only three cubics and projected multiplicity one up to sign remain possible.
 * [T](papers/formal-lift.md) deduces exact period vanishing at five, formal lifts in continuous Chow and rational continuous K-theory, and a restriction on surfaces of **all degrees**. The continuous groups still leave the algebraization problem.
 * [U](papers/total-space.md) gives an explicit surface cycle on a fivefold. A three-dimensional cycle meeting it with nonzero intersection number would suffice. [V](papers/hodge-germ.md) determines the cube-root invariant Hodge germ and the tangent rank 423 on the full 426-dimensional slice.
 * [W](papers/three-parameters.md) gives an explicit three-parameter family filling the **full marked Hodge germ** of the transported class. In the 426-dimensional transverse slice this germ is smooth of dimension three in the proposed proof. A polynomial kernel, a rank-29 calculation and flatness replace the earlier finite Taylor test.
@@ -59,7 +61,7 @@ For every integral surface cycle the projected specialization must equal $n(7a-6
 The [405 planes](papers/plane-candidate.md#3-an-effective-odd-degree-candidate-passing-the-two-tests) on the characteristic-five Fermat fiber give $D_5=729$. The class passes the [finite period tests](papers/pair-periods.md) through $5^{60}$. The [reduced union cannot lift as an embedded scheme](papers/plane-candidate.md#4-a-geometric-obstruction-for-the-reduced-representative) to the target, even after replacing its 81 monomial planes by any other 81 distinct monomial planes while keeping the four large orbits. This is compatible with the formal class lifts in T.
 
 * For the [marked conic component](papers/conic-sign.md), [Z](papers/conic-exclusion.md) rules out four possible equation spaces by full ranks at the marked branch. An odd symmetry then forces zero projection and settles the nonsquare test in L. Other conic families remain open.
-* [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. Full four-coordinate symmetry is ruled out for smooth nonzero members of the pencil. At coefficient 10, [a separate lifting test](papers/cubic-reduction.md) excludes integral representations reducing to the span of six independent coordinate cubes after a linear change.
+* [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. Full four-coordinate symmetry is ruled out for smooth nonzero members of the pencil. [AA](papers/dihedral-exclusion.md) rules out a span stable under the dihedral group on five coordinates at coefficient ten, with cyclic symmetry alone still open. At coefficient 10, [a separate lifting test](papers/cubic-reduction.md) excludes integral representations reducing to the span of six independent coordinate cubes after a linear change.
 * [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. No positive example is known here. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
 * [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
 * [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
@@ -105,6 +107,9 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [X · Limits of moving lines](papers/split-lines.md) | Dual nonics, local components and selected intersection contributions | [Line and weight tests](checks/split_lines.py) |
 | [Y · Exclusion of lines](papers/line-exclusion.md) | Repeated marks, vanishing on the target and cancellation in X | [Repeated marks](checks/line_exclusion.py), [ordered chart](archive/continuation/exhibits/Fano-Globalkurve.gp) |
 | [Z · The marked conic component](papers/conic-exclusion.md) | Odd stabilizer, nonsquare and vanishing for the marked surface | [Actions and bounds](checks/conic_sign.py), [four ranks](checks/conic_rank.cpp) |
+| [AA · Dihedral cubic obstruction](papers/dihedral-exclusion.md) | Weighted boundary and determinant obstruction on all ten axis partitions | [Driver](checks/dihedral_exclusion.py), [finite extensions](checks/dihedral_pair.gp) |
+| [AB · An optimal plane sum](papers/split-minimum.md) | 135 planes, saturation, signed orbit table and embedded obstruction | [Planes and intersections](checks/split_minimum.py) |
+| [AC · Incidence constraints](papers/split-incidence.md) | Reduced plane complete intersections in a restricted degree range | [Enumeration](checks/split_incidence.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -125,7 +130,7 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X and the repeated marks of Y. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB and AC. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py
