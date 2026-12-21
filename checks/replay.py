@@ -72,7 +72,8 @@ def main():
                  "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors",
                  "fermat_five", "five_period", "conic_sign", "four_symmetry", "plane_periods",
                  "pair_periods", "central_guard", "plane_contacts", "critical_periods",
-                 "horizontal", "split_planes", "hodge_germ", "split_lines", "line_exclusion"):
+                 "horizontal", "split_planes", "hodge_germ", "split_lines", "line_exclusion",
+                 "gram_witness", "dihedral_start", "split_preflight"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")

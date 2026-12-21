@@ -34,7 +34,11 @@
 | Test all curves of lines | [Supplement Y](../papers/line-exclusion.md) | Every curve of lines gives zero after projection. The residual sum in X is exactly $-334611$ and the total vanishes on each horizontal component. |
 | Decide the sign for the marked conic | [Supplement Z](../papers/conic-exclusion.md) | Four exact rank tests force an odd symmetry and zero projection. Other conic components have not been exhausted. |
 
-## Next research questions in order
+## Next run
+
+The [four-hour construction plan](next-run.md) prioritizes a degree-27 witness directly on the target. It includes a two-branch dihedral reduction, an original-coordinate verifier and a fallback using mixed complete intersections at the split fiber. The preflight checks pass. Both construction tasks are open.
+
+## Longer-term research questions
 
 1. **Seek a different cycle for U.** The line construction is exhausted by Y. The marked conic component of L is also excluded by Z. Try a different component or higher-degree curves. For a relative construction, find a horizontal family whose full specialization at the split fiber pairs nontrivially with the graph sum. Include the degree of the incidence map, all residual curves and their scheme multiplicities. Use the explicit three-parameter locus of W to test whether a proposed cycle can deform with the marked class. Algebraicity at the single target fiber would also be useful even if the representative does not deform.
 2. **Algebraize a representative.** The exact period identities are now accounted for in T. The remaining step is to realize a nonzero projection by an algebraic cycle. For a formal approach, seek actual compatible perfect complexes of bounded presentation or a flat subscheme with a specified Hilbert polynomial. Verify their cycle classes. The continuous group statements do not produce those objects. With the four large orbits fixed, up to 107 monomial planes cannot repair the contact obstruction of O. For unramified lifting the exclusion covers every reduced choice of monomial planes.

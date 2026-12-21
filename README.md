@@ -7,7 +7,7 @@ These research notes give a construction when suitable algebraic representatives
 
 ## Current results
 
-[Research plan and proof standards](research/plan.md) · [Recovered calculations](archive/continuation/README.md) · [Reproduction driver](checks/replay.py)
+[Next constructive run](research/next-run.md) · [Research plan and proof standards](research/plan.md) · [Recovered calculations](archive/continuation/README.md) · [Reproduction driver](checks/replay.py)
 
 Let $X$ be a smooth complex hypersurface of dimension $2p$ and degree $d$, with $p,d\ge2$. Suppose a subspace $W$ has a basis consisting of $r$ primitive projections of middle-dimensional complete intersection cycles contained in $X$, taken in its ambient projective space. [Supplement A](papers/residual.md) gives a sufficient bound on the degree $m$ of one section with at worst ordinary double points, primitive Gysin image $W$ and defect exactly $r$.
 
