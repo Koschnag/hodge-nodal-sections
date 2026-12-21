@@ -5,13 +5,21 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## A lower bound for the full class and an arithmetic test for candidates
+
+[Explicit separator and critical schemes](research/nodal-separator.md) · [Finite period data and two conjugate surfaces](research/ci-descent.md) · [Separator check](checks/nodal_separator.py) · [Projection checks](checks/ci_projection.py) · [Trace check](checks/ci_trace.py) · [Elimination](checks/coordinate_section.py)
+
+The proposed separator takes the value **105/4** on the full nodal functional and zero on every term of either remaining hypothetical triple. Hence any expression for the full class by projective complete intersections needs **at least four terms**. Whether such an expression exists is open. The argument does not require the absolute Hodge conjecture or the numerical self-intersection of the nodal class.
+
+A separate calculation recovers one primitive class from two conjugate surfaces. Using the earlier integral normalization, a putative rank-six cubic solution would have one of six possible absolute projection indices and at least 144 distinct cubic spaces in its diagonal orbit. The arithmetic filter is a necessary test only.
+
 ## Reconstructing sums of classes
 
 [Two inverse calculations and literature comparison](research/sum-recovery.md) · [Three complete intersections on the Dwork fourfold](research/three-summands.md) · [Orbit checks](checks/nodal_sums.py) · [Fermat checks](checks/fermat_sum.py) · [Degree tests](checks/three_summands.py)
 
 On the coefficient-ten fourfold the 180 signed translates of the nodal class span 136 directions. Within this finite set we obtain sharp lengths **12** for the invariant average and **18** for the marked endpoint up to scale. This uses the earlier nodal construction. A separate Fermat example reconstructs three complete intersections from the summed periods. Its middle rank 297 proves minimality among projective complete intersections.
 
-For the full nodal class, only two of 220 degree patterns survive our necessary tests for three complete intersections. Both require a common cubic of the form $q\ell$. For the diagonal average 27 patterns remain. We have no such decomposition for either of these Dwork targets.
+Of 220 degree patterns, the preliminary tests leave two for the full nodal class and 27 for the diagonal average. The separator above rules out the last two for the full class. The 27 averaged patterns still require further tests.
 
 ## Recovering a complete intersection and testing first-order motion
 

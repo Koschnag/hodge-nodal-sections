@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — test the common hyperplane
+## Current priority — find cycles contributing to the invariant direction
+
+[Three terms excluded for the full class](nodal-separator.md) · [Arithmetic search and descent](ci-descent.md)
+
+1. The full class is separated from both three-term cases. For a longer sum evaluate the separator on every term. At least one must give a nonzero result. A family consisting entirely of the adapted cubic splittings in the previous search misses the full target at every length.
+2. For the diagonal average the 27 three-term patterns remain open. On the fixed fourfold record the trace against $M^2$ of each candidate determinant. At least one summand must contribute. For an actual three-cubic space check the invariant scalar and diagonal stabilizer tests under the hypotheses of the descent note. Always verify all coefficients of the original equation and the full moment table separately.
+3. For each degree type use the finite image of the period map to eliminate the splitting coefficients, starting with restricted charts of small size. Test the method on conjugate pairs from family U before trying classes outside the moving span. Avoid descent of a normalized de Rham line without checking its Betti scale.
+4. Work toward algebraic supports beyond projective complete intersections. The finite-image argument fixes the variety and degree types. It provides no general spanning theorem and no existence proof for a first support from an arbitrary rational Hodge class.
+
+## Earlier plan to test the common hyperplane
 
 [Three-summand constraints](three-summands.md) · [Positive controls and literature comparison](sum-recovery.md)
 

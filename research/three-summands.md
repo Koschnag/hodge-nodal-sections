@@ -11,7 +11,7 @@ $$
 
 We use the full primitive functional $\lambda$ of the nodal section and its diagonal average $\lambda_0$ as specified in [the moment table](jet-tests.md#2-recovering-a-low-degree-supporting-equation-from-a-full-class). All exclusions below concern linear combinations of **projective complete intersections** in $X$, with arbitrary complex coefficients. The numerical conclusions can be read as tests on these functionals. Their interpretation as particular geometric classes uses the earlier nodal argument.
 
-**Result of this test.** Both targets need at least three such summands if they have any representation. For the full target we find only two possible degree patterns for a triple. Furthermore all three period ideals would contain the **same** cubic $q\ell$ for a nonzero linear form $\ell$. This imposes an explicit critical scheme condition in §5. For the average we leave 27 patterns after two necessary tests. Existence in the remaining patterns is open.
+**Result of this test.** Both targets need at least three such summands if they have any representation. For the full target we find only two possible degree patterns for a triple. Furthermore all three period ideals would contain the **same** cubic $q\ell$ for a nonzero linear form $\ell$. This imposes an explicit critical scheme condition in §5. For the average we leave 27 patterns after two necessary tests. The [subsequent determinant argument](nodal-separator.md) excludes both remaining full-class patterns. The averaged cases are open.
 
 ## 1. A pairing bound that permits cancellations
 
@@ -120,7 +120,7 @@ $$
 
 with cubics $b_j$ and $(\deg f,\deg g)=(2,4)$. Here $a$ may depend on the summand. All coordinate changes preserve the ideal together with $D$. Hence the five forms on the right define a complete intersection of points disjoint from $V(D)$, of length 243 or 216 respectively. Its ideal contains all first derivatives of the modified sextic. The singular scheme must contain this scheme **with multiplicity**. No assertion about that many distinct nodes follows.
 
-This reduces the search to one common hyperplane and restricted critical schemes. Finding a singular member alone would be insufficient. One must still verify the splittings and the sum of the three functionals.
+At this stage the search reduces to one common hyperplane and restricted critical schemes. Finding a singular member alone would be insufficient. One must still verify the splittings and the sum of the three functionals.
 
 ## 6. The average and a quintic obstruction
 
