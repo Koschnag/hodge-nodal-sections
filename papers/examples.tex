@@ -1,0 +1,272 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[top=24mm,bottom=23mm,left=24mm,right=24mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\hypersetup{pdftitle={Was ein Knotenschnitt nachweist},pdfsubject={Rationale Hodge-Vermutung und Dwork-Sextik},pdfauthor={Nodal Sections Research}}
+\pagestyle{plain}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{ink}{HTML}{182D40}
+\definecolor{sea}{HTML}{006C65}
+\definecolor{faint}{HTML}{EDF5F3}
+\definecolor{dim}{HTML}{486174}
+\definecolor{teal}{HTML}{00665F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\Hdg}{\operatorname{Hdg}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\PD}{\operatorname{PD}}
+\newcommand{\Dd}{\widetilde D}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\de}{\delta(D)}
+\newcommand{\rx}{r_X(D)}
+\newcommand{\X}{X_{10}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\sffamily\large\bfseries\color{sea}#1}\par\nopagebreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{ink}#1}\,}
+\newcommand{\pagehead}[2]{\clearpage\noindent{\sffamily\bfseries\small\color{sea}#1}\par\vspace{2pt}{\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\vspace{5pt}}
+\newcommand{\panel}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\vspace{2pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.2}
+\renewcommand{\baselinestretch}{1.055}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{sea}\small RATIONALE HODGE-VERMUTUNG \quad / \quad FORSCHUNGSNOTIZ \quad / \quad UNBEGUTACHTET}\par
+\vspace{5pt}
+{\sffamily\bfseries\fontsize{26}{29}\selectfont Was ein Knotenschnitt nachweist\par}
+{\large\color{dim}Ein Rangkriterium und zwei Familien auf der Dwork-Sextik}\par
+\vspace{5pt}
+\panel{\lead{Ergebnis.} Auf derselben glatten vierdimensionalen Varietät gibt es zwei Familien von Divisoren gleichen Grades mit je 864 gewöhnlichen Doppelpunkten und demselben topologischen Defekt. Eine Familie erkennt eine primitive rationale Hodge-Klasse mit Selbstschnitt 96. Die andere erkennt keine primitive Klasse. Die gesuchte diagonalinvariante primitive Komponente bleibt in beiden Fällen null.}
+\sub{Die Frage hinter dem Beispiel}
+Die rationale Hodge-Vermutung fragt, ob für jede glatte komplexe projektive Varietät jede rationale Klasse vom Typ $(p,p)$ eine rationale Linearkombination von Klassen algebraischer Untervarietäten der Kodimension $p$ ist [1]. Ein allgemeiner Beweis steht aus.
+Ein Ansatz von Thomas und Saito untersucht, was beim Einschränken solcher Klassen auf singuläre Hyperebenenschnitte erhalten bleibt [2,3]. Hier wird die Zielgröße als Rang einer Abbildung von einer Auflösung zurück in die Ausgangsvarietät gefasst.
+
+\sub{Der Vergleich in Zahlen}
+Es sei $\X=\{\sum_{i=0}^5 x_i^6=10\prod_{i=0}^5 x_i\}\subset\PP^5$ und $h$ die Hyperplanenklasse. In dieser Notiz bezeichnet $D$ einen Divisor. Für eine Fläche $Z$ bezeichnet $e$ die diagonalinvariante primitive Projektion auf Seite 7. Der Projektwert $D_{\rm proj}(Z)=6^4\cdot6!\int_{\X}(e[Z])^2$ ist nach Hodge-Riemann genau dann positiv, wenn $e[Z]\ne 0$.
+\begin{center}
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+\sffamily\bfseries Größe & \sffamily\bfseries Durch $T$ & \sffamily\bfseries Durch $S$ \\
+\midrule
+Flächentyp in $\PP^5$ & $(3,3,6)$ & $(2,3,4)$ \\
+Divisorklasse auf $\X$ & $7h$ & $7h$ \\
+Gewöhnliche Doppelpunkte & 864 & 864 \\
+Vierte Bettizahl $b_4(D)$ & 2 & 2 \\
+Defekt $\delta(D)$ & 1 & 1 \\
+\textbf{Rang im primitiven Teil von $\X$} & \textbf{0} & \textbf{1} \\
+Rang im diagonalinvarianten primitiven Teil & 0 & 0 \\
+\bottomrule
+\end{tabular*}
+\end{center}
+\lead{Reichweite.} Die Zahlen gelten jeweils für allgemeine Mitglieder der angegebenen linearen Systeme. Das Argument liefert ihre Existenz. Es benennt keine zwei konkreten Polynome vom Grad sieben. Die Fläche $S$ ist explizit gegeben. In der untersuchten Gruppe besitzt sie nur die triviale Symmetrie. Ihre Klasse ist trotzdem die einer symmetrischen Fläche.
+\par
+{\small\color{dim}Seiten 2 bis 5 entwickeln das Kriterium und die offene Existenzfrage. Seiten 6 bis 8 enthalten den Beweis für $\X$. Seite 9 beschreibt Kontrollen, Quellen und den Prüfstatus.}
+
+\pagehead{01 \quad DER ALLGEMEINE ANSATZ}{Wie viel vom Defekt auf $X$ ankommt}
+Sei $X$ glatt, zusammenhängend und projektiv über $\C$, $\dim X=2p$ mit $p\ge2$. Alle Kohomologiegruppen seien rational. Für eine sehr ample Klasse $h$ liefert der harte Lefschetz-Satz die orthogonale Zerlegung
+\[
+ H^{2p}(X)= U\oplus P,\qquad U=hH^{2p-2}(X),\qquad P=\ker(h\cup -).
+\]
+Setze $d_X=\dim_{\Q}(P\cap H^{p,p}(X))$. Die Rationalität ist entscheidend. Eine komplexe Gerade vom Typ $(p,p)$ muss keinen nichttrivialen rationalen Vektor enthalten.
+
+Sei $D\in|mh|$ ein Divisor mit höchstens gewöhnlichen Doppelpunkten. Schreibe $t$ für deren Anzahl, $f:\Dd\to X$ für die Auflösung durch Aufblasen der Knoten mit anschließender Inklusion. Setze
+\[
+ \de=b_{2p}(D)-b_{2p-2}(X),\qquad
+ \rx=\rk\!\left(H^{2p-2}(\Dd)\xrightarrow{f_*} H^{2p}(X)\xrightarrow{\pr_P}P\right).
+\]
+\panel{\lead{Lemma.} Es gilt $0\le \rx\le\min\{\de,d_X\}$ und $\de\le t$. Der Rang ist zugleich der Rang von $f^*|_P$. Das Bild der projizierten Gysin-Abbildung besteht aus rationalen Hodge-Klassen.}
+\sub{Beweis über die beiden Scharen der Ausnahmequadriken}
+Die Ausnahmemengen $E_i$ sind glatte Quadriken der Dimension $2p-2$. In der Mitte ist $H^{2p-2}(E_i)$ zweidimensional vom Typ $(p-1,p-1)$. Die Potenz $h_i^{p-1}$ der jeweiligen Hyperplanenklasse spannt eine Gerade auf. Betrachte
+\[
+ R:H^{2p-2}(\Dd)\longrightarrow
+ \bigoplus_{i=1}^{t} H^{2p-2}(E_i)/\Q h_i^{p-1}.
+\]
+Die lange exakte Folge der Auflösung folgt aus der relativen Kohomologie der Paare $(\Dd,\bigcup E_i)$ und $(D,\operatorname{Sing}D)$. Weil die Quadriken keine ungerade Kohomologie haben, injiziert $H^j(D)$ für $j=2p-2,2p$ in $H^j(\Dd)$, jeweils mit Bild gleich dem Kern der Einschränkung auf die $E_i$.
+
+Es ist $H^{2p-2}(D)=H^{2p-2}(X)$ per Einschränkung. Das folgt aus schwachem Lefschetz, auch direkt aus der Affinität von $X\setminus D$ und Dualität. Wegen $[E_i]|_{E_i}=-h_i$ ergänzen die $[E_i]^{p-1}$ das Bild von $f^*$ zum Kern von $R$. Die $[E_i]^p$ treffen ganz $\bigoplus_i H^{2p}(E_i)\cong\Q^t$. Poincaré-Dualität auf $\Dd$ gibt damit
+\[
+ \rk R=b_{2p-2}(\Dd)-b_{2p-2}(X)-t=b_{2p}(D)-b_{2p-2}(X).
+\]
+Der Vorschub der Ausnahmeklassen ist null. Ferner gilt $f_*f^*a=mh\,a$. Deshalb faktorisiert $\pr_P f_*$ durch $\im R$. Diese Hodge-Struktur hat nur Typ $(p-1,p-1)$, den der Vorschub um $(1,1)$ erhöht. Die Ranggleichheit folgt aus Adjunktion und der nicht ausgearteten Paarung auf $P$. \hfill$\square$
+
+\panel{\lead{Für die Anwendung.} Die beiden Scharen auf einer Ausnahmequadrik ergeben lokal nur eine mögliche zusätzliche Richtung nach Abzug der Hyperplanenpotenz. Ob diese Richtung global realisiert wird, entscheidet $R$. Ob sie nach Vorschub auf $X$ erhalten bleibt, entscheidet eine zweite Abbildung.}
+
+\pagehead{02 \quad KONSTRUKTION}{Ein Schnitt für mehrere Richtungen}
+\lead{Satz.} Es sei $a_X$ die Dimension des Raums, den die primitiven Projektionen algebraischer Klassen der Kodimension $p$ aufspannen. Für jedes hinreichend große $m$ gibt es ein $D\in|mh|$ mit höchstens Knoten und
+\[
+              \rx=\de=a_X,\qquad \#\operatorname{Sing}D=O(m^p).
+\]
+Die Konstante hängt von der Wahl der Träger ab. Der Satz setzt keine Gleichheit $a_X=d_X$ voraus.
+
+\sub{1. Glatte Träger zugleich wählen}
+Wähle endlich viele $p$-dimensionale Zyklen mit aufspannenden Projektionen. Der Glättungsschritt nach Kleiman [2, §4] erlaubt es, sie bis auf rationale Faktoren und Vielfache von $h^p$ durch glatte Träger zu ersetzen. Für die Gleichzeitigkeit ist die Konstruktion wichtig. Eine Auflösung der Strukturgarbe eines irreduziblen Trägers durch Summen von Geradenbündeln $\cO(-k)$ mit letztem lokal freiem Kern liefert nach positivem Verdrehen ein global erzeugtes Bündel $B$ vom Rang $b\ge p$. Sein $c_p$ ist modulo $\Q h^p$ ein von null verschiedenes Vielfaches der Trägerklasse. Das folgt aus $\mathrm{ch}_j(\cO_Z)=0$ für $j<p$ und $\mathrm{ch}_p(\cO_Z)=[Z]$.
+
+Der Rangabfall von $b-p+1$ allgemeinen Schnitten von $B$ stellt $c_p(B)$ dar. Die erste Rangstufe hat Kodimension $p$, die nächste $2(p+1)>2p$. Die Auswertung der Schnitte ist in jeder Faser surjektiv. Für unabhängige Wahlen gilt das auch für die gemeinsame Auswertung in den verschiedenen Bündeln. Transversalität zu den Rangschichten folgt durch generische Glattheit. So treffen sich zwei Träger transversal in endlich vielen Punkten, drei treffen sich nie. Aus ihren Zusammenhangskomponenten wähle $r=a_X$ Stück $Z_i$ mit unabhängigen Projektionen. Für $r=0$ genügt ein glatter Schnitt.
+
+\sub{2. Die Singularitäten kontrollieren}
+Blase die $Z_i$ nacheinander unter Verwendung der strikten Transformierten auf. Lokal an einem Kreuzungspunkt haben die beiden Ideale unabhängige Koordinatenblöcke $(u)$ und $(v)$ von je $p$ Variablen. Dort ist die Modifikation das Produkt der beiden Aufblasungen. Das Produktideal ist das Durchschnittsideal. Sind $\mathcal I_{Z_i}(a_i)$ global erzeugt, so ist auf der Modifikation $\pi:\widehat X\to X$ die Klasse $m\pi^*h-\sum E_i$ für $m\ge1+\sum a_i$ sehr ampel. In der Tat ist $\widehat X$ der gemeinsame Graphabschluss der von den Idealen gegebenen Abbildungen. Die Produkt-Einbettung mit $X$ und die Segre-Einbettung liefern die Behauptung.
+
+Ein allgemeiner Schnitt durch die Vereinigung ist außerhalb glatt. Entlang eines einzelnen $Z_i$ sind seine normalen Ableitungen ein allgemeiner, punktweise erzeugter Schnitt von $N^*_{Z_i/X}(m)$ abseits der Kreuzungen. Eine einfache Nullstelle ergibt einen invertierbaren gemischten Hesseblock und damit einen Knoten. An jedem Kreuzungspunkt ist der quadratische Term $u^{\mathsf T}Av$ mit allgemeiner invertierbarer Matrix $A$. Die Normalableitung hat auf jedem der beiden Träger auch dort eine einfache Nullstelle. Somit gilt
+\[
+ t=\sum_i\int_{Z_i} c_p\bigl(N^*_{Z_i/X}(m)\bigr)-\sum_{i<j}\#(Z_i\cap Z_j).
+\]
+
+\pagehead{03 \quad ÄQUIVALENZ}{Wo der allgemeine Beweis offenbleibt}
+\sub{3. Der Defekt der Konstruktion ist genau $r$}
+Die Auflösung $\Dd$ von Seite 2 und der glatte strikte Transformierte $\widehat D\subset\widehat X$ sind birational über $D$. Der Rückzug $H^{2p}(D)\to H^{2p}(\widehat D)$ ist injektiv. Für $\Dd$ wurde dies auf Seite 2 gezeigt. Auf einer gemeinsamen glatten Auflösung bleibt es so, denn der Rückzug zwischen glatten projektiven Modellen vom Grad eins ist injektiv. Daher ist $H_{2p}(\widehat D)\to H_{2p}(D)$ surjektiv.
+
+Per Dualität und schwachem Lefschetz wird $H_{2p}(\widehat D)$ durch Einschränkung von $H^{2p-2}(\widehat X)$ erzeugt. Nach der Aufblasungsformel kommen diese Klassen entweder von $X$ oder sind über den $Z_i$ unterstützt. Nach Vorschub nach $D$ liefern die ersten höchstens $b_{2p-2}(X)$ Dimensionen. Die übrigen liegen im Bild von $H_{2p}(\bigcup Z_i)$, das von den $r$ Fundamentalzyklen erzeugt wird. Also $\de\le r$. Die $[Z_i]$ liegen in $H_{2p}(D)$ und haben nach Vorschub nach $X$ unabhängige primitive Projektionen. Dual zur Injektion auf Seite 2 surjiziert $H_{2p}(\Dd)$ auf $H_{2p}(D)$. Das gibt $r\le\rx\le\de\le r$. \hfill$\square$
+
+\panel{\lead{Äquivalenz.} Die rationale Hodge-Vermutung für alle glatten komplexen projektiven Varietäten ist äquivalent zur folgenden Aussage. Für jedes polarisierte $X^{2p}$ wie auf Seite 2 gibt es ein $m>0$ und ein $D\in|mh|$ mit höchstens gewöhnlichen Doppelpunkten, für das $\rx=d_X$ gilt.}
+\sub{Die Rückrichtung ohne Annahme der Hodge-Vermutung}
+Die Hinrichtung folgt aus Seite 3 und $a_X=d_X$ unter der Vermutung. Für die Rückrichtung induziere nach der Dimension $n$ und darin nach der Kodimension $q$. Der Fall $q=0$ ist klar. Für $2q>n$ reduziert harter Lefschetz auf kleinere Kodimension. Im mittleren Grad genügt nach Lefschetz-Zerlegung der primitive Teil. Der Flächenfall ist Lefschetz $(1,1)$.
+
+Für $n=2p\ge4$ ergibt die Ranggleichheit, dass alle primitiven Hodge-Klassen im Bild von $\pr_P f_*$ liegen. Wegen $f_*f^*a=mh\,a$ liegt auch $U$ im Bild von $f_*$. Jede gesuchte Klasse hat damit ein Urbild unter $f_*$ vom Typ $(p-1,p-1)$, denn reine polarisierbare rationale Hodge-Strukturen sind halbeinfach. Auf $\Dd$ greift die Dimensionsinduktion. Vorschub erhält Algebraizität.
+
+Für $2q<n$ wähle ein Lefschetz-Büschel mit glatter Basis $B$ und $\pi:\widehat X=\Bl_B X\to X$. Auf jeder glatten Faser $H$ ist $\alpha|_H$ algebraisch. Abzählbar viele Paare von Hilbertpolynomen und Nennern genügen für Differenzen effektiver Zyklen. Da die Klasse in flachen Familien lokal konstant ist und es über $\C$ überabzählbar viele glatte Fasern gibt, dominiert eine passende Komponente der relativen Hilberträume die Büschelgerade. Eine Multisektion, Abschluss und Division durch Grad und Nenner liefern einen rationalen Zyklus auf $\widehat X$ mit Einschränkung $\alpha|_H$ auf allgemeinem $H$.
+
+Seine Klasse zerfällt als $\pi^*\beta+j_*q_B^*\eta$ mit Ausnahmeinklusion $j$ und Projektion $q_B$ nach $B$. Dabei ist $\beta$ algebraisch per Vorschub. Schwacher Lefschetz gibt $\eta=\gamma|_B$ für eine Hodge-Klasse $\gamma$ auf $X$ vom Grad $2q-2<n-2$. Diese ist per innerer Induktion algebraisch. Auf $H$ folgt $\alpha|_H=(\beta+h\gamma)|_H$. Die Einschränkung ist injektiv, also ist $\alpha$ algebraisch. \hfill$\square$
+
+\lead{Offene Stelle.} Aus der Typbedingung allein fehlt eine Konstruktion von $D$ mit vollem Rang. Die Wahl der $Z_i$ auf Seite 3 verwendet vorhandene algebraische Klassen. Sie kann diese Lücke ohne ein zusätzliches Argument nicht schließen.
+
+\pagehead{04 \quad ARITHMETISCHE FASSUNG}{Was Rechnungen modulo Primzahlen leisten}
+\sub{Ein fester Grad und eine feste Knotenzahl}
+Fixiere $m>0$, $t\ge0$, einen Mindestrang $s$ und eine Primzahl $\ell$. Wähle ein glattes projektives Modell der polarisierten Varietät über einem integren, endlich erzeugten Unterring $A\subset\C$ über $\Z$. Nach Verkleinerung der Basis seien $2\ell$ invertierbar und die Schnitte von $\cO(mh)$ mit Basiswechsel verträglich. Schreibe $B=\operatorname{Spec}A$.
+\panel{\lead{Folgerung.} Ein $D\in|mh|$ mit genau $t$ Knoten, sonst glatt, und $\rx\ge s$ existiert über $\C$ genau dann, wenn über einer Zariski-dichten Menge abgeschlossener Punkte von $B$ entsprechende Divisoren in der geometrischen Faser existieren. Gemessen wird dort der Rang des Rückzugs des primitiven Teils auf die Knotenauflösung mit $\Q_\ell$-Koeffizienten.}
+\sub{Begründung}
+Parametrisiere die Divisoren mit $t$ geordneten, verschiedenen singulären Punkten. Das Verschwinden der ersten Jets, die Nichtausartung der quadratischen Terme und das Fehlen weiterer Singularitäten sind konstruktible Bedingungen. Letzteres folgt durch Projektion der Inzidenz mit einem weiteren singulären Punkt. Zerlege den Parameterraum in endlich viele reduzierte lokal abgeschlossene Stücke.
+
+Blase in der umgebenden glatten Familie die markierten Schnitte auf und ziehe je zweimal den Ausnahme-Divisor vom Totaltransformierten ab. In lokalen Koordinaten beginnt die Divisorgleichung in Ordnung zwei mit nicht ausgearteter quadratischer Form. Nach Division durch das Quadrat der lokalen Ausnahmegleichung ist der Schnitt mit dem Ausnahmeraum eine glatte Quadrik. Das relative Jacobi-Kriterium liefert eine glatte Familie. Als projektive Familie ist sie eigentlich.
+
+Glatter eigentlicher Basiswechsel macht die beteiligten $\ell$-adischen Kohomologiegruppen zu lokalen Systemen. Der Kern des Cup-Produkts mit $h$ und der Rang des Rückzugs sind auf zusammenhängenden Stücken konstant. Das Bild der passenden Stücke in $B$ ist nach Chevalley konstruktibel. Auf einer integren Basis ist es genau dann dicht, wenn es den generischen Punkt enthält. Der Vergleich mit singulärer Kohomologie über $\C$ und die Dichtheit abgeschlossener Punkte in nichtleeren offenen Mengen liefern die Behauptung [4].
+
+\sub{Die konkrete Aufgabe auf $\X$}
+Für $\X$ über $\Q$ kann man auf $P$ zusätzlich die Mittelung über die endliche Diagonalgruppe von Seite 7 anwenden. Nach Invertieren von 6 ist dieser Projektor als Korrespondenz definiert. Auf einer vierdimensionalen Varietät trifft $\pr_P f_*$ nur primitive Projektionen algebraischer Klassen. Denn zu jedem Hodge-Bild gibt es ein Urbild vom Typ $(1,1)$ auf der dreidimensionalen Auflösung, also eine Divisorklasse.
+
+Damit ist die Existenz eines Zyklus mit $D_{\rm proj}>0$ auf $\X$ äquivalent zu positivem Rückzugsrang auf diesem invarianten primitiven Teil für feste $m,t$ bei unendlich vielen guten Primzahlen. Die Rückrichtung nutzt das obige Argument und Lefschetz $(1,1)$. Die Hinrichtung nutzt die Trägerkonstruktion von Seite 3. Die Parameter $m,t$ dürfen hier nicht mit der Primzahl wachsen. Endlich viele lokale Frobeniusfaktoren zeigen diese Aussage nicht.
+
+\pagehead{05 \quad DIE DWORK-SEXTIK}{Eine explizite glatte Fläche vom Grad 24}
+Schreibe die Koordinaten als zwei Tripel $x=(x_1,x_2,x_3)$, $y=(y_1,y_2,y_3)$. Setze $a_i=x_i^2$, $b_i=y_i^2$ und definiere
+\[
+ q=\sum a_i,\quad r=\sum b_i,\quad P_x=\prod x_i,\quad P_y=\prod y_i,\quad
+ A=\tfrac12(3\sum a_i^2-q^2),\quad B=\tfrac12(3\sum b_i^2-r^2).
+\]
+Sei $F=\sum(x_i^6+y_i^6)-10P_xP_y$. Die Sextik $\X=V(F)$ ist glatt. Ein singulärer Punkt hätte keine Nullkoordinate und die sechs logarithmischen Ableitungen würden $10^6=6^6$ erzwingen. Abgekürzt sei $C=P_x-3P_y$ und $E=3P_x-P_y$. Die Faktorisierung (vgl. [6]) liefert für jede Linearform $L$ die Darstellung
+\[
+ F=(q+2r)A+(C+Lr)E+(B-2A-LE)r.
+\]
+Betrachte $S_L=V(q+2r,C+Lr,B-2A-LE)\subset\X$. Als Erstes zeigen wir die Glattheit von $S_0$ über $\C$. Die drei Gleichungen haben die Grade 2, 3 und 4.
+
+\sub{Auf dem Torus}
+Bei $P_x P_y\ne0$ ist das Quadrieren der Koordinaten lokal étale. Man kann $C$ durch $R=\prod a_i-9\prod b_i$ ersetzen, weil der andere Faktor $P_x+3P_y$ eine Einheit ist. An einem singulären Punkt gäbe es eine nichttriviale Relation der Differentiale von $q+2r,R,B-2A$ mit Koeffizienten $u,v,w$. Für jeden der drei Werte $a_i$ und entsprechend $b_i$ folgte
+\[
+ u a_i+v\prod a_j-2w(3a_i-q)a_i=0,\qquad
+ 2u b_i-9v\prod b_j+w(3b_i-r)b_i=0.
+\]
+Beide Polynome in der jeweiligen Einzelvariablen sind ungleich null und haben Grad höchstens zwei. Daher können wir die Tripel als $(a,a,b)$ und $(c,c,d)$ schreiben. Schon auf diesem linearen Unterraum sind die drei Gleichungen transversal, wie die folgende Rechnung zeigt.
+
+Setze $U=2a+b$, $V=a-b$, $W=c-d$. Die erste Gleichung gibt $2c+d=-U/2$, die letzte $W^2=2V^2$. Bei $V=W=0$ wäre $216R=17U^3$, was keinen projektiven gemeinsamen Nullpunkt zulässt. Auf $W=sV$ mit $s^2=2$ bleibt also $V\ne0$ und
+\[
+ 216R=17U^3-240UV^2+(288s-16)V^3.
+\]
+Die Diskriminante in $U/V$ ist $71\,912\,448s-356\,389\,632\ne0$. Beide Geraden schneiden die Kubik außerhalb ihres Kreuzungspunkts nur einfach. Damit kann keine Differentialrelation bestehen.
+
+\sub{Auf dem Rand}
+Hier gilt $P_x=P_y=0$. Kein Tripel verschwindet ganz, sonst zwängen Summe, Produkt und quadratische Form auch das andere zum Verschwinden. In jedem Tripel sind also ein oder zwei Einträge ungleich null. Sind die aktiven Quadrate jeweils gleich $a$ bzw. $b$, so gilt bei Anzahlen $i,j\in\{1,2\}$ stets $A=a^2$, $B=b^2$. Die Gleichungen gäben $ia+2jb=0$ und $b^2=2a^2$, also $i^2=8j^2$, unmöglich.
+
+Mindestens ein Tripel hat folglich zwei aktive Einträge. Damit ist $dC$ ungleich null und nur an Nullkoordinaten unterstützt. Eine Abhängigkeit der beiden übrigen Differentiale würde auf den aktiven Koordinaten gleiche Quadrate innerhalb jedes Tripels erzwingen. Das wurde gerade ausgeschlossen. \hfill$\square$
+
+\pagehead{06 \quad SYMMETRIEN}{Eine asymmetrische Fläche mit Projektion null}
+Wähle die konkrete rationale Linearform und die zugehörige Fläche
+\[
+ L_*=101(x_1+2x_2+3x_3+4y_1+5y_2+6y_3),\qquad S=S_{L_*}.
+\]
+Der Faktor 101 erlaubt eine exakte Kontrolle. Die drei Gleichungen reduzieren sich modulo 101 auf die von $S_0$. Die drei Gleichungen und alle $3\times3$-Minoren ihrer Jacobi-Matrix erzeugen dort im Grad 15 den ganzen Raum von Dimension $15\,504$ (Seite 9). Ein projektiver gemeinsamer Nullpunkt wäre mit dem Verschwinden aller fünfzehnten Potenzen unvereinbar. Der volle Rang modulo 101 impliziert vollen Rang über $\Q$ durch einen von null verschiedenen Minor. Damit ist auch $S$ glatt.
+
+\sub{Warum die Klasse erhalten bleibt}
+Die sechs Faktoren der Darstellung von $F$ haben für kein $L$ eine gemeinsame projektive Nullstelle, da dort auch $dF$ verschwände. Sie bilden im Polynomring ein homogenes Parametersystem und damit eine reguläre Folge, ebenso jede Teilfolge. Die $S_L$ sind vollständige Durchschnitte vom Grad 24. Glatte Mitglieder sind nach der Koszulauflösung zusammenhängend, also irreduzibel.
+
+Genauer sei $Z=V(q,r,C)$ die bekannte Fläche aus [6]. Auf $V(q+2r,C+Lr)$ zerfällt $F$ als $r(B-2A-LE)$. Beide Faktoren schneiden dort eigentliche Cartier-Divisoren aus, denn beide Dreierideale haben Höhe drei. Durch Addition der Schnittzyklen auf $\X$ folgt
+\[
+ [S_L]+[Z]=6h^2,\qquad [S_L]-4h^2=-([Z]-2h^2).
+\]
+Die glatte Fläche liefert somit ein neues geometrisches Modell einer schon erfassten Richtung.
+
+Sei $G=\ker(\mu_6^6\xrightarrow{\prod}\mu_6)/\mu_6$ die projektive Diagonalgruppe und $e$ ihre Mittelung nach primitiver Projektion. Die Transposition $(x_1\ x_2)$ erhält $S_0$. Auf dem $G$-invarianten primitiven Teil vom Typ $(2,2)$ wirkt sie durch $-1$. Tatsächlich entspricht dieser Teil im Griffiths-Residuenbild dem Grad 12 des Jacobirings. Invariante Monome haben sechs modulo 6 gleiche Exponenten. Wegen $x_i^6=y_i^6=\tfrac53 P_xP_y$ im Ring reduzieren sie auf Vielfache von $(P_xP_y)^2$. Nur die Volumenform wechselt das Vorzeichen [5]. Damit
+\[
+                  e[S]=e[S_0]=-e[S_0]=0.
+\]
+\sub{Warum die Fläche selbst diese Symmetrie verloren hat}
+In $\Gamma=G\rtimes\mathfrak S_6$ muss ein Stabilisator die einzige Quadrik $q+2r$ des Ideals bis auf Skalar erhalten. Die Beträge der Koeffizienten erzwingen getrennte Permutationen innerhalb der Tripel. Nach projektiver Normierung bleiben nur Vorzeichen mit Gesamtprodukt eins. Die beiden Tripelprodukte haben also dasselbe Vorzeichen $\varepsilon$.
+
+Ein solches $g$ muss $C+L_*r$ modulo Vielfachen der Quadrik auf ein skalares Vielfaches seiner selbst abbilden. Modulo $(q,r)$ folgt als Skalar $\varepsilon$, denn $C$ verschwindet beispielsweise bei $x=(1,1,\sqrt{-2})$, $y=0$ nicht. Da $r$ und $q+2r$ teilerfremd sind, folgt $g^*L_*=\varepsilon L_*$. Die sechs verschiedenen Koeffizientenbeträge lassen nur die Identitätspermutation und ein gemeinsames Vorzeichen zu. Projektiv ist das die Identität. \hfill$\square$
+
+\panel{\lead{Konsequenz für die Suche.} Auch eine Fläche mit trivialem Stabilisator in $\Gamma$ kann zu einer symmetrischen Fläche deformierbar sein. Solche Familien lassen sich schon anhand ihrer Gleichungen zusammenfassen.}
+
+\pagehead{07 \quad DIE BEIDEN SCHNITTE}{Gleiche Knotenzahl, verschiedene Bilder}
+Sei $T$ der Schnitt von $\X$ mit zwei allgemeinen Kubiken. Dann ist $T$ glatt, zusammenhängend und $[T]=9h^2$. Als zweiten Träger verwenden wir das glatte $S$ von Seite 7. Für $Z=T,S$ wähle $D_Z$ allgemein in $|\mathcal I_{Z/\X}(7)|$.
+
+\sub{Warum die Schnitte genau die angegebenen Knoten haben}
+Die Ideale auf $\X$ sind in Graden höchstens 3 bzw. 4 erzeugt. Somit ist auf $\Bl_Z\X$ die Klasse $7\pi^*h-E_Z$ sehr ampel, wie in der Graphkonstruktion auf Seite 3. Die normalen Ableitungen sind punktweise erzeugt und eine allgemeine Wahl ist transversal zur Nullsektion. An einem Nullpunkt hat eine lokale Gleichung in zwei Normal- und zwei Tangentialkoordinaten einen invertierbaren gemischten Hesseblock und einen verschwindenden rein tangentialen Block. Daher ist jeder dieser Punkte ein gewöhnlicher Doppelpunkt. Bertini schließt weitere Singularitäten aus.
+
+Für $N=N_{Z/\X}$ und $h_Z=h|_Z$ gilt
+\[
+ c(N_{T/\X})=(1+3h_T)^2,\qquad
+ c(N_{S/\X})=\frac{(1+2h_S)(1+3h_S)(1+4h_S)}{1+6h_S}
+ =1+3h_S+8h_S^2 .
+\]
+Mit $c_1(N)=a h_Z$, $c_2(N)=b h_Z^2$ ist die Knotenzahl das Integral von $c_2(N^*(7))$. Die Selbstschnittformel gibt $[Z]^2=b\deg Z$.
+\[
+ \begin{array}{c|c|c|c}
+  Z & (\deg Z,a,b) & \#\operatorname{Sing}D_Z=(\deg Z)(49-7a+b) &
+  (\pr_P[Z])^2=b\deg Z-(\deg Z)^2/6 \\ \hline
+  T & (54,6,9) &54(49-42+9)=864 &486-486=0 \\
+  S & (24,3,8) &24(49-21+8)=864 &192-96=96
+ \end{array}
+\]
+Hier ist $H^2(\X)=\Q h$ nach schwachem Lefschetz und $\int_{\X} h^4=6$. Die primitive Klasse für $S$ ist folglich $[S]-4h^2$.
+
+\sub{Warum jeweils nur eine zusätzliche Richtung vorhanden ist}
+Der strikte Transformierte $Y_Z$ von $D_Z$ in der Aufblasung ist glatt. Über einem glatten Punkt von $D_Z$ ist die Abbildung ein Isomorphismus, denn dort ist $Z$ lokal ein Cartier-Divisor oder der Punkt liegt außerhalb von $Z$. Über jedem Knoten liegt eine $\PP^1$. Die exakte Folge der Paare liefert $H_4(Y_Z)\cong H_4(D_Z)$, weil die Ausnahmefasern weder $H_4$ noch $H_3$ haben. Damit ist
+\[
+ b_4(D_Z)=b_2(Y_Z)=b_2(\Bl_Z\X)=b_2(\X)+1=2.
+\]
+Die zweite Gleichheit ist schwacher Lefschetz. Die zwei Erzeuger auf der Aufblasung sind $\pi^*h$ und der Ausnahmedivisor. Nach Einschränkung auf $Y_Z$ und Vorschub nach $\X$ liefern sie $7h^2$ und $[Z]$, da der Ausnahmeanteil über $Z$ generisch Grad eins hat. Das primitive Bild ist also bei $T$ null, bei $S$ eine Gerade. Die diagonalinvariante primitive Projektion ist in beiden Fällen null.
+
+\panel{\lead{Punkt der Unterscheidung.} Ein Defekt von eins zählt eine zusätzliche Klasse auf dem Schnitt. Erst der Vorschub entscheidet, ob sie eine neue Richtung auf $\X$ und danach im gewünschten Summanden liefert.}
+
+\pagehead{08 \quad REPRODUKTION UND QUELLEN}{Was überprüft wurde}
+\sub{Rechenprotokoll}
+Die Begleitdatei \texttt{Hodge\_X10\_Pruefung.py} verwendet Python, SymPy und NumPy. Sie prüft beide Einbettungsidentitäten, den Randfall der Glattheitsrechnung, die Diskriminante, den endlichen Stabilisatorvergleich und die Chern-Zahlen. Für den modularen Glattheitstest erzeugt sie die drei Flächengleichungen und alle 20 maximalen Minoren der Jacobi-Matrix.
+
+Ihre homogenen monomialen Vielfachen vom Grad 15 bilden die Zeilen einer Matrix über $\mathbf F_{101}$. Die Spalten entsprechen den $\binom{20}{5}=15\,504$ Monomen. Die Exponentenparitäten modulo dem Vektor $(1,1,1,1,1,1)$ zerlegen die Matrix in 16 Blöcke. Die Rechnung mit \texttt{--alle-bloecke} prüft jeden einzeln. Der kürzere Standardlauf nutzt Permutationen innerhalb der beiden Tripel. Beide Varianten erreichten vollen Rang. Eine weitere dünn besetzte Elimination ohne Blockzerlegung ergab denselben Gesamtrang.
+
+\panel{\lead{Prüfstatus.} Die Rechnungen kontrollieren die bezeichneten algebraischen Schritte. Die geometrischen Beweise sind mathematische Argumente in Textform. Sie wurden hier weder vollständig in Lean formalisiert noch extern begutachtet. Für die Kombination der Resultate wird keine wissenschaftliche Priorität beansprucht.}
+
+\sub{Geltungsbereich}
+Die Resultate betreffen den festen Parameter $6\psi=10$. Der Defekt, der primitive Rang und der Rang nach zusätzlicher Mittelung über die Diagonalgruppe messen drei verschiedene Dinge. Die Rechnungen beziehen sich auf die im Text definierten Träger und liefern keinen allgemeinen Existenzbeweis. Die Formel auf Seite 6 folgt direkt aus $\sum x_i^6=q A+3P_x^2$ und der entsprechenden Identität im zweiten Tripel.
+
+\sub{Mathematische Bezugspunkte}
+{\small
+[1] P. Deligne, \href{https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf}{The Hodge Conjecture}. Offizielle Problemformulierung des Clay Mathematics Institute.
+
+[2] R. P. Thomas, \href{https://arxiv.org/abs/math/0212216}{Nodes and the Hodge conjecture}, insbesondere §§ 2 bis 4. Das gemeinsame Trägerargument auf den Seiten 3 und 4 baut darauf auf.
+
+[3] M. Saito, \href{https://arxiv.org/abs/0806.1461}{Generalized Thomas hyperplane sections and relations between vanishing cycles}. Siehe auch P. Brosnan, H. Fang, Z. Nie und G. Pearlstein, \href{https://arxiv.org/abs/0711.0964}{Singularities of admissible normal functions}.
+
+[4] P. Deligne, \href{https://www.jmilne.org/math/Documents/DeligneArcata.pdf}{Étale cohomology. Starting points}. Grundlagen von Basiswechsel und Vergleich.
+
+[5] R. Villaflor Loyola, \href{https://arxiv.org/abs/1812.03964}{Periods of Complete Intersection Algebraic Cycles}. Für Selbstschnitte siehe die \href{https://stacks.math.columbia.edu/tag/0FV9}{Schnittformel bei regulären Einbettungen}.
+
+[6] Die Faktorisierung des Typs $(2,2,3)$ erscheint auch im \href{https://rstation.ai/r/hodge_conjecture/posts/163}{Diskussionsbeitrag von lelong\_ridge} über die Dwork-Sextik. Für die verwendete Spezialisierung gilt $3(3+1/3)=10$. Die im Text benutzten Identitäten und der Symmetrietest sind vollständig angegeben.\par}
+\end{document}

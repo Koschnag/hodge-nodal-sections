@@ -1,0 +1,337 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[top=24mm,bottom=23mm,left=24mm,right=24mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\hypersetup{pdftitle={Zwei Matrizen für den primitiven Rang},pdfsubject={Rationale Hodge-Vermutung, Quadriken und Dwork-Sextik},pdfauthor={Nodal Sections Research}}
+\pagestyle{plain}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{ink}{HTML}{182D40}
+\definecolor{sea}{HTML}{006C65}
+\definecolor{faint}{HTML}{EDF5F3}
+\definecolor{dim}{HTML}{486174}
+\definecolor{teal}{HTML}{00665F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\Hdg}{\operatorname{Hdg}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\PD}{\operatorname{PD}}
+\newcommand{\Dd}{\widetilde D}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\de}{\delta(D)}
+\newcommand{\rx}{r_X(D)}
+\newcommand{\X}{X_{10}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\sffamily\large\bfseries\color{sea}#1}\par\nopagebreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{ink}#1}\,}
+\newcommand{\pagehead}[2]{\clearpage\noindent{\sffamily\bfseries\small\color{sea}#1}\par\vspace{2pt}{\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\vspace{5pt}}
+\newcommand{\panel}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\vspace{2pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.2}
+\renewcommand{\baselinestretch}{1.055}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{sea}\small RATIONALE HODGE-VERMUTUNG \quad / \quad FORSCHUNGSNOTIZ II \quad / \quad UNBEGUTACHTET}\par
+\vspace{5pt}
+{\sffamily\bfseries\fontsize{25}{28}\selectfont Zwei Matrizen für den primitiven Rang\par}
+{\large\color{dim}Vom singulären Schnitt zur Existenzfrage über endlichen Körpern}\par
+\vspace{4pt}
+\panel{\lead{Hauptergebnis der Rechnung.} Wie viele primitive Richtungen eines glatten projektiven $X$ erkennt ein Schnitt $D$ mit $t$ gewöhnlichen Doppelpunkten? Unter der Verschwindungsbedingung auf Seite 3 ergibt die Herleitung
+\[
+  \boxed{\quad r_X(D)=\underbrace{t-\rk E_s}_{\text{Defekt des Schnitts}}
+             -\underbrace{(a_*-\rk A_s)}_{\text{Verlust beim Vorschub}}\quad}.
+\]
+Die erste Matrix wertet Formen an den Knoten aus. Die zweite berechnet ein Differential. Der Vergleichswert $a_*$ stammt von einem glatten Schnitt desselben Grades. Ein allgemeiner Existenzbeweis für den benötigten Rang bleibt offen.}
+\sub{Warum beide Zahlen nötig sind}
+Für drei kubische Schnitte derselben vierdimensionalen Quadrik ergibt die exakte Rechnung die folgenden Werte. Die letzte Spalte zählt die erkannten primitiven Richtungen auf der Quadrik.
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\sffamily Schnitt & \sffamily Knoten & $\rk E_s$ & \sffamily Defekt & \sffamily Verlust & \sffamily Rang auf $X$\\
+\midrule
+$G_7$    & 7  & 6  & 1 & 0 & \textbf{1}\\
+$G_8$    & 8  & 7  & 1 & 1 & \textbf{0}\\
+$G_{26}$ & 26 & 18 & 8 & 7 & \textbf{1}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\lead{Positive Konstruktion.} Auf jeder glatten komplexen Quadrik der Dimension $2p\ge4$ ergibt eine explizite Gleichung in jedem Grad $m\ge3$ Defekt und Rang eins. Die Hodge-Vermutung auf Quadriken ist bereits durch ihre Zellzerlegung bekannt. Die Familie liefert überprüfbare Beispiele für das Kriterium.
+
+\lead{Folgerung für die Dwork-Sextik $X_{10}$.} Der untersuchte Schnitt mit 36 Knoten hat $b_4=1$. Sein gesamter primitiver Beitrag verschwindet. Für Schnitte mit höchstens gewöhnlichen Doppelpunkten schließt ein weiteres Argument die gesuchte diagonalinvariante primitive Richtung für alle Hyperebenen aus, die höchstens drei Koordinaten verwenden.
+
+\lead{Arithmetische Grenze.} Ein Beispiel liefert modulo 101 denselben Schnitt wie $G_7$ und ist über $\C$ glatt. Die Seiten 6 und 9 geben hinreichende Bedingungen an, unter denen modulare Rechnungen dennoch eine Existenzaussage über $\C$ beweisen.
+
+\vfill
+{\small\color{dim}Lesepfad \quad 2--4 Herleitung \quad 5--6 Existenz und Arithmetik \quad 7--9 Quadriken \quad 10--11 Dwork-Sextik \quad 12 Prüfstatus und Quellen.}\par
+
+\pagehead{01 \quad GEOMETRIE}{Was der Rang auf $X$ misst}
+Sei $X$ glatt, zusammenhängend und projektiv über $\C$, $n=\dim X=2p\ge4$, $h$ sehr ampel und $L=\cO_X(mh)$ für $m>0$. Der Schnitt $s\in H^0(X,L)$ definiere einen Divisor $D$ mit höchstens gewöhnlichen Doppelpunkten. Sei $\Sigma$ die Menge dieser $t$ Knoten. Schreibe $f:\Dd\to X$ für die Aufblasung von $D$ an $\Sigma$ mit anschließendem Einschluss. Die Kohomologie hat rationale Koeffizienten, sofern nichts anderes angegeben ist.
+\[
+ P=\ker(h\cup -:H^n(X)\to H^{n+2}(X)),\qquad
+ d_X=\dim_{\Q}\bigl(P\cap H^{p,p}(X)\bigr).
+\]
+Harter Lefschetz liefert $H^n(X)=hH^{n-2}(X)\oplus P$. Die rationale Dimension $d_X$ kann kleiner sein als die komplexe Dimension des primitiven $(p,p)$-Raums.
+\panel{Wir messen den Defekt $\de=b_n(D)-b_{n-2}(X)$ und den Rang
+\[
+ \rx=\rk\bigl(\pr_P f_*:H^{n-2}(\Dd)\to P\bigr)=\rk(f^*|_P).
+\]
+Es gilt $0\le \rx\le\min(\de,d_X)$ und $\de\le t$.}
+\sub{Ausnahmequadriken und Vorschub}
+Sei $E=\coprod_i E_i$ der Ausnahmedivisor. Die $E_i$ sind glatte Quadriken der Dimension $n-2$ mit Hyperplanenklassen $h_i$. Die Paarfolgen für $(\Dd,E)$ und $(D,\Sigma)$ geben für $j=n-2,n$ Injektionen $H^j(D)\hookrightarrow H^j(\Dd)$ mit Bild gleich dem Kern der Einschränkung auf $E$. Hier wird $H^{j-1}(E)=0$ benutzt. Außerdem ist $H^{n-2}(X)\simeq H^{n-2}(D)$, da das Komplement affin ist und Dualität gilt.
+
+Wegen $[E_i]|_{E_i}=-h_i$ treffen die $[E_i]^p$ ganz $H^n(E)$ der Dimension $t$. Poincaré-Dualität ergibt $b_{n-2}(\Dd)=b_n(\Dd)=b_n(D)+t$. Also hat die Einschränkung in Grad $n-2$ Rang $t+\de$. Nach Abzug der von den $[E_i]^{p-1}$ getroffenen Geraden hat
+\[
+ R:H^{n-2}(\Dd)\longrightarrow
+       \bigoplus_i H^{n-2}(E_i)/\Q h_i^{p-1}
+\]
+Rang $\de$. Jede dieser Quotientengeraden hat Typ $(p-1,p-1)$.
+
+Der Kern von $R$ wird von $f^*H^{n-2}(X)$ und den $[E_i]^{p-1}$ erzeugt. Die Ausnahmeklassen werden auf Punkte kontrahiert, und $f_*f^*a=mh\,a$. Damit faktorisiert der primitive Vorschub durch $\im R$ und trifft nur rationale Klassen vom Typ $(p,p)$. Die Ranggleichheit in der Definition von $\rx$ folgt aus Adjunktion und der nicht ausgearteten Paarung auf $P$. \hfill$\square$
+
+\lead{Zusatz für Seite 4.} Dual zur Injektion in Grad $n$ surjiziert $H_n(\Dd)$ auf $H_n(D)$. Das Bild von $H_n(D)$ auf $X$ hat daher Dimension $b_{n-2}(X)+\rx$.
+
+\sub{Warum ein glatter Schnitt als Vergleich genügt}
+Für einen glatten Schnitt ist $b_n(D)=b_{n-2}(D)=b_{n-2}(X)$ durch Dualität und schwachen Lefschetz. Sein Defekt und sein primitiver Rang sind beide null. Bei singulären Schnitten ist deshalb jede Abweichung vom glatten Ausgangswert zu erklären.
+
+\pagehead{02 \quad DIE ERSTE MATRIX}{Auswertung an den Knoten}
+Setze $U=X\setminus D$ und $K_X=\Omega_X^n$. Für beide Matrizen genügt die folgende Bedingung, die nach Serre für alle hinreichend großen $m$ erfüllt ist.
+\[
+ H^i(X,\Omega_X^j\otimes L^{j-q+1})=0
+ \quad(i>0,\ q=p,p+1,\ q\le j\le n). \tag{V}
+\]
+\panel{Für $E_s:H^0(X,K_X\otimes L^p)\to\bigoplus_{z\in\Sigma}(K_X\otimes L^p)_z$, die Auswertung in den Fasern, gilt unter (V) die Formel $\de=t-\rk E_s$.}
+\sub{Der Randhomomorphismus}
+Schreibe $D^\circ=D\setminus\Sigma$ und $X^\circ=X\setminus\Sigma$. Lokal am Knoten hat $H^n_\Sigma(D)$ je einen Summanden $\Q(-p)$, also vom Typ $(p,p)$. Die Auflösung und die Thom-Isomorphie identifizieren ihn mit dem Kern der Multiplikation mit $-h_i$ von $H^{n-2}(E_i)(-1)$ nach $H^n(E_i)$. Dabei verschwindet $H^{n-1}(E_i)$.
+
+In $H^n(\Dd)$ ist der Kern der Einschränkung auf $D^\circ$ das Bild von $j_*H^{n-2}(E)$ für $j:E\hookrightarrow\Dd$. Dieses Bild hat durch Dualität Rang $t+\de$ und schränkt auf $E$ surjektiv ein, denn $j^*j_*$ multipliziert mit $-h_i$. Sein Schnitt mit $H^n(D)$ hat folglich Dimension $\de$. Damit hat der Rand $H^{n-1}(D^\circ)\to H^n_\Sigma(D)$ Rang $t-\de$.
+
+Die Komposition des Residuums $H^n(U)\to H^{n-1}(D^\circ)(-1)$ mit dem getwisteten Rand hat denselben Rang. In der Lokalisierungsfolge trifft schon $H^{n-1}(X)$ durch Einschränkung und anschließenden Gysin-Morphismus ganz $H^{n+1}(X^\circ)=H^{n+1}(X)$ mittels $mh$. Diese Einschränkungen haben Rand null. Die Komposition ist strikt für die Hodge-Filtration und hat Ziel vom Typ $(p+1,p+1)$. Somit genügt $F^{p+1}H^n(U,\C)$.
+\sub{Warum der Zähler genügt}
+Für Knoten ist $I_k(D)=\cO_X$ für $0\le k\le p-1$ [3]. Der gefilterte de-Rham-Komplex von Seite 4 und (V) liefern daher Vertreter $\eta/s^p$ mit $\eta\in H^0(K_X\otimes L^p)$. In Morsekoordinaten ist dies $b(z)\,dz_1\wedge\cdots\wedge dz_n/(\sum z_i^2)^p$.
+
+Im kleinen Ball ist die lokale Komposition aus Residuum und Rand ein Isomorphismus auf eine Gerade. Das folgt aus den beiden exakten Folgen, da der punktierte Ball in Grad $n,n+1$ keine Kohomologie hat und der lokale Kegel kontrahierbar ist. Integriere auf dem Zyklus $z=\epsilon e^{i\theta}v$ für $v\in S^{n-1}$, $0\le\theta\le2\pi$. Wegen $n=2p$ heben sich die Skalierungsfaktoren auf. Die Winkelintegration löscht alle positiven Taylorgrade. Bis aufs Vorzeichen bleibt $2\pi i\,\mathrm{vol}(S^{n-1})\,b(0)$. Damit misst jede Komponente bis auf einen Faktor ungleich null die Auswertung. \hfill$\square$
+
+\panel{\lead{Geltungsbereich der Auswertung.} In der Herleitung dieser ersten Formel genügt der Teil von (V) mit $q=p+1$. Die zusätzliche Zeile $q=p$ wird erst für die zweite Matrix gebraucht. Alle Knotenauswertungen können in beliebigen lokalen Basen der Fasern erfolgen, weil Basiswechsel nur Zeilen skalieren.}
+
+\pagehead{03 \quad DIE ZWEITE MATRIX}{Wie viele Richtungen verloren gehen}
+Für eine lokale Trivialisierung schreibe
+\[
+ A_s:H^0(\Omega_X^{n-1}\otimes L^p)\longrightarrow H^0(K_X\otimes L^{p+1}),
+ \qquad A_s(\omega)=s\,d\omega-p\,ds\wedge\omega .
+\]
+Die Formel ist global, da $A_s(\omega)/s^{p+1}=d(\omega/s^p)$. Die Matrix ist linear in $s$. Sei $a_*=\rk A_{s_0}$ für einen glatten Schnitt $D_0=(s_0=0)$ desselben Grades.
+\panel{Unter (V) gilt $a_*-\rk A_s=\de-\rx$. Insbesondere ist $a_*$ der maximale Rang, unabhängig vom gewählten glatten Schnitt.}
+\sub{Lokalisierung und Typ des Kerns}
+Es ist $H^k_D(X)\simeq H_{2n-k}(D)(-n)$. Für $k\le n-1$ bildet dieser Raum injektiv auf $hH^{k-2}(X)$ ab. In der Tat verändert eine Glättung der Knoten nur die Bettizahlen in Grad $n-1,n$. Das folgt aus der Folge der verschwindenden Zyklen, da die reduzierte Kohomologie der Milnorfasern in Grad $n-1$ liegt. Man wählt die Störung so, dass ihr Wert an jedem Knoten von null verschieden ist. Dualität auf $D_0$ und schwacher Lefschetz geben also $b_{2n-k}(D)=b_{k-2}(X)$. Das Produkt mit $[D]=mh$ liefert bereits ein Bild dieser Dimension.
+
+Setze $V^k=H^k(X)/hH^{k-2}(X)$. Es folgt $H^k(U)=V^k$ für $k\le n-2$ und
+\[
+ 0\to V^{n-1}\to H^{n-1}(U)\to K\to0,\qquad
+ K=\ker\bigl(H_n(D)(-n)\to H^n(X)\bigr).
+\]
+Nach Seite 2 ist $\dim K=\de-\rx$. Der Raum $H^{n-2}(\Dd)(-1)$ surjiziert auf $H_n(D)(-n)$. Die Ausnahmepotenzen verschwinden schon dort, und die von $X$ zurückgezogenen Klassen gehen injektiv nach $H^n(X)$. Somit injiziert $K$ in einen Quotienten von $(\im R)(-1)$ und hat Typ $(p,p)$. Für $D_0$ ist $K=0$.
+\sub{Der letzte Differentialrang}
+Nach [3, §7] und Striktheit für projektiven Vorschub berechnet die Hyperkohomologie des folgenden Komplexes $F^qH^\bullet(U,\C)$ in unverschobener Zählung.
+\[
+ C_q^j=\Omega_X^j\otimes L^{j-q+1}\otimes I_{j-q}(D)\quad(q\le j\le n),
+ \qquad C_q^j=0\ \text{sonst}.
+\]
+Das Differential wirkt auf meromorphe Formen. Für $q=p+1$ sind alle Terme azyklisch nach (V). Für $q=p$ gilt dies bis Grad $n-1$, mit Dimensionen der Schnitträume unabhängig von $s$. Der letzte Term enthält eventuell $I_p(D)$, injiziert aber in $K_X\otimes L^{p+1}$. Diese Injektion lässt den Kern des letzten Differentials unverändert. Die höheren Kohomologiegruppen des letzten Terms haben Gesamtgrad $>n$.
+
+Bis Grad $n-1$ genügt daher der Komplex globaler Schnitte. Bis Grad $n-2$ sind seine Kohomologiedimensionen konstant und damit induktiv alle ausgehenden Ränge. In Grad $n-1$ wächst $F^p$ um $\dim K$, also fällt der Rang des letzten Differentials $A_s$ um genau diesen Betrag. \hfill$\square$
+
+\pagehead{04 \quad DIE ALLGEMEINE EXISTENZFRAGE}{Welche Aussage noch zu beweisen ist}
+\panel{\lead{Kriterium.} Für jedes polarisierte $X^{2p}$ von Seite 2 soll es ein $m$ mit (V) und einen Schnitt $D=(s=0)$ mit höchstens Knoten geben, für den
+\[
+           \rk A_s=a_* \qquad\text{und}\qquad t-\rk E_s\ge d_X. \tag{E}
+\]
+Für alle solchen $X$ zusammengenommen ist (E) äquivalent zur rationalen Hodge-Vermutung. Die folgenden Argumente erläutern beide Richtungen [1,2,7].}
+\sub{Von vorhandenen Zyklen zu (E)}
+Unter der Vermutung wähle $d_X$ glatte $p$-dimensionale Träger $Z_i$ mit unabhängig projizierten Klassen, paarweise transversal und ohne Dreifachschnitte. Der Glättungsschritt nach Kleiman und Thomas [2, §4] lässt sich gleichzeitig ausführen. Eine Auflösung von $\cO_Z$ durch negative Geradenbündelsummen mit letztem lokal freiem Kern liefert nach Verdrehen ein global erzeugtes Bündel $B$. Sein $c_p$ ist modulo $\Q h^p$ ein von null verschiedenes Vielfaches von $[Z]$, da $\mathrm{ch}_j(\cO_Z)=0$ für $j<p$ und $\mathrm{ch}_p(\cO_Z)=[Z]$.
+
+Der erste Rangabfall von $\rk B-p+1$ allgemeinen Schnitten realisiert $c_p$. Der nächstgrößere Rangabfall hätte Kodimension $2(p+1)>\dim X$. Die gemeinsame Auswertung in den Fasern ist surjektiv, daher liefert generische Glattheit die verlangte Transversalität. Wähle unabhängige Komponenten. Für $d_X=0$ genügt ein glatter Schnitt.
+
+Für $m$ hinreichend groß ist ein allgemeiner Schnitt durch alle $Z_i$ außerhalb glatt. Entlang eines Trägers hat die Normalableitung einfache Nullstellen. Dort ist der gemischte Hesseblock invertierbar. An einem Schnittpunkt zweier Träger ist der quadratische Term $u^{\mathsf T}Mv$ in getrennten Koordinatenblöcken mit allgemeinem invertierbarem $M$. Somit treten nur Knoten auf.
+
+Auf der sukzessiven Aufblasung $\widehat X$ der Träger ist die strikte Transformierte $\widehat D$ glatt und sehr ampel. Lokal an Kreuzungen liegt das Produkt der Aufblasungen vor. Der gemeinsame Graph der durch die erzeugten Ideale $\mathcal I_{Z_i}(a_i h)$ gegebenen Abbildungen liefert mittels Segre die sehr ample Klasse $m\pi^*h-\sum E_i$ für $m>\sum a_i$.
+
+Über eine gemeinsame glatte Auflösung mit $\Dd$ folgt aus Seite 2 die Surjektion $H_n(\widehat D)\to H_n(D)$. Schwacher Lefschetz, Dualität und die Aufblasungsformel liefern nach Vorschub höchstens $b_{n-2}(X)$ Dimensionen vom Grundraum und die über den Trägern unterstützten Klassen. Letztere liegen im Bild von $H_n(\bigcup Z_i)$, erzeugt von den $[Z_i]$. Also gilt $\de\le d_X$. Die $[Z_i]$ selbst geben $\rx\ge d_X$. Damit folgt (E) für alle hinreichend großen $m$.
+
+\lead{Rückrichtung.} Nach den Seiten 2 bis 4 erzwingt (E) die Gleichheit $\de=\rx=d_X$. Das anschließende Induktionsargument steht auf Seite 6.
+
+\pagehead{05 \quad ARITHMETISCHE FORMULIERUNG}{Wann modulare Treffer ausreichen}
+\sub{Von vollem Rang zur Algebraizität}
+Induziere nach der Dimension und darin nach der Kodimension $q$. Oberhalb der Mitte reduziert harter Lefschetz auf kleinere Kodimension. In der Mitte genügt der primitive Teil. Der Flächenfall ist Lefschetz $(1,1)$. In Dimension $n=2p\ge4$ ergibt (E) alle primitiven Hodge-Klassen im Bild von $f_*$, da auch $hH^{n-2}(X)$ getroffen wird. Halbeinfachheit polarisierbarer reiner Hodge-Strukturen liefert rationale Urbilder vom Typ $(p-1,p-1)$ auf $\Dd$. Die Dimensionsinduktion und Vorschub liefern algebraische Zyklen.
+
+Für $0<2q<n$ betrachte ein allgemeines Hyperebenenbüschel mit glatter Basis $B$. Auf den glatten Fasern ist die Einschränkung von $\alpha$ per Induktion algebraisch. Abzählbar viele relative Hilberträume für Paare effektiver Zyklen und Nenner genügen. Die Klassengleichheit ist auf jeder zusammenhängenden Komponente lokal konstant. Wegen der Überabzählbarkeit von $\C$ dominiert eine passende Komponente das Büschel. Multisektion, Abschluss und Division durch Grad und Nenner liefern auf $\Bl_B X$ einen Zyklus, der auf allgemeiner Faser die gewünschte Klasse hat.
+
+Die Klasse zerfällt als $\pi^*\beta+j_*q_B^*\eta$ mit Ausnahmeinklusion $j$ und Projektion $q_B$ nach $B$. Durch Vorschub ist $\beta$ algebraisch. Schwacher Lefschetz liefert $\eta=\gamma|_B$ in Grad $2q-2<n-2$. Innere Induktion macht $\gamma$ algebraisch. Auf einer glatten allgemeinen Faser stimmen $\alpha$ und $\beta+h\gamma$ überein. Injektivität der Einschränkung beendet die Induktion. \hfill$\square$
+\sub{Fester Grad, beliebige Knotenzahl}
+Fixiere $m$ und die Zielzahl $d_X$ aus Charakteristik null. Wähle über einem integren, endlich erzeugten $\Z$-Unterring von $\C$ ein Modell mit den benötigten Basen, nach Verkleinerung der Basis. Die Jet- und Hessebedingungen, verschiedene markierte Punkte und die beiden Rangbedingungen sind konstruktibel. Weitere Singularitäten lassen sich durch Projektion ausschließen [5]. Die Knotenzahl ist bei festem Grad beschränkt, denn die universelle Singularitätenmenge über dem offenen Ort der Schnitte mit höchstens Knoten ist eigentlich und quasifinit.
+
+Damit ist (E) für dieses $m$ äquivalent zur Lösbarkeit desselben Matrixproblems in geometrischen Fasern über einer Zariski-dichten Menge abgeschlossener Punkte. Nach Chevalley enthält ein dichtes konstruktibles Bild auf integrer Basis den generischen Punkt. Für ein Modell über $\Q$ genügen unendlich viele verschiedene gute Primzahlen beim selben $m$. Hier wird keine Hodge-Theorie in positiver Charakteristik vorausgesetzt.
+\panel{\lead{Für die Suche.} Es genügt, eine Teilmenge von Knoten mit mindestens $d_X$ unabhängigen Auswertungsrelationen zu markieren, wenn alle Singularitäten Knoten sind und $A_s$ maximalen Rang hat. Relationen bleiben durch Fortsetzung mit Nullen erhalten. Eine endliche arithmetische Schranke steht auf Seite 9.}
+
+\pagehead{06 \quad POSITIVE KONSTRUKTION}{Alle geraddimensionalen Quadriken}
+Seien $p\ge2$, $m\ge3$, $k=m-2$. In $\PP^{2p+1}$ betrachte die glatte Quadrik $Q^{2p}$ und den Schnitt $D=Q\cap\{G=0\}$ mit
+\[
+ F=\sum_{i=0}^p x_i y_i,\qquad
+ G=\sum_{i=0}^p (x_i^{m-1}y_i+c_i y_i^m),\qquad c_i=3\cdot 2^{-i(m-1)} .
+\]
+\panel{Der Schnitt hat genau $t=((k+1)^{p+1}-1)/k$ gewöhnliche Doppelpunkte und keine weiteren Singularitäten. Es gilt $\delta(D)=r_Q(D)=d_Q=1$.}
+\sub{Alle singulären Punkte}
+An einem singulären Punkt gilt $dG=\lambda\,dF$. Der Fall $\lambda=0$ erzwingt blockweise $x_i=y_i=0$. Andernfalls normieren wir $\lambda=1$ durch Skalierung, bis auf $\mu_k$, die Gruppe der $k$-ten Einheitswurzeln. Falls $y_i\ne0$, gilt
+\[
+ x_i^k=1/(m-1),\qquad mc_i y_i^{m-1}=\tfrac{m-2}{m-1}\,x_i.
+\]
+Daher ist $|x_i y_i|$ ein von $i$ unabhängiger positiver Faktor mal $2^i$. Der größte dieser Beträge übertrifft die Summe aller kleineren, im Widerspruch zu $F=0$. Folglich verschwinden alle $y_i$. Die $x_i$ liegen in $\{0\}\cup\mu_k$, mit Ausnahme des Nulltupels und modulo simultane Multiplikation durch $\mu_k$. Das gibt die behauptete Anzahl.
+
+Die Hesse-Matrix von $G-F$ besteht dort aus Zweierblöcken mit Diagonale null und Nebendiagonale $(m-1)x_i^{m-2}-1\ne0$. Sie ist invertierbar und schickt den radialen Vektor nach $(m-2)dF$. Ihre Einschränkung auf den Tangentialraum des Quadrikkegels hat also genau den radialen Kern. Projektiv sind alle Singularitäten Knoten.
+\sub{Die einzige Auswertungsrelation}
+Es gilt $K_Q\otimes L^p=\cO_Q(pk)$. Auf dem vollständigen Gitter $(\{0\}\cup\mu_k)^{p+1}$ bilden Monome mit Einzelexponenten $0,\dots,k$ eine Funktionsbasis. Die invarianten Monome haben Gesamtgrad durch $k$ teilbar. Davon gibt es $t+1$, entsprechend allen Bahnen einschließlich des Ursprungs.
+
+Grad $pk$ realisiert alle diese Monome außer $1$ und $\prod_i x_i^k$. Man erhöht einen positiven Exponenten um ein Vielfaches von $k$. Umgekehrt reduziert $x_i^{k+1}=x_i$ jeden positiven Grad ohne konstanten Term. Die erhaltenen Monome bleiben nach Entfernen des Ursprungs unabhängig, da sie dort verschwinden. Das gibt Rang $t-1$. Eine Relation bilden die Gewichte $\prod_i w(x_i)$ mit $w(0)=-1$ und $w(\xi)=1/k$ für $\xi\in\mu_k$, denn die eindimensionalen Momente unter Grad $k$ verschwinden.
+
+Nach Snow [4] gilt (V), denn $m(j-q+1)>\max(0,2j-n)$. Die Zellzerlegung gibt $d_Q=1$. Die Ebene $y=0$ liegt in $D$ und hat primitive Projektion ungleich null. Sonst wäre ihre Klasse wegen Grad eins gleich $h^p/2$ mit nicht ganzzahligem Selbstschnitt $1/2$. Damit folgen Rang und Defekt eins. \hfill$\square$
+
+\pagehead{07 \quad EXAKTE GEGENPROBEN}{Fünf Kubiken auf derselben Quadrik}
+Schreibe $F=xy+ab+cd$ und summiere über die sechs Koordinaten $z$ bzw.\ die drei Paare $(u,v)=(x,y),(a,b),(c,d)$. Wir verwenden
+\[
+\begin{aligned}
+ G_0&=\sum z^3, \qquad G_{26}=\sum uv(u+v),\\
+ G_7&=16(x^2y+a^2b+c^2d)+48y^3+12b^3+3d^3,\\
+ G_8&=x(a^2+b^2)+y(c^2+d^2)+x^3+2y^3,\\
+ G_*&=5G_7+101G_0 .
+\end{aligned}
+\]
+\sub{Zwei glatte Schnitte und eine irreführende Reduktion}
+Für $G_0$ ergeben $3u^2=\lambda v$ und $3v^2=\lambda u$ in jedem nicht verschwindenden Paar $uv=\lambda^2/9\ne0$. Eine Summe aus einem, zwei oder drei solchen Beiträgen kann weder über $\C$ noch modulo 5 null sein. Da $G_*\equiv G_0\bmod 5$, ist auch $G_*$ über $\C$ glatt. In der Tat ist die projektive Inzidenz singulärer Punkte eigentlich über der Basis.
+
+Die Kubik $G_7$ ist das Sechzehnfache des Beispiels auf Seite 7 mit $p=2,m=3$. Die sieben Punkte sind durch $(x,a,c)\in\{0,1\}^3\setminus\{0\}$ und $y=b=d=0$ gegeben. Das Argument gilt auch modulo 101. Nach Normierung und mit den Koeffizienten von Seite 7 sind die von null verschiedenen Produkte gleich einem gemeinsamen Faktor mal $\pm 1,\pm 2,\pm 4$, je eines pro aktivem Paar. Ihre Summe kann nicht verschwinden.
+\panel{Modulo 101 definieren $G_*$ und $G_7$ denselben Divisor, da $G_*\equiv5G_7$. Über $\C$ hat nur $G_7$ die sieben Knoten. Die Reduktion entscheidet damit nicht, ob eine vorgegebene ganzzahlige Gleichung den gewünschten Schnitt liefert.}
+\sub{Acht und sechsundzwanzig Knoten}
+Bei $G_8$ erzwingt $\lambda=0$ die Gleichungen $x=y=0$ und $ab+cd=a^2+b^2=c^2+d^2=0$. Dies sind acht transversale Punkte mit $a=1$, $b=\epsilon i$, $c=t$, $d=\eta i t$, $t^2=-\epsilon\eta$ für $\epsilon,\eta=\pm1$. Die beiden unabhängigen Ableitungen von $a^2+b^2$ und $c^2+d^2$ auf der Fläche $ab+cd=0$ geben den invertierbaren gemischten Hesseblock.
+
+Für $\lambda=1$ erzwingt ein aktives Paar $(a,b)$ die Bedingung $x=\pm1/2$, entsprechend $(c,d)$ die Bedingung $y=\pm1/2$. Ohne aktive Paare gibt es keinen Punkt. Nur das erste ergäbe $y=3/8$ und $x=6y^2$, nur das zweite $x=3/4$ und $y=3x^2$. Beides widerspricht der jeweiligen Bedingung. Sind beide aktiv, ergibt $F=0$ die Gleichung $xy=x^3+2y^3$, unmöglich nach Multiplikation mit acht und Vergleich der Parität.
+
+Für $G_{26}$ ist $\lambda=0$ unmöglich. Bei $\lambda=1$ bleiben pro Paar $(0,0),(1,0),(0,1),(1/3,1/3)$. Die letzte Möglichkeit verbietet $F=0$. So bleiben $3^3-1$ Punkte, alle Hesseblöcke haben Determinante $-1$. Der radiale Test von Seite 7 gilt erneut.
+
+\lead{Geometrische Kontrolle.} $G_{26}$ enthält die Ebene $y=b=d=0$. Bei $G_8$ liegt die glatte Fläche $T=Q\cap\{x=y=0\}$ im Schnitt. Auf $\Bl_T Q$ ist $3h-E$ sehr ampel durch den Graphen von $[x:y]$. Die strikte Transformierte ist glatt, wie die lokalen Knotengleichungen zeigen. Ihr $H_4$ wird nach Dualität und Lefschetz von den Einschränkungen von $h,E$ erzeugt und surjiziert auf $H_4(D)$, wie auf Seite 5. Der Vorschub nach $Q$ wird von $3h^2,[T]=h^2$ erzeugt, hat also primitiven Rang null.
+
+\pagehead{08 \quad RECHNUNG UND ZERTIFIKATE}{Zwei Arten von Rangnachweisen}
+\sub{Die konkrete Differentialmatrix}
+Auf $Q^4$ gilt $\Omega_Q^3(6)\simeq T_Q(2)$ und $K_Q(9)=\cO_Q(5)$. Für $F_i=\partial_i F$ und $W_{ij}=F_j\partial_i-F_i\partial_j$ erzeugen $V=qW_{ij}$ mit quadratischen Monomen $q$ die globalen Schnitte von $T_Q(2)$. Die Eulerfolge liefert kubische Vertreter. Aus $V(F)=bF$ erhält man durch Abzug von $b$ mal dem halben Eulerfeld einen Vertreter mit $V(F)=0$. Die Relationen der unabhängigen Linearformen $F_i$ werden von Koszul-Relationen erzeugt.
+
+Bis auf eine gemeinsame Vorzeichenwahl ist das zu berechnende Polynom
+\[
+                     G\,W_{ij}(q)-2q\,W_{ij}(G)\pmod F.
+\]
+Dazu sei $\omega$ die Residuenform von $dz_1\wedge\cdots\wedge dz_6/F$ auf dem glatten Teil des Kegels und $T$ das Eulerfeld. Für $Y=V/G^2$ gilt $[Y,T]=4Y$ und $\mathcal L_T\omega=4\omega$. In $d(\iota_Y\iota_T\omega)$ heben sich die Gewichtsterme nach Cartan auf. Es bleibt $(\mathrm{div}_\omega Y)\iota_T\omega$. Da $W_{ij}(F)=0$ und $\mathrm{div}_\omega W_{ij}=0$, liefert Multiplikation mit $G^3$ die Formel.
+
+\begin{center}\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\sffamily Über $\C$ & $t$ & $\rk E_s$ & $\rk A_s$ & $\delta$ & $r_Q$\\
+\midrule
+$G_0$ & 0&0&155&0&0\\
+$G_7$ & 7&6&155&1&1\\
+$G_8$ & 8&7&154&1&0\\
+$G_{26}$ & 26&18&148&8&1\\
+$G_*$ & 0&0&155&0&0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\sub{Eine endliche Schranke für Existenz}
+Für ein Modell über $\Q$ fixiere eine vollständige affine Karte von (E) mit ganzzahligen Gleichungen. Offene Bedingungen werden mittels Inversenvariablen und erforderlichenfalls Eliminierung erfasst. Es gebe $N\ge1$ Variablen und $s'$ von null verschiedene Polynome vom Grad höchstens $D'\ge2$ mit logarithmischer Koeffizientenhöhe höchstens $H$. Setze als vergrößerte Schranke nach [6, Satz 1]
+\[
+ B=4N(N+1)(D')^N\bigl(H+\log s'+(N+7)D'\log((N+1)D')\bigr).
+\]
+Gibt es Lösungen derselben Karte modulo verschiedenen Primzahlen $\ell$ mit $\sum_\ell\log\ell>B$, so gibt es eine komplexe Lösung. Sonst enthielte das ganzzahlige Ideal eine Zahl $a\ne0$ mit $\log|a|\le B$. Jede dieser Primzahlen müsste $a$ teilen, ein Widerspruch. Die Schranke ist meist enorm. Sie garantiert weder die Hebung bestimmter Punkte noch einen Grad $m$, bei dem die Suche erfolgreich ist.
+
+\sub{Praktischer Nachweis für eine feste Gleichung}
+Bei einem exakten Kandidaten in Charakteristik null genügt für $\rk A_s\ge a_*$ ein einziger modulo einer guten Primzahl nicht verschwindender Minor der Größe $a_*$. Für die obere Schranke an $\rk E_s$ braucht man dagegen etwa exakte unabhängige Relationen über dem Definitionskörper. Ein zusätzlicher Rangabfall bei Reduktion kann sonst einen Defekt vortäuschen. Die Knoten und das Fehlen anderer Singularitäten müssen separat gesichert sein.
+
+\pagehead{09 \quad DWORK-SEXTIK}{Ein Ausschluss für alle Kontaktzahlen}
+Sei $\X\subset\PP^5$ die glatte vierdimensionale Sextik
+\[
+ a^6+b^6+c^6+d^6+e^6+f^6=10abcdef .
+\]
+Betrachte eine Hyperebene mit Gleichung $\lambda a+\mu b+\nu c=0$. Der Schnitt $Y$ habe höchstens gewöhnliche Doppelpunkte. Durch Permutation erfasst dies jede Hyperebene mit höchstens drei beteiligten Koordinaten. Die Gruppe
+\[
+ K=\{(d,e,f)\longmapsto(\xi d,\eta e,(\xi\eta)^{-1}f):\ \xi^6=\eta^6=1\}
+\]
+fixiert die ersten drei Koordinaten. Sie ist eine Untergruppe der Diagonalsymmetrien mit Produkt eins.
+\panel{\lead{Aussage.} Es gilt $\dim H^4(Y,\Q)^K=1$. Jede Flächenklasse aus $Y$ hat auf $\X$ nach Mittelung über die volle Diagonalgruppe primitive Projektion null. Dies gilt unabhängig von der Anzahl der Knotenbahnen.}
+\sub{Singuläre Punkte über einer Geraden}
+Auf der Basisgeraden in $\PP^2$ setze $S=a^6+b^6+c^6$, $B=abc$ und $w=def$. Ist $B$ identisch null, ist der Schnitt eine glatte Fermat-Sextik. An einer Singularität kann $(a,b,c)$ nicht der Nullvektor sein, denn die Ableitungen nach $d,e,f$ würden alle drei übrigen Koordinaten zum Verschwinden zwingen.
+
+Ebenso erzwingt $Bw=0$ über die Gleichungen $6d^6=6e^6=6f^6=10Bw$ das Verschwinden von $d,e,f$. Dort hätte die Hesse-Matrix des Schnitts in vier lokalen Variablen Rang höchstens eins. Das widerspricht der Knotenhypothese. Im Torus erhält man
+\[
+ u=d^6=e^6=f^6=\tfrac53 Bw,\qquad
+ w=\tfrac53\zeta B,\quad\zeta^3=1,\qquad S-\tfrac{25}3\zeta B^2=0.
+\]
+In logarithmischen Koordinaten der letzten drei Variablen ist der Hesseblock $36u I_3-6u J_3$ mit $J_3$ aus lauter Einsen. Seine Eigenwerte sind $36u,36u,18u$. Nach lokaler Elimination bleibt daher eine doppelte Nullstelle von $S-\tfrac{25}3\zeta B^2$ auf der Geraden. Jede solche Stelle liefert genau eine freie Bahn mit 36 Punkten. Der Basiswert legt $\zeta$ fest.
+\sub{Die Zahl der Bahnen ist höchstens sieben}
+Bei nicht konstantem $S/B^2$ wähle eine affine Koordinate $t$, die alle Kontakte erfasst. Jeder Kontakt ist Nullstelle von $B S'-2SB'$. Die Terme vom Grad acht heben sich auf, also hat das von null verschiedene Polynom Grad höchstens sieben. Ist $S/B^2$ konstant, gibt es entweder keinen Kontakt oder eine ganze singuläre Kurve. Letzteres ist ausgeschlossen.
+
+\lead{Folgerung.} Die benötigte Interpolation auf der Basisgeraden erfordert höchstens sieben unabhängige Werte. Seite 11 führt den Beweis zu Ende.
+
+\pagehead{10 \quad DWORK-SEXTIK}{Was die 36 Knoten tatsächlich beitragen}
+Hier ist $Y$ ein Sextikdivisor in $\PP^4$. Wir wenden Seite 3 auf diesen umgebenden projektiven Raum an. Bedingung (V) folgt aus der Bott-Formel, und $K_{\PP^4}\otimes\cO(12)=\cO(7)$. Der Defekt $b_4(Y)-1$ ist daher der Korang der Auswertung homogener Polynome vom Grad sieben an den Knoten [8].
+
+\sub{Alle Bahnen im invarianten Teil}
+Die Komposition aus Residuum und Rand auf Seite 3 ist $K$-äquivariant. Jede freie Bahn trägt in der Summe der lokalen Geraden genau eine invariante Dimension. Die Determinante der Wirkung auf die fünf Hyperebenenkoordinaten ist eins und die Sextikgleichung invariant. Somit entsprechen Polynome in $a,b,c$ vom Grad sieben invarianten Zählern. Sie erlauben unabhängige Werte an allen höchstens sieben Basisstellen. Der lokale Faktor aus Seite 3 ist jeweils ungleich null.
+
+Die Invariantenbildung ist über $\Q$ und $\C$ exakt. Der Rand trifft also alle invarianten lokalen Richtungen. Damit besitzt sein Kokern keine Invarianten. Dieser Kokern ist der Kern von $H^4(Y)\to H^4(Y\setminus\Sigma)$, dessen Quotient in $H^4(Y)$ Dimension eins hat. Die Hyperplanenpotenz liefert eine invariante Klasse ungleich null, also $\dim H^4(Y)^K=1$. Dual wird $H_4(Y)^K$ von einer linearen Schnittfläche erzeugt. Ihr Vorschub nach $\X$ ist $h^2$. Weil Mittelung über die volle Gruppe die $K$-Mittelung absorbiert, folgt die Aussage von Seite 10. \hfill$\square$
+
+\sub{Bei einer oder zwei Bahnen verschwindet der ganze Defekt}
+Für den Charakter $\xi^i\eta^j$ mit $0\le i,j<6$ betrachte die Monome
+\[
+       d^{(i+k)\bmod 6}e^{(j+k)\bmod 6} f^k,\qquad 0\le k<6.
+\]
+Die minimalen Grade $0,1,\dots,6$ treten mit Häufigkeiten $1,3,6,9,9,6,2$ auf. Auf jeder freien Bahn ist ein solches Monom ein von null verschiedenes Vielfaches des Charakters. Für jede Wahl bleibt mindestens ein Grad zur Interpolation auf der Basisgeraden. Das genügt für zwei verschiedene Basisstellen. So werden alle 36 beziehungsweise 72 Funktionswerte unabhängig getroffen. Damit ist $b_4(Y)=1$.
+
+\panel{\lead{Ein konkreter Schnitt.} Für $a+b+\tfrac23\sqrt{-3}\,c=0$ setze $a=t,b=1$. Die relevanten Polynome nach Multiplikation mit 64 sind
+\[
+ S_0=64(t^6+1)-27(t+1)^6,\qquad F_z=S_0+400z\,t^2(t+1)^2 .
+\]
+Es gilt $\gcd(S_0,S_0')=1$, $\gcd(F_1,F_1')=t-1$ und $\gcd(\mathrm{Res}_t(F_z,F_z'),z^2+z+1)=1$. Der Leitkoeffizient 37 schließt einen Kontakt im Unendlichen aus. Folglich gibt es genau eine Bahn mit 36 Knoten und keinen primitiven Beitrag, auch vor der Mittelung.}
+
+\pagehead{11 \quad PRÜFSTATUS UND QUELLEN}{Was als Nächstes bewiesen werden müsste}
+\sub{Eine Hürde beim Heben der Lösungen}
+Sei $K_X\otimes L^{p-1}$ global erzeugt und $\de>0$ unter (V). Dann ist die Auswertung $\mathrm{ev}_L:H^0(L)\to\bigoplus_{z\in\Sigma}L_z$ nicht surjektiv. Andernfalls würde Multiplikation mit einem an allen Knoten von null verschiedenen Schnitt von $K_X\otimes L^{p-1}$ die Surjektivität von $E_s$ ergeben. Ein solcher Multiplikator existiert über einem unendlichen Körper durch Vermeidung endlich vieler echter Unterräume.
+
+Bei den Gleichungen $s(z_i)=0$, $ds(z_i)=0$ mit variablen Punkten haben die Ableitungszeilen in den Punktvariablen invertierbare Hesseblöcke. Die Wertzeilen enthalten dort nur Nullen. Der Jacobi-Rang ist daher $nt+\rk\mathrm{ev}_L<(n+1)t$. Der übliche Hensel-Test mit vollem Zeilenrang für dieses gesamte Gleichungssystem scheitert somit für diese Konfigurationen. Dasselbe lineare Argument gilt für einen positiven Auswertungskorang über dem algebraischen Abschluss eines guten Restkörpers. Andere Hebungen bleiben möglich.
+
+\panel{\lead{Offener Schritt.} Aus der rationalen Hodge-Bedingung allein müsste man für beliebiges $X$ einen Schnitt mit genügend Relationen und maximalem Differentialrang gewinnen. Die Trägerkonstruktion auf Seite 5 setzt bereits algebraische Zyklen voraus. Auf $\X$ bleiben unter anderem Hyperebenen mit vier bis sechs beteiligten Koordinaten und höhergradige Divisoren zu untersuchen.}
+\sub{Reproduzierbarkeit}
+\texttt{python3 Hodge\_Rangtest.py} benötigt Python ab 3.10 und SymPy. Der Lauf prüft die aufgelisteten Punkte und Hesse-Ränge, die Auswertungen und die $315\times196$-Matrizen in Charakteristik null. Modulo 101 erfolgt zusätzlich die Rangberechnung vor Quotientieren mit 56 Zeilen für $F S_3$. Beim glatten $G_*$ wird die leere Punktliste aus Charakteristik null nicht als Liste der singulären Punkte der Reduktion interpretiert. Hinzu kommen 20 Monomzählungen, die Resultantenprüfung und ein Test der Charaktertafel modulo 13. Die geometrischen Argumente sind unbegutachtet und nicht formal verifiziert. Es wird keine Priorität beansprucht.
+
+\sub{Mathematische Bezugspunkte}
+{\small
+[1] P. Deligne, \href{https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf}{The Hodge Conjecture}. \href{https://www.claymath.org/millennium/hodge-conjecture/}{Problemstatus beim Clay Mathematics Institute}.
+
+[2] R. P. Thomas, \href{https://arxiv.org/abs/math/0212216}{Nodes and the Hodge conjecture}, §§ 2--4. M. Saito, \href{https://arxiv.org/abs/0806.1461}{Generalized Thomas hyperplane sections and relations between vanishing cycles}.
+
+[3] M. Mustaţă und M. Popa, \href{https://arxiv.org/abs/1605.08088}{Hodge ideals}, Satz D, Lemma 7.1 und anschließende Striktheitsaussage.
+
+[4] D. M. Snow, \href{https://doi.org/10.1007/BF01450932}{Cohomology of twisted holomorphic forms on Grassmann manifolds and quadric hypersurfaces}, Math. Ann. 276 (1986), 159--176.
+
+[5] The Stacks Project, \href{https://stacks.math.columbia.edu/tag/054K}{Chevalley's theorem}, Tag 054K.
+
+[6] T. Krick, L. M. Pardo und M. Sombra, \href{https://arxiv.org/abs/math/9911094}{Sharp estimates for the arithmetic Nullstellensatz}, Satz 1.
+
+[7] \textit{Was ein Knotenschnitt nachweist}, Abschnitt 1 bis 3 in der Begleitnotiz \texttt{examples.pdf}.
+
+[8] R. Kloosterman, \href{https://arxiv.org/abs/1503.05420}{Nodal complete intersection threefold with defect}, Proposition 4.7.\par}
+\end{document}

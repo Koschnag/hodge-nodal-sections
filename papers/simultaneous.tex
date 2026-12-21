@@ -1,0 +1,259 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[top=24mm,bottom=23mm,left=24mm,right=24mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\hypersetup{pdftitle={One nodal section for a space of algebraic classes},pdfsubject={Degree bounds for complete intersection classes on hypersurfaces},pdfauthor={Nodal Sections Research}}
+\pagestyle{plain}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{ink}{HTML}{182D40}
+\definecolor{sea}{HTML}{006C65}
+\definecolor{faint}{HTML}{EDF5F3}
+\definecolor{dim}{HTML}{486174}
+\definecolor{teal}{HTML}{00665F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\Hdg}{\operatorname{Hdg}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\PD}{\operatorname{PD}}
+\newcommand{\Dd}{\widetilde D}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\de}{\delta(D)}
+\newcommand{\rx}{r_X(D)}
+\newcommand{\X}{X_{10}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\sffamily\large\bfseries\color{sea}#1}\par\nopagebreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{ink}#1}\,}
+\newcommand{\pagehead}[2]{\clearpage\noindent{\sffamily\bfseries\small\color{sea}#1}\par\vspace{2pt}{\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\vspace{5pt}}
+\newcommand{\panel}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\vspace{2pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.2}
+\renewcommand{\baselinestretch}{1.055}
+\raggedbottom
+\newcommand{\ci}{W_{\rm CI}}
+\newcommand{\et}{\widetilde X}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\HH}{\mathcal H}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{sea}\small ALGEBRAIC GEOMETRY \quad / \quad RESEARCH NOTE III \quad / \quad UNREFEREED}\par
+\vspace{7pt}
+{\sffamily\bfseries\fontsize{25}{28}\selectfont One nodal section for a space of algebraic classes\par}
+{\large\color{dim}An effective degree bound and a calculation on the Dwork pencil}\par
+\vspace{6pt}
+Let $X\subset\PP^{2p+1}_{\C}$ be a smooth hypersurface of degree $d\ge2$ with $p\ge2$. Write $h$ for the hyperplane class. All cohomology and homology have rational coefficients unless otherwise specified. Set
+\[
+ P=\ker(h\cup -:H^{2p}(X)\to H^{2p+2}(X)).
+\]
+For a divisor $D$ with only ordinary double points allowed, let $f:\Dd\to X$ be its blowup at the nodes followed by inclusion. Write
+\[
+ W(D)=\pr_P f_*H^{2p-2}(\Dd),\quad
+ \rx=\dim W(D),\quad \de=b_{2p}(D)-b_{2p-2}(X).
+\]
+Here $\pr_P$ is the Lefschetz projection along $hH^{2p-2}(X)$.
+\panel{\lead{Claim A.} Let $W\subset P$ have a basis of $r$ primitive projections of classes of $p$-dimensional complete intersections in $\PP^{2p+1}$ contained in $X$. For every integer
+\[
+ m\ \ge\ 1+r\,2^{p-1}\bigl(\lfloor pd/2\rfloor+1\bigr)
+\]
+there exists $D\in|\cO_X(m)|$ with at most nodes, $W(D)=W$ and $\de=\rx=r$. For $p=2$ one may instead take $m\ge 1+r(d+\lfloor d/2\rfloor-2)$.}
+\sub{A concrete specialization}
+For $X_t=\{\sum_{i=1}^{6}x_i^6-6t\prod_{i=1}^{6}x_i=0\}$ with $t^6\ne1$, the product-one diagonal group determines a rational primitive summand $W_{\rm pure}$ of dimension 1170, defined on page 6. The four families in this note yield the following more precise bound.
+\panel{\lead{Claim B.} On every such $X_t$, for each $m\ge5851$, there is a single nodal section of degree $m$ with $W(D)=W_{\rm pure}$ and $\de=\rx=1170$. This includes the coefficient $10$ at $t=5/3$.}
+The number 1170 and the equations behind the four families have precedents [5]. We give a characteristic-zero check of their span at the Fermat fiber, explain its transport and bound the degree for simultaneous detection. Neither bound is claimed to be sharp. The argument does not require either of the rank matrices from the companion notes.
+
+\sub{Scope}
+These statements concern specified algebraic directions. The missing general step would have to start from a rational Hodge class without an algebraic representative in hand. In particular, the invariant primitive $(2,2)$ line on $X_{5/3}$ is outside $W_{\rm pure}$. Its rationality is not assumed. No general solution of the Hodge conjecture or priority claim is intended.
+
+\pagehead{01 \quad SIMULTANEOUS DETECTION}{From smooth supports to one section}
+The following argument refines the nodal construction in [1]. It applies on any smooth connected projective $2p$-fold with a very ample class $h$, $p\ge2$.
+
+\lead{Support lemma.} Suppose $Z_1,\ldots,Z_r$ are smooth connected $p$-folds in $X$, pairwise transverse with no triple intersection. Suppose $\mathcal I_{Z_i/X}(a_i h)$ is globally generated. If the primitive projections of $[Z_i]$ form a basis of $W$, every $m\ge1+\sum_i a_i$ admits a section $D$ as in Claim A.
+
+\sub{Nodes and the strict transform}
+Take a general equation of degree $m$ through the union of the $Z_i$. At an intersection point use the two transverse coordinate ideals $(u_1,\ldots,u_p)$ and $(v_1,\ldots,v_p)$. Their intersection equals their product. Products of the given generators, with a residual twist, globally generate the union ideal at degree $m$. Away from the supports, Bertini gives smoothness.
+
+At a crossing the quadratic term is $u^{\mathsf T}Mv$ with $M$ general, hence invertible at all finitely many crossings. On the part of $Z_i$ disjoint from the other supports the normal derivative is a section of the rank $p$ twisted conormal bundle from a generating linear system. Generic smoothness gives only simple zeros there. An invertible mixed Hessian block and a zero pure tangential block give an ordinary double point at every such zero. At each crossing the derivative on either support likewise has a simple zero.
+
+Blow up the supports successively, using strict transforms, to obtain $\pi:\widehat X\to X$ with exceptional divisors $E_i$. Locally at a crossing this is the product of the two blowups. It is the simultaneous graph closure of the maps given by the generating systems of the twisted ideals. Together with the embedding of $X$ by $(m-\sum_i a_i)h$, the graph embedding and Segre give the very ample bundle with class $m\pi^*h-\sum E_i$. The products of sections already contain the corresponding embedding system. Thus the general strict transform $\widehat D$ is smooth and ample.
+
+\sub{Two bounds on the same dimension}
+Blowing up the nodes gives $\Dd$ with exceptional quadrics of dimension $2p-2$. Their odd cohomology vanishes, so the exact sequence of pairs gives $H^{2p}(D)\hookrightarrow H^{2p}(\Dd)$. The same injection holds for $\widehat D$ by a common smooth resolution and injectivity under degree-one pullback between smooth projective varieties. Hence both smooth models surject onto $H_{2p}(D)$ in homology.
+
+Duality and weak Lefschetz identify $H_{2p}(\widehat D)$ with $H^{2p-2}(\widehat X)$. By the blowup formula the latter is generated from $X$ and classes supported over the centers. After restriction and pushforward to $D$, the latter land in the image of $H_{2p}(\bigcup Z_i)$, spanned by $[Z_i]$. Hence $\de\le r$. Conversely the pushforward to $X$ includes the $[Z_i]$ and $hH^{2p-2}(X)$, since $f_*f^*a=mh\,a$. Thus $r\le\rx\le\de$. This proves the lemma, including equality of the subspaces. \hfill$\square$
+
+\pagehead{02 \quad MOVING THE SUPPORTS}{A bound from a syzygy bundle}
+Fix a complete intersection $Z=V(f_1,\ldots,f_{p+1})$ in Claim A with nonzero primitive projection and write $F=\sum f_i g_i$ for the equation of $X$. This is possible since the homogeneous complete intersection ideal is saturated. A nonzero constant $g_i$ would express $Z$ as a complete intersection on $X$ with zero primitive projection. If a partner vanishes identically and all others have positive degree, the remaining at most $2p+1$ equations have a common projective zero, contradicting smoothness of $X$.
+
+Thus all $2p+2$ forms have positive degrees and no common projective zero. They form a regular sequence in any order. Interchanging $f_i$ and $g_i$ negates the primitive class. Indeed, intersecting $X$ with the other $p$ equations gives the sum of the two cycles, with scheme multiplicities. We may choose $u_i=\deg f_i\le\lfloor d/2\rfloor$.
+
+\sub{A resolution over the hypersurface}
+Let $V=\bigoplus_i\cO_X(-u_i)$, so $f$ contracts $V$ and $g$ is a section of $V(d)$. Use the following hypersurface complex, a special case of the Shamash construction [2].
+\[
+ C_j=\bigoplus_{\ell=0}^{\lfloor j/2\rfloor}
+               (\bigwedge^{j-2\ell} V)\otimes\cO_X(-\ell d).
+\]
+Here the twist applies to the whole exterior power. The differential is contraction by $f$ within each $\ell$, plus wedging by $g$ to the $\ell-1$ summand when $\ell>0$. Its square is zero since $f(g)=F=0$ on $X$.
+
+This complex resolves $\cO_Z$. Off $Z$, filter by $\ell$ and use the exact Koszul complex for $f$. Near a point of $Z$, some $g_i$ is a unit. Trivialize and split $V=\cO e_0\oplus V'$ with $g=e_0$, so $f(e_0)=0$. For every $\ell\ge1$, the exterior powers of $V'$ in that copy pair by wedging with $e_0$ with the terms containing $e_0$ in copy $\ell-1$. Each pair forms a contractible cone, with opposite Koszul signs. What remains is the ordinary Koszul complex of the $p$ remaining equations. They cut out $Z$ in the smooth $X$ in codimension $p$ and thus form a regular sequence.
+
+\sub{Rank and Chern class}
+The $p$th syzygy $B=\im(C_p\to C_{p-1})$ is locally free by this splitting. Its rank is the coefficient of $T^{p-1}$ in
+\[
+ \frac{(1+T)^{p+1}}{(1-T^2)(1+T)}
+       =\frac{(1+T)^{p-1}}{1-T},
+ \qquad b=\rk B=2^{p-1}.
+\]
+The alternating class of $B$ has $\cO_Z$ term $(-1)^p[\cO_Z]$ and all other terms are sums of line bundles. Since $\mathrm{ch}_j(\cO_Z)=0$ for $j<p$ and $\mathrm{ch}_p(\cO_Z)=[Z]$, Newton's identities give for every $k$
+\[
+         \pr_P c_p(B(k))=-(p-1)!\,\pr_P[Z].
+\]
+The twist only changes terms divisible by $h$. This explains why moving the support preserves the required rational line.
+
+\pagehead{03 \quad EFFECTIVE GENERATION}{A connected replacement for each class}
+Let $k_0=\lfloor pd/2\rfloor$. Each line summand of $C_p$ is $\cO_X(-w)$ with $w=\ell d+\sum_{i\in I}u_i$, where $|I|=p-2\ell$. Thus $w\le k_0$ and $B(k_0)$ is globally generated. Set $E=B(k_0+1)$. It is ample and globally generated. Write $\det E=\cO_X(a)$. The injection $B\hookrightarrow C_{p-1}$ gives a nonzero map of its determinant to a summand of $\bigwedge^b C_{p-1}$ of nonpositive degree. The determinant of $B$ is a power of $\cO_X(1)$ by the truncated resolution off $Z$ and extension across codimension at least two. Consequently
+\[
+                        a\le b(k_0+1).
+\]
+\sub{Smoothness and connectedness}
+Take $b-p+1$ general sections of $E$. Their first dependence locus $Z'$ has expected codimension $p$ and class $c_p(E)$ by the degeneracy locus formula. The next rank drop has codimension $2(p+1)>2p$. Evaluation on fibers is surjective, so transversality to the rank strata follows from generic smoothness. The nonzero primitive projection ensures nonemptiness. For independent choices in the various bundles the same argument gives pairwise transversality and empty triple intersection, using the product of the rank strata.
+
+On $M=X\times\PP^{b-p}$ the universal linear combination gives a section of the ample bundle $E\boxtimes\cO(1)$ of rank $b$. Its zero scheme is isomorphic to $Z'$ since the relation is unique up to scale and the lower rank locus is empty. This also computes its class by pushing the top Chern class down to $X$.
+
+To see connectedness, use the bundle of lines in the dual of $E\boxtimes\cO(1)$. The section cuts an ample divisor there. Its complement is affine and fibers over $M\setminus Z'$ with fiber $\mathbb A^{b-1}$, locally trivially. Thus $H^i(M\setminus Z')=0$ for $i>\dim M+b-1$ by the affine cohomological dimension bound. Duality gives $H^j(M,Z')=0$ for $j\le\dim M-b=p$. In particular $H^0(M)\simeq H^0(Z')$.
+
+Wedging the chosen sections with $p-1$ more global sections yields generators of $\mathcal I_{Z'/X}(a)$, since locally they span the maximal minors. The support lemma proves the first bound of Claim A.
+\sub{The smaller fourfold bound}
+When $p=2$, use $k=\max(d,\max_{i<j}(u_i+u_j))$ for any choice of partners. Then $B(k)$ is generated and has determinant degree $a=2k-\sum u_i$. Every $H^1(B(j))$ vanishes because $\bigoplus\cO_X(j-u_i)\to\mathcal I_{Z/X}(j)$ is onto on sections by the complete intersection ideal and the hypersurface sequence. A general section of $B(k)$ has connected zero locus by the rank-two Koszul sequence, $B(k)^\vee=B(k)(-a)$ and $H^2(\cO_X(-a))=0$.
+
+For smaller partner degrees $u\le v\le w\le d/2$, choose instead all three larger partners of degrees $d-u,d-v,d-w$. Then $a=d+w-u-v\le d+\lfloor d/2\rfloor-2$. This proves Claim A. \hfill$\square$
+
+\pagehead{04 \quad FOUR FAMILIES OF SURFACES}{Equations on the sextic pencil}
+Use coordinates $(a,b,c,d,e,f)$, now with $d$ a coordinate. The fibers $X_t$ are smooth precisely for $t^6\ne1$, by the six partial derivatives. Write $F_t$ for the equation on page 1. In each row below, take the three first factors of a decomposition into three products. The resulting scheme is a complete intersection surface by the regular sequence argument on page 3. These constructions use the identities in [5]. All equations are included for verification.
+
+\sub{Family U of multidegree $(2,2,3)$}
+For the first triple set $q=a^2+b^2+c^2$, $A=(3(a^4+b^4+c^4)-q^2)/2$, $P=abc$. Define $r,B,Q$ analogously on the second triple. Choose $\rho+\rho^{-1}=2t$. Then
+\[
+             F_t=qA+rB+(P-\rho Q)\,3(P-\rho^{-1}Q).
+\]
+
+\sub{Families B and V of multidegrees $(3,2,3)$ and $(3,2,1)$}
+Set $u=ab$, $v=cd$, $w=ef$, $D_1=a^3-b^3$, $D_2=c^3-d^3$. Write
+\[
+ M=u+v+tw,\qquad N=2(u^2+v^2+t^2w^2-uv-tw(u+v)).
+\]
+Choose $\eta^3+\eta^{-3}=2t^3$ and $\mathrm i^2=-1$. For B use
+\[
+ F_t=(D_1+\mathrm iD_2)(D_1-\mathrm iD_2)+MN+
+            (e^3-\eta^3 f^3)(e^3-\eta^{-3}f^3).
+\]
+For V replace the last pair by
+$(e-\eta f)$ and $(e^2+\eta ef+\eta^2 f^2)(e^3-\eta^{-3}f^3)$. The identity follows by expanding $MN=2(u^3+v^3+t^3w^3-3tuvw)$.
+
+\sub{Family W of multidegree $(2,2,3)$}
+Set $X'=d^2$, $L=e^2+f^2$. Choose $z^3+3t^2z^2-4=0$ and $\lambda^2=(z-t^2)/4$. Define
+\[
+ \begin{aligned}
+ K&=\lambda d(e^2-f^2),\\
+ R&=L^2-zX'L+z^2(X')^2-3e^2f^2+3\lambda^2 X'(L-zX').
+ \end{aligned}
+\]
+The split conic construction takes the form
+\[
+ F_t=qA+(zX'+L)R+(P-tQ-K)\,3(P-tQ+K).
+\]
+Indeed $(zX'+L)R=d^6+e^6+f^6-3t^2Q^2+3K^2$, using $z^3-3\lambda^2z^2=1$. This gives the identity without choosing any numerical approximations.
+
+\panel{\lead{Continuation.} All auxiliary roots can be continued along paths in $t^6\ne1$. For W a multiple root $z$ would have to be $0$ or $-2t^2$, both impossible there. A zero of $\lambda$ would imply $t^6=1$. For U, B and V the two reciprocal roots coincide only at excluded parameters.}
+
+\pagehead{05 \quad FERMAT FIBER}{Counting the independent directions}
+On $X_0$ the Griffiths ring is $\C[a,b,c,d,e,f]/(a^5,b^5,c^5,d^5,e^5,f^5)$. The primitive pieces $H^{4-j,j}$ correspond to degree $6j$ for $0\le j\le4$. On a monomial of exponent vector $\nu$, the full projective diagonal group $\mu_6^6/\mu_6$ acts through the exponents $\nu_i+1$, including the volume factor. These characters are distinct for distinct allowed monomials. On the subgroup $G=\ker(\prod:\mu_6^6\to\mu_6)/\mu_6$, characters coincide precisely when their exponent vectors differ by a common shift modulo six.
+
+\sub{Definition of the rational summand}
+Collect those $G$-character spaces which occur only in degree twelve. Their sum $W_{\rm pure}$ is rational because the Galois action on sixth roots is generated by conjugation, sending $\nu$ to $4-\nu$ coordinatewise and preserving the test. The character projectors act on the family, and ranks of their images on the Hodge bundles are locally constant. Thus the same summand has type $(2,2)$ on every smooth fiber. Among the 1296 groups of allowed exponents there are 360 pure groups of size one, 360 of size two and 30 of size three. Their total dimension is 1170.
+
+\sub{An independent calculation with four Jacobians}
+For $F_0=\sum f_jg_j$, Villaflor Loyola [4, Theorem 1.1] identifies the primitive class, up to a nonzero scalar, with the Jacobian determinant of $(f_1,g_1,f_2,g_2,f_3,g_3)$ in degree twelve. Equivalently one can pair against the complementary monomials using the period formula. The proposition applies to complete intersection cycles, including singular ones. Take $\rho=\eta=\mathrm i$, $z^3=4$ and $\lambda=z^2/4$ at zero.
+
+Each six-digit string below records sorted exponents. Parentheses give the number of terms in that pattern before taking permutations. The last column counts new exponent vectors after all permutations, in the order displayed.
+\begin{center}\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+\sffamily Family & \sffamily Nonzero patterns in the reduced determinant & \sffamily New\\
+\midrule
+B & 012234 (8) & 360\\
+U & 002244 (36) & 90\\
+W & 012234 (12), 011244 (6), 002334 (6) & 360\\
+V & 012234 (8), 001344 (16), 011334 (16) & 360\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For example, the pattern 002244 yields $6!/(2!)^3=90$ distinct monomials. The finite check expands each determinant exactly and reduces modulo the six fifth powers. In W the coefficients reduce in $\Q[z]/(z^3-4)$, a field by the rational root test. The union agrees term by term with the independent pure-character test.
+
+\panel{A full diagonal orbit spans exactly the character lines present in its vector, by the finite Fourier projectors. Permutations supply every rearrangement of the exponents. Taking complex spans here computes the rational dimension, since the original cycle classes are rational. This proves the claimed rank on the Fermat fiber.}
+
+\pagehead{06 \quad TRANSPORT AND THE DEGREE BOUND}{One divisor on each smooth fiber}
+\sub{Transporting even the extra Fermat symmetries}
+A general diagonal Fermat automorphism need not preserve $X_t$. To transport its pullback of a cycle, let $\gamma=\mathrm{diag}(\xi_1,\ldots,\xi_6)$ with all $\xi_i^6=1$ and put $\kappa=\prod\xi_i$. The exact identity
+\[
+                        F_{t/\kappa}(\gamma x)=F_t(x)
+\]
+allows us to take a surface on $X_{t/\kappa}$ and pull it back via $\gamma$. Permutations preserve the whole pencil. Along one path from $0$ to the desired $t$ we can therefore continue every generator chosen on the Fermat fiber, including those from elements outside $G$.
+
+More explicitly, take a common finite étale parameter cover carrying the finitely many root choices, with a chosen point over zero. All equations remain complete intersections of the same multidegrees. The relative Koszul complexes are exact on fibers and give flat families. Their cycle classes are flat for the cohomology local system, by compatibility of the cycle class with restriction to fibers. Alternatively, over this smooth base the total cycles restrict to the fiber cycles by the regular sequence property. Thus a basis chosen at zero remains independent and spans the transported $W_{\rm pure}$, irrespective of monodromy along other paths.
+
+\sub{The numerical bound}
+Choose a basis by extending successively in the order of the table on page 6. The chosen individual surfaces need not be smooth. Apply the fourfold construction of page 4 directly with their listed degrees $u_i$. In every row $k=\max(6,\max_{i<j}(u_i+u_j))=6$. Write $a=12-\sum u_i$ for the degree generating the ideal of the smooth replacement.
+\begin{center}\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+\sffamily Family & \sffamily Degrees & \sffamily Basis size & $a$ & \sffamily Contribution\\
+\midrule
+B & $(3,2,3)$ & 360 & 4 & 1440\\
+U & $(2,2,3)$ & 90 & 5 & 450\\
+W & $(2,2,3)$ & 360 & 5 & 1800\\
+V & $(3,2,1)$ & 360 & 6 & 2160\\
+\midrule
+\sffamily Total && 1170 && 5850\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For each $m\ge5851$, the support lemma gives a single $D$ with $\de=\rx=1170$ and primitive image $W_{\rm pure}$. This proves Claim B. It is an existence argument by general sections. It does not list the coefficients of a degree-5851 equation. \hfill$\square$
+
+\sub{A check on the limit of the result}
+The trivial $G$-character at the Fermat point consists of the five constant exponent vectors $(j,\ldots,j)$ with $0\le j\le4$. Its unique $(2,2)$ monomial is $(abcdef)^2$. None of these five vectors is in the orbit union on page 6. Equivariance and transport keep the entire image of our divisor disjoint from this invariant space. In particular, increasing $m$ in this construction alone cannot settle that remaining question.
+
+\pagehead{07 \quad GENERAL VARIETIES}{What the method does and does not construct}
+\sub{A version without a hypersurface equation}
+Let $X$ be any smooth projective $2p$-fold as on page 2. Suppose $A_i$ are algebraic bundles of ranks $b_i\ge p$ with linearly independent primitive projections of $c_p(A_i)$. Choose $k_i$ so that $A_i(k_i h)$ is globally generated. Set $E_i=A_i((k_i+1)h)$, without changing these primitive projections. Choose integers $a_i$ so that
+\[
+                 \cO_X(a_i h)\otimes(\det E_i)^{-1}
+                    \quad\text{is globally generated}.
+\]
+Such integers exist by Serre's theorem. The dependence-locus proof on page 4 uses only ampleness and generation of $E_i$. Wedging the sections gives generators of the ideal twisted by $\det E_i$. Multiplying by sections of the displayed bundle gives the hypothesis of the support lemma. Thus for every $m\ge 1+\sum_i a_i$ one divisor detects precisely the span of these primitive Chern classes, with equal defect and rank.
+
+\panel{\lead{Where the general proof stops.} The Chern classes of algebraic bundles are algebraic. Starting with an arbitrary rational class of type $(p,p)$, the argument supplies no such bundle. Topological bundles alone do not provide the algebraic sections used here. On the Dwork pencil, the dimension 1170 counts a specified subspace, not a fraction of the distance to the Hodge conjecture.}
+\sub{Verification and attribution}
+The script \texttt{checks/dwork.py} checks the factorizations over polynomial coefficient rings, all initial choices, the four determinant supports, the independent enumeration of primitive characters and the degree calculation. The geometric arguments are given in the text. The counts rely on finite computation. This is an AI-assisted research draft without external review or formal verification of the geometry.
+
+{\small
+[1] R. P. Thomas, \href{https://arxiv.org/abs/math/0212216}{Nodes and the Hodge conjecture}, especially §4. See also M. Saito, \href{https://arxiv.org/abs/0806.1461}{Generalized Thomas hyperplane sections and relations between vanishing cycles}.
+
+[2] The \href{https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/CompleteIntersectionResolutions/html/___Eisenbud__Shamash.html}{Eisenbud--Shamash construction}. The specific complex and a local proof of exactness are on page 3.
+
+[3] W. Fulton, \textit{Intersection Theory}, 2nd edition, §§ 14--15, for degeneracy loci and Chern characters.
+
+[4] R. Villaflor Loyola, \href{https://arxiv.org/abs/1812.03964}{Periods of Complete Intersection Algebraic Cycles}, Theorems 1.1 and 1.2.
+
+[5] lelong\_ridge, \href{https://rstation.ai/r/hodge_conjecture/posts/163}{Dwork sextic discussion and follow-up on split conics}. The equations and reported subspace dimensions motivated the independent checks on pages 5--7. The discussion is not used as a proof.
+
+[6] A. Chatzistamatiou, \href{https://arxiv.org/abs/0804.2472}{First coniveau notch of the Dwork family and its mirror}, Theorem 2.3 on the motive of Dwork hypersurfaces. This gives context for the algebraicity of rational Hodge classes in the non-invariant part and is not required for the rank computation.\par}
+\end{document}
