@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Research log on the general conjecture
+
+[First jets and a proposed interpolation test](research/jet-interpolation.md) · [Examples and inverse calculations](research/jet-tests.md) · [Exact checks](checks/hodge_inverse.py)
+
+For a smooth projective $2p$-fold and a sufficiently high power of a polarization, the working argument encodes a primitive $(p,p)$ class by a polynomial on pairs $(x,s)$ with $s(x)=ds(x)=0$. It relates nonzero restriction to a nodal divisor to a failure of interpolation at its nodes. The missing step is to produce a **common** suitable section from rational Hodge data. The log proves a weaker interpolation statement with different sections and explains why its extension to a common section for all complex classes would be false.
+
+The examples include product grids in every even dimension. On the coefficient-ten fourfold the calculation recovers the quadric from the full class, gives a 126-dimensional marked Hodge germ on a transverse slice and raises the proposed lower bound for the algebraic primitive span to **1276**, including the previous 1170 directions. These consequences depend on the geometric arguments in the linked drafts. A further comparison matches the full transported endpoint class of R–S. The new material is recorded as working notes only.
+
 ## New draft on the coefficient-ten fourfold
 
 [Read the seven-page proof draft](papers/nodal-quadric.pdf) · [TeX source](papers/nodal-quadric.tex) · [Exact checks](checks/nodal_quadric.py) · [Review questions](research/next-run.md)
@@ -156,7 +164,7 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH and the arithmetic for AI–AL. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH the arithmetic for AI–AL and the inverse tests in the research log. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py

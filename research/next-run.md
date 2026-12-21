@@ -2,13 +2,23 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Positive construction to review first
+## Current priority — the general rational Hodge conjecture
+
+Work from [the first-jet calculation](jet-interpolation.md) and [its controls](jet-tests.md). The coefficient-ten search below is retained as a test case.
+
+1. Audit the polynomial class in §2 against the Dolbeault construction in §3. Independently check the mixed Hodge filtration index $p+1$, the normal circle used twice and the local correction before applying Stokes in §5. Verify the argument on a non-hypersurface example.
+2. For $X,H,m$ fixed, write $B=H^0(K_X L^p)$ and take the first-jet incidence subspaces $R_x$. Study point sets $Z$ of size at most $1+\dim B$ with minimally dependent evaluations, testing the Hessians and the residual base locus on $W_Z=\bigcap R_x$. A nonzero restriction of $f_{\alpha,Z}$ to this space gives a candidate. The nodal open set must also be nonempty.
+3. For the existence proof, identify precisely where rational Betti periods enter. Arbitrary complex classes already fail the proposed common-section conclusion on a very general sextic fourfold. A proof using only nonzero complex linear functionals would encounter that counterexample. In particular a finite interpolation witness with several different sections does not suffice.
+4. Test approaches on a rational Hodge class without supplying its support to the reconstruction. Include a control where the full class has a low-degree annihilator but a group projection has none. A positive detection tests a pairing. It does not by itself identify a preassigned class with a supported cycle.
+
+## Earlier positive construction on the special sextic
 
 The [nodal quadric argument](../papers/nodal-quadric.pdf) is a proposed solution to the **invariant line problem at coefficient ten**. Its [source](../papers/nodal-quadric.tex) is standalone. The algebraic cycle is defined through the resolution of the section. Independent verification is the priority. A proof for this line alone would leave the full Hodge conjecture open.
 
 ```sh
 python3 -B checks/nodal_quadric.py
 python3 -B checks/nodal_rank.py
+python3 -B checks/hodge_inverse.py
 python3 -B checks/orbit_euler.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --archive --dihedral --catalog
 ```
