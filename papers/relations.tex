@@ -1,0 +1,214 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[top=24mm,bottom=23mm,left=24mm,right=24mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\hypersetup{pdftitle={Which nodes carry a Hodge class?},pdfsubject={Algebraic lines, partial smoothings and vanishing cycles on the Dwork pencil},pdfauthor={Nodal Sections Research}}
+\pagestyle{plain}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{ink}{HTML}{182D40}
+\definecolor{sea}{HTML}{006C65}
+\definecolor{faint}{HTML}{EDF5F3}
+\definecolor{dim}{HTML}{486174}
+\definecolor{teal}{HTML}{00665F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\Hdg}{\operatorname{Hdg}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\PD}{\operatorname{PD}}
+\newcommand{\Dd}{\widetilde D}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\de}{\delta(D)}
+\newcommand{\rx}{r_X(D)}
+\newcommand{\X}{X_{10}}
+\newcommand{\sub}[1]{\par\vspace{5pt}{\sffamily\large\bfseries\color{sea}#1}\par\nopagebreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{ink}#1}\,}
+\newcommand{\pagehead}[2]{\clearpage\noindent{\sffamily\bfseries\small\color{sea}#1}\par\vspace{2pt}{\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\vspace{5pt}}
+\newcommand{\panel}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\vspace{2pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.2}
+\renewcommand{\baselinestretch}{1.055}
+\raggedbottom
+\newcommand{\HH}{\mathcal H}
+\newcommand{\A}{\mathcal A}
+\newcommand{\R}{\mathcal R}
+\newcommand{\supp}{\operatorname{supp}}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{sea}\small ALGEBRAIC GEOMETRY \quad / \quad RESEARCH NOTE IV \quad / \quad UNREFEREED}\par
+\vspace{7pt}
+{\sffamily\bfseries\fontsize{25}{28}\selectfont Which nodes carry a Hodge class?\par}
+{\large\color{dim}Algebraic lines, partial smoothings and a calculation on the Dwork pencil}\par
+\vspace{5pt}
+A nodal divisor can carry a class that disappears when just one node is smoothed. We describe how to arrange this for a given algebraic direction. When several directions are prescribed, we compute which linear combinations survive any given small deformation.
+
+\sub{Setup}
+Let $X$ be a smooth connected complex projective variety of dimension $2p$, $p\ge2$, and $h$ a very ample class. Use rational coefficients. Project $H^{2p}(X)$ along $hH^{2p-2}(X)$ onto $P=\ker(h\cup -)$ by hard Lefschetz. Denote by $\A$ the projection of the classes of rational algebraic cycles of codimension $p$.
+
+For $D\in|mh|$ with at most ordinary double points, let $W(D)$ be the primitive projection of the image of $H_{2p}(D)$ in $H_{2p}(X)$, using duality on $X$. Set $\de=b_{2p}(D)-b_{2p-2}(X)$. A relation is a rational linear dependence among the vanishing spheres of the nodes in one nearby smooth section. Its support is the set of its nonzero coefficients.
+
+\panel{\lead{A single line.} For every $0\ne\alpha\in\A$ and every sufficiently large $m$ there is a $D$ with $W(D)=\Q\alpha$ and $\de=1$. Its unique relation up to scale uses every node. In any sufficiently small deformation in $|mh|$ smoothing even one node, both the defect and the primitive image vanish.}
+
+\lead{Converse for fourfolds.} If $p=2$, a nonzero primitive rational Hodge class $\alpha$ is algebraic if and only if $\Q\alpha=W(D)$ for some such defect-one divisor. The forward proof allows a signed combination of cycles. The reverse proof uses the Lefschetz $(1,1)$ theorem twice.
+
+\sub{What changes with 1,170 directions}
+For the simultaneous sections constructed in Note III on a smooth Dwork sextic fourfold, the smallest possible support of a nonzero relation is
+\[
+                        36(m^2-4m+9),\qquad m\ge5851.
+\]
+At $m=5851$ this gives $1{,}231{,}589{,}016$ nodes. This is a minimum within the relation space of the constructed section. It is neither the total node count nor a minimum over all sections of that degree.
+
+\lead{Limit.} Even in dimension four one would still have to produce a suitable divisor from the Hodge condition alone. The construction below begins with a cycle. It gives no such step for an arbitrary Hodge class.
+
+\pagehead{01 \quad TOPOLOGY}{The effect of smoothing a subset of nodes}
+Write $n=2p-1$ and let $\Sigma$ be the nodes of $D$. Remove the interiors of disjoint small Milnor balls, leaving an exterior $M$ with boundary $\coprod_{z\in\Sigma}L_z$. Near $D$, the exterior and its inclusion into $X$ are unchanged up to isotopy by transversality and proper submersion with boundary. The holomorphic Morse lemma with parameters makes each interior either a cone on $L_z$ or a smooth Milnor fiber $F_z$, according to the critical value. Compactness excludes new singularities elsewhere.
+
+\sub{Local groups}
+After a phase change the smoothing has equation $\sum w_i^2=\epsilon>0$. Writing $w=x+\mathrm i y$ gives $x\perp y$ and $|x|^2=\epsilon+|y|^2$. The pair $(x/|x|,y)$ identifies the truncated fiber with a tangent disk bundle of $S^n$. Its sphere boundary is identified with the link. Since $n\ge3$ is odd, the Euler class is zero. The sphere bundle sequence gives
+\[
+ H_{n+1}(L_z)=0,\qquad
+ H_n(L_z)\ \xrightarrow{\ \sim\ }\ H_n(F_z)=\Q .
+\]
+Choose generators up to sign. Write $\R$ for the kernel of the inclusion map
+\[
+                 \Q^\Sigma=\bigoplus_z H_n(L_z)\longrightarrow H_n(M).
+\]
+
+\sub{A common exterior for all nearby sections}
+Let $D'$ be any sufficiently close section and $S\subseteq\Sigma$ the nodes that persist, allowing their positions to move. Regard $\Q^S$ as vectors extended by zero. Mayer--Vietoris gives
+\[
+ 0\longrightarrow H_{n+1}(M)\longrightarrow H_{n+1}(D')
+   \xrightarrow{\partial} \R\cap\Q^S\longrightarrow 0.
+\]
+Indeed all interiors have zero $H_{n+1}$. On $H_n$ the component into each smoothed interior is an isomorphism, forcing a zero there. For a fully smooth nearby $D_*$ the same sequence identifies $H_{n+1}(M)$ with $H_{n+1}(D_*)$. Its dimension is $b_{2p-2}(X)$ by duality and weak Lefschetz. Its image in $X$ is dual to $mhH^{2p-2}(X)$ by the projection formula.
+
+In degree $n$, $H_n(M)$ injects into $H_n(D_*)$. Indeed a vector $(v,0)$ in the image from the links in $H_n(M)\oplus\bigoplus H_n(F_z)$ must vanish. The vanishing spheres correspond, up to sign, to the images of the link generators in this injected subspace. Thus $\R$ is exactly their relation space.
+
+\panel{It follows that $\delta(D')=\dim(\R\cap\Q^S)$. The map from this subspace to the primitive cohomology of $X$ is the restriction of the map for $D$. To see this, represent the boundary vector by link cycles bounding a chain in $M$, then cap in the balls. The caps give the same class in $X$ since the balls are contractible. Changing the exterior chain adds a class with zero primitive projection.}
+
+\pagehead{02 \quad ALGEBRAIC INPUT}{Isolating a prescribed rational line}
+Fix a basis $\alpha_1,\ldots,\alpha_r$ of any rational subspace of $\A$. We produce one connected moving support per basis vector. This matters when an input is a difference of cycle classes and neither summand projects to the prescribed line.
+
+\sub{From a signed cycle to one bundle}
+For a basis vector $\alpha$, clear denominators and take a cycle $Z=\sum n_j Z_j$ with primitive projection $N\alpha$, $N>0$. In $K_0(X)$ put $v=\sum n_j[\cO_{Z_j}]$. The leading term formula for the Chern character gives $\mathrm{ch}_{i}(v)=0$ for $i<p$ and $\mathrm{ch}_p(v)=[Z]$. Smoothness and projectivity give finite locally free resolutions, so $v=[A]-[B]$ for algebraic bundles $A,B$.
+
+Generate $B^\vee(th)$ by $s$ sections for $t$ large. Dualizing and twisting gives a subbundle $B\hookrightarrow\cO_X(th)^s$ with locally free quotient $C$. For $E_0=A\oplus C$ we have $[E_0]=v+s[\cO_X(th)]$. Increase $s$ if needed so that $s=\rk E_0\ge p$. For $E=E_0(kh)$, Newton's identities yield
+\[
+            c_p(E)=\binom{s}{p}(t+k)^p h^p+(-1)^{p-1}(p-1)!\,[Z].
+\]
+Indeed the Chern character agrees with that of $s$ copies of $\cO_X((t+k)h)$ in codimensions below $p$, and differs by $[Z]$ in codimension $p$. Thus the primitive projection is $(-1)^{p-1}(p-1)!\,N\alpha$. Choose $k$ so that $E$ is ample and globally generated.
+
+The determinant of $v$ is trivial off the union of the $Z_j$. Its trivialization extends uniquely across codimension at least two on smooth $X$. Hence $\det E=\cO_X(s(t+k)h)$.
+
+\sub{A smooth connected support}
+By Note III, pp.~4 and 8, the dependence locus of $s-p+1$ general sections of $E$ is a smooth connected $p$-fold $T$ of class $c_p(E)$. In brief, evaluation is surjective, the next rank drop has codimension $2p+2$, and the nonzero projection forces nonemptiness. The relation among sections identifies $T$ with the zero scheme of the universal combination on $X\times\PP^{s-p}$. Its bundle $E\boxtimes\cO(1)$ is ample, giving connectedness by the affine complement argument of Note III. Independent choices give transverse $T_i$ with no triple intersection.
+
+For each input take $a_i=s_i(t_i+k_i)$ with the choices above. Wedging the chosen sections with $p-1$ further sections generates $\mathcal I_{T_i/X}(a_i h)$ by the maximal minors. The support lemma of Note III, p.~2, gives for every $m\ge1+\sum_i a_i$ a general section through the union, with only nodes and
+\[
+ \de=\dim W(D)=r,\qquad
+ W(D)=\langle \beta_i=\pr_P[T_i]\mid 1\le i\le r\rangle .
+\]
+That lemma uses the ample strict transform on the successive blowups to bound the defect from above. Independence of the $\beta_i$ gives the opposite inequality. Page 2 now identifies $\R$ with $W(D)$. The boundaries of the $[T_i]$ are a basis of $\R$, mapped to the $\beta_i$. We retain this normalization in the next calculation.
+
+\pagehead{03 \quad LOCAL COEFFICIENTS}{Which combinations survive?}
+Each node lies on one support $T_i$ or at a transverse intersection $T_i\cap T_j$. The link generator at a node is only defined up to sign. With suitable choices the relation corresponding to $\sum c_i\beta_i$ has coordinates
+\[
+   \rho_z(c)=
+   \begin{cases}
+     c_i & z\text{ on }T_i\text{ alone},\\
+     c_i+(-1)^p c_j & z\in T_i\cap T_j,\ i<j .
+   \end{cases}
+\]
+\lead{Proof of the signs.} In the blowup of a node the exceptional quadric $Q^{2p-2}$ has normal bundle $\cO_Q(-1)$. The link is its circle bundle. The homological Gysin sequence identifies $H_{2p-1}(L_z)$ with $H_{2p-2}(Q)$ modulo the hyperplane cap image of $H_{2p}(Q)$, since $Q$ has no odd homology. The two classes of maximal linear spaces span the middle group. Their sum is dual to $h_Q^{p-1}$, the generator of the cap image up to scale, so they give opposite nonzero generators in the quotient.
+
+The strict transform of $T_i$ meets $Q$ transversely along its projectivized tangent plane $\PP^{p-1}$. Its link is the circle transfer of that plane with multiplicity one. At a crossing the two planes are disjoint. They have the same ruling for even $p$ and opposite rulings for odd $p$. Indeed a maximal plane has self-intersection given by the coefficient of $t^{p-1}$ in $(1+t)^p/(1+2t)$, from its normal sequence in $Q$. This is $(1-(-1)^p)/2$. Its intersection with the other ruling is one minus this number. This proves the formula. \hfill$\square$
+
+\sub{A rule for a partial smoothing}
+Make a graph with one vertex per support. For each smoothed crossing add an edge. Mark a vertex if any node lying on that support alone has been smoothed. By page 2 a surviving vector must vanish on marked vertices and satisfy $c_j=(-1)^{p+1}c_i$ on edges. Each connected component without a mark contributes one dimension, except that for even $p$ an odd cycle kills that component. This gives both $\delta(D')$ and $\dim W(D')$. It does not assert that every pattern of smoothing occurs.
+
+\panel{\lead{One support.} All entries of its relation are nonzero. Smoothing even one node forces $c_1=0$. This proves the forward claim on page 1.}
+\sub{Why the converse holds on every fourfold}
+For $p=2$, blow up the nodes to get $f:\Dd\to X$ via $D$. The map $H^4(D)\to H^4(\Dd)$ is injective by the pair sequences since $H^3$ of each exceptional quadric vanishes. Hence $W(D)=\pr_P f_*H^2(\Dd)$ by duality. A rational Hodge vector in this image has a rational $(1,1)$ lift by semisimplicity of polarizable Hodge structures, with the Gysin shift understood. This lift is algebraic by Lefschetz $(1,1)$. Its pushforward differs from the target by $h\gamma$, where $\gamma\in H^2(X,\Q)$ has type $(1,1)$ by hard Lefschetz. A second application of $(1,1)$ finishes the proof. \hfill$\square$
+
+\pagehead{04 \quad DWORK SEXTICS}{Counting the nodes on each surface}
+On $X_t=\{\sum_{i=1}^{6}x_i^6=6t\prod_{i=1}^{6}x_i\}$ with $t^6\ne1$, take precisely the basis choices, twists and general moving surfaces of Note III, pp.~5--7. In particular use the indicated first factors of each pair. The four families span a specified 1,170-dimensional rational subspace. Fix $m\ge5851$ and form its simultaneous section. We need the number of nodes on one moving surface, including those shared with other surfaces.
+
+\sub{From the original complete intersection to its replacement}
+Write $Z$ for an original complete intersection of degrees $u_1,u_2,u_3$ and put
+\[
+ e=u_1u_2u_3,\quad s=\sum u_i,\quad
+ C=36-6s+\sum_{i<j}u_i u_j,\quad a=12-s .
+\]
+The three equations give an exact sequence on $X_t$
+\[
+ 0\longrightarrow B\longrightarrow\bigoplus_i\cO(-u_i)
+    \longrightarrow\mathcal I_{Z/X_t}\longrightarrow0 .
+\]
+With $E=B(6)$, the rank-two bundle of Note III, its general section has smooth zero surface $T$ with normal bundle $E|_T$. By the Chern class sequence, using $c_2(\mathcal I_{Z/X_t})=[Z]$, we have
+\[
+ c_1(E)=ah,\qquad [T]=c_2(E)=Ch^2-[Z],\qquad q=\deg T=6C-e .
+\]
+The normal sequence of $Z$ in the ambient projective space surjects onto $\cO_Z(6)$ via the three partner forms. They have no common zero on $Z$. Thus $Z\subset X_t$ is a regular embedding, including for singular $Z$. Its normal bundle has total Chern class $\prod_i(1+u_i h)/(1+6h)$ on $Z$. Self-intersection gives $[Z]^2=eC$ and then $[T]^2=6C^2-2Ce+eC=qC$, where products of middle classes denote intersection numbers.
+
+\sub{All the zeros of the normal derivative}
+On $T$ the normal derivative of the defining equation is a section of $E^\vee(m)|_T$. The generality condition of the support lemma gives simple zeros, also at crossings. Its second Chern number therefore counts all nodes on $T$, each once on this surface.
+\[
+                        n_T(m)=q(m^2-am+C).
+\]
+\begin{center}\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Family & Degrees & Count & $e$ & $a$ & $C$ & $q$ & $n_T(5851)$\\
+\midrule
+B & $(3,2,3)$ & 360 & 18 & 4 & 9 & 36 & $1{,}231{,}589{,}016$\\
+U and W & $(2,2,3)$ & 450 & 12 & 5 & 10 & 48 & $1{,}641{,}837{,}888$\\
+V & $(3,2,1)$ & 360 & 6 & 6 & 11 & 60 & $2{,}051{,}946{,}360$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+A crossing enters two rows of the incidence matrix if rows are indexed by surfaces. In particular, summing these counts with multiplicity would overcount the nodes of the divisor.
+
+\pagehead{05 \quad RELATIONS ON THE PENCIL}{Short relations recover the basis}
+Write $n_B,n_U=n_W,n_V$ for the three polynomials on page 5. We bound cancellations at shared nodes without choosing explicit equations of degree $m$ or enumerating the intersection graph.
+
+\sub{Bounding intersections by positivity}
+Here $H^2(X_t)=\Q h$ by weak Lefschetz. Thus $\beta_i=[T_i]-(q_i/6)h^2$, and the product on real primitive $(2,2)$ classes is positive definite by the Hodge--Riemann relations. Page 5 gives
+\[
+       \beta_i^2=q_i C_i-q_i^2/6=e_i q_i/6\le108.
+\]
+By transversality, the number of crossings of two distinct surfaces is
+\[
+   \#(T_i\cap T_j)= q_iq_j/6+\beta_i\cdot\beta_j
+        \ \le\ 60^2/6+108=708 .
+\]
+Consequently each surface contains at least $n_T(m)-1169\cdot708$ nodes that lie on no other surface. At such a node its coefficient cannot cancel.
+
+\sub{Separating one support from two or more}
+The table gives $n_B<n_U<n_V$ for $m\ge5851$. A combination with two or more nonzero coefficients therefore has support of size at least $2(n_B-1169\cdot708)$. This is strictly larger than $n_V$ since
+\[
+ 2(n_B-1169\cdot708)-n_V=12m^2+72m-1{,}655{,}316>0 .
+\]
+The value at 5851 is $409{,}576{,}368$ and the polynomial increases thereafter. On the other hand a single nonzero coefficient gives exactly $n_T$ nonzero coordinates by page 4.
+
+\panel{\lead{Conclusion.} The nonzero relations with at most $n_V$ entries in their support form, up to scale, exactly the 1,170 basis lines. Of these, 360 have minimum support $n_B$. In any sufficiently small deformation of this section, retaining fewer than $n_B$ nodes forces defect zero. This last assertion is a necessary condition on deformations that exist.}
+
+\sub{Scope and references}
+{\small
+The geometric statements use the support construction and the unrefereed Dwork calculation of Note III. Neither the general Hodge conjecture nor the rationality of the additional invariant $(2,2)$ line at $t=5/3$ follows from the count. The accompanying \texttt{checks/relations.py} checks polynomial arithmetic and finite graph examples. It does not verify the geometry. This is an AI-assisted research draft. No priority claim is intended.
+
+[1] R. P. Thomas, \href{https://arxiv.org/abs/math/0212216}{Nodes and the Hodge conjecture}, especially Sections 4--5. M. Saito, \href{https://arxiv.org/abs/0806.1461}{Generalized Thomas hyperplane sections and relations between vanishing cycles}, especially Section 2.
+
+[2] W. Fulton, \textit{Intersection Theory}, 2nd edition, Sections 6.3, 14 and 15, for self-intersection, degeneracy loci and Chern characters.
+
+[3] Note III, \textit{One nodal section for a space of algebraic classes}, including the \href{https://rstation.ai/r/hodge_conjecture/posts/163}{earlier Dwork constructions} credited there. The bounds on support here concern the specified choice of moving surfaces.\par}
+\end{document}

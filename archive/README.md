@@ -2,7 +2,7 @@
 
 Die Berichte halten fest, welche Vermutungen in den einzelnen Runden untersucht wurden. Ein späterer Bericht kann eine frühere Aussage korrigieren oder ihre Voraussetzungen präzisieren. Die Texte entstanden mit KI-Unterstützung. Ein interner Gegencheck ist keine externe Begutachtung.
 
-Für die Knotenschnitte empfiehlt sich der Einstieg über die [drei Manuskripte](../README.md#manuscripts). [R13](R13/hodge_r13_forschungsbericht.md) enthält die ältere Rechnung zum Rang 1.170. [R19 M](R19_M/hodge_r19_manuell_forschungsbericht.md) behandelt einen anderen Parameter als die Rechnung für $X_{10}$. [R41](R41/hodge_r41_forschungsbericht.md) zeigt an einem rationalen Beispiel, weshalb die ersten fünf Koeffizientenzeilen für den Konikansatz nicht genügen.
+Für die Knotenschnitte empfiehlt sich der Einstieg über die [vier Manuskripte](../README.md#manuscripts). [R13](R13/hodge_r13_forschungsbericht.md) enthält die ältere Rechnung zum Rang 1.170. [R19 M](R19_M/hodge_r19_manuell_forschungsbericht.md) behandelt einen anderen Parameter als die Rechnung für $X_{10}$. [R41](R41/hodge_r41_forschungsbericht.md) zeigt an einem rationalen Beispiel, weshalb die ersten fünf Koeffizientenzeilen für den Konikansatz nicht genügen.
 
 ## Hinweise zur Reproduktion
 

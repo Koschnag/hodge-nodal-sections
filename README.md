@@ -27,19 +27,30 @@ For every smooth member of the Dwork pencil $\sum x_i^6=6t\prod x_i$, four famil
 
 The extra degree is used in the graph embedding. The primitive invariant $(2,2)$ line is **outside** this span. Whether it contains a nonzero rational class at $t=5/3$ is left undecided here. No count in this table measures progress as a fraction of the Hodge conjecture.
 
+## Which nodes carry the class?
+
+[Note IV](papers/relations.tex) studies small deformations. For any one nonzero primitive projection of a rational algebraic cycle, the construction gives a section of defect one. Its sole relation among vanishing spheres, up to scale, uses every node. Smoothing even one of them kills the primitive image. On a smooth projective fourfold the converse gives a criterion for algebraicity of a primitive rational Hodge class. Producing the necessary section from the Hodge condition alone remains open.
+
+For the simultaneous sections of Note III, the minimum number of nonzero coefficients in a relation is $36(m^2-4m+9)$ for $m\ge 5851$. At degree 5,851 this is **1,231,589,016**. This minimum concerns the relation space of those particular sections. It does not count all their nodes. The calculation uses intersection numbers, so it requires no enumeration of the individual nodes.
+
 ## Manuscripts
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
+| IV · Which nodes carry a Hodge class? | Algebraic lines, partial smoothings and bounds on the support of relations | English | [TeX](papers/relations.tex) |
 | [III · One nodal section for a space of algebraic classes](papers/simultaneous.pdf) | Degree estimates, syzygies, moving the supports, Fermat characters, transport | English | [TeX](papers/simultaneous.tex) |
 | [II · Zwei Matrizen für den primitiven Rang](papers/rank.pdf) | Evaluation and differential ranks, arithmetic conditions, quadrics and contact orbits | German | [TeX](papers/rank.tex) |
 | [I · Was ein Knotenschnitt nachweist](papers/examples.pdf) | Nodal reduction and two families with 864 nodes but different primitive ranks | German | [TeX](papers/examples.tex) |
 
-Each TeX file is standalone and can be compiled with pdfLaTeX with Latin Modern, Microtype and the standard AMS packages.
+The TeX files are standalone. To build Note IV, run the following command at the repository root with pdfLaTeX, Latin Modern, Microtype and the standard AMS packages installed.
+
+```sh
+pdflatex -no-shell-escape -halt-on-error -output-directory=papers papers/relations.tex
+```
 
 ## Earlier research and additional computations
 
-The [annotated archive](archive/README.md) links the reports, proof attempts, counterexamples and computational certificates from R01 through R41. Most are in German. Read each claim with its original hypotheses. Some branches are exploratory or were revised in later rounds. The [supplement](archive/supplement/) includes exact and numerical experiments on sextics. The three manuscript checks below run independently of this archive.
+The [annotated archive](archive/README.md) links the reports, proof attempts, counterexamples and computational certificates from R00 through R41. Most are in German. Read each claim with its original hypotheses. Some branches are exploratory or were revised in later rounds. The [supplement](archive/supplement/) includes exact and numerical experiments on sextics. The four manuscript checks below run independently of this archive.
 
 ## Reproduce the checks
 
@@ -48,11 +59,13 @@ Python 3.12 was used with the package versions in [requirements.txt](requirement
 ```sh
 python3 -m pip install -r requirements.txt
 python3 checks/dwork.py
+python3 checks/relations.py
 python3 checks/Hodge_Rangtest.py
 python3 checks/Hodge_X10_Pruefung.py --alle-bloecke
 ```
 
 - [dwork.py](checks/dwork.py) verifies the four identities and computes the Jacobian determinants in the Fermat ring. It compares the union of permutation orbits with the independently enumerated pure diagonal characters.
+- [relations.py](checks/relations.py) checks the node polynomials and the inequalities for all degrees in the stated range. It compares the component rule for partial smoothings with rational row reduction in 2,048 finite graph cases.
 - [Hodge_Rangtest.py](checks/Hodge_Rangtest.py) verifies five test cases on a quadric, including the distinction between reduction modulo 101 and a lift to characteristic zero. It also checks the 36-point contact calculation.
 - [Hodge_X10_Pruefung.py](checks/Hodge_X10_Pruefung.py) checks identities, the stabilizer test, the Chern numbers and a rank of 15,504 modulo 101. The full command runs each parity block separately.
 
