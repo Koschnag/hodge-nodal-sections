@@ -80,7 +80,8 @@ def main():
                  "orbit_euler", "nodal_quadric", "nodal_rank", "hodge_inverse", "marked_circuits",
                  "elliptic_rank", "marked_obstruction", "period_square",
                  "three_summands", "fermat_sum", "nodal_sums",
-                 "nodal_separator", "coordinate_section", "ci_projection", "ci_trace"):
+                 "nodal_separator", "coordinate_section", "ci_projection", "ci_trace",
+                 "invariant_lattice", "averaged_triples", "smoothing_twists"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")

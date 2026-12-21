@@ -11,7 +11,7 @@ $$
 
 We use the full primitive functional $\lambda$ of the nodal section and its diagonal average $\lambda_0$ as specified in [the moment table](jet-tests.md#2-recovering-a-low-degree-supporting-equation-from-a-full-class). All exclusions below concern linear combinations of **projective complete intersections** in $X$, with arbitrary complex coefficients. The numerical conclusions can be read as tests on these functionals. Their interpretation as particular geometric classes uses the earlier nodal argument.
 
-**Result of this test.** Both targets need at least three such summands if they have any representation. For the full target we find only two possible degree patterns for a triple. Furthermore all three period ideals would contain the **same** cubic $q\ell$ for a nonzero linear form $\ell$. This imposes an explicit critical scheme condition in §5. For the average we leave 27 patterns after two necessary tests. The [subsequent determinant argument](nodal-separator.md) excludes both remaining full-class patterns. The averaged cases are open.
+**Result of this test.** Both targets need at least three such summands if they have any representation. For the full target we find only two possible degree patterns for a triple. Furthermore all three period ideals would contain the **same** cubic $q\ell$ for a nonzero linear form $\ell$. This imposes an explicit critical scheme condition in §5. For the average we leave 27 patterns after two necessary tests. The [subsequent determinant argument](nodal-separator.md) excludes both remaining full-class patterns. A [later monomial argument](averaged-triples.md) removes two of the averaged patterns, leaving 25 open.
 
 ## 1. A pairing bound that permits cancellations
 

@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — find cycles contributing to the invariant direction
+## Current priority — produce the initial algebraic cycle from Hodge data
+
+[Invariant integral classes](invariant-lattice.md) · [High-degree smoothing](high-degree-smoothing.md) · [Remaining triples](averaged-triples.md)
+
+1. Audit the full-circle factor and the square 456 independently of the finite plane search. A concrete target is an integral divisor on the blowup with ruling difference one at a torus node. The argument supplies existence and leaves its equations open.
+2. Seek a low-degree representative of the primitive generator. The construction gives degree $6n$ for every sufficiently large $n$. An explicit locally free presentation or a direct geometry on the nodal section could reduce this bound.
+3. For the average retain 25 triple types. To test weights of height seven start with $223+223+223$ and $223+333+333$. First test the rank of the images of the 120 monomials, then the full Gram and moment conditions. The arithmetic restrictions use Supplement T.
+4. For a general rational Hodge class, the smoothing argument needs an initial algebraic cycle. Try to produce a bundle or a support from the class without a pre-existing cycle. Test any proposal on a class outside the supplied complete intersection span. The existence of such a construction is open.
+
+## Earlier search for cycles contributing to the invariant direction
 
 [Three terms excluded for the full class](nodal-separator.md) · [Arithmetic search and descent](ci-descent.md)
 

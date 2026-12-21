@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## An integral generator and smooth representatives
+
+[The invariant lattice](research/invariant-lattice.md) · [One smooth representative at each high degree](research/high-degree-smoothing.md) · [Restrictions on small sums](research/averaged-triples.md) · [Plane test](checks/invariant_lattice.py) · [Twist arithmetic](checks/smoothing_twists.py) · [Triple test](checks/averaged_triples.py)
+
+On the coefficient-ten fourfold we propose that the full invariant integral Hodge lattice in degree four has orthogonal generators of squares **6 and 16416**, both represented by integral algebraic cycles. The argument uses the earlier nodal periods, an integral link calculation and five planes after reduction at five. This is a result about the classes fixed by the product-one diagonal group on one variety.
+
+A separate proposed construction takes any integral algebraic cycle $z$ of codimension $p$ on a smooth connected projective complex $2p$-fold and produces one smooth irreducible representative of $(p-1)!z+n h^p$ for every sufficiently large integer $n$, with $h$ very ample. It requires the initial algebraic cycle. For the fourfold the factorial is one, so the primitive generator itself occurs as the primitive part of one smooth surface.
+
 ## A lower bound for the full class and an arithmetic test for candidates
 
 [Explicit separator and critical schemes](research/nodal-separator.md) · [Finite period data and two conjugate surfaces](research/ci-descent.md) · [Separator check](checks/nodal_separator.py) · [Projection checks](checks/ci_projection.py) · [Trace check](checks/ci_trace.py) · [Elimination](checks/coordinate_section.py)
@@ -19,7 +27,7 @@ A separate calculation recovers one primitive class from two conjugate surfaces.
 
 On the coefficient-ten fourfold the 180 signed translates of the nodal class span 136 directions. Within this finite set we obtain sharp lengths **12** for the invariant average and **18** for the marked endpoint up to scale. This uses the earlier nodal construction. A separate Fermat example reconstructs three complete intersections from the summed periods. Its middle rank 297 proves minimality among projective complete intersections.
 
-Of 220 degree patterns, the preliminary tests leave two for the full nodal class and 27 for the diagonal average. The separator above rules out the last two for the full class. The 27 averaged patterns still require further tests.
+Of 220 degree patterns, the preliminary tests leave two for the full nodal class and 27 for the diagonal average. The separator above rules out the last two for the full class. The [monomial image bound](research/averaged-triples.md) rules out two of the averaged patterns, leaving **25**. The additional arithmetic filter depends on Supplement T and the proposed invariant lattice.
 
 ## Recovering a complete intersection and testing first-order motion
 
