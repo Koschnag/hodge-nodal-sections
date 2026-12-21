@@ -5,6 +5,12 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Next construction target on the marked sextic
+
+[Rational primitives and controls](research/rational-primitive.md) · [Limits of supporting divisors and coordinate pencils](research/pencil-screen.md) · [Next run](research/next-run.md)
+
+The next test asks for a rational three-form whose derivative represents the marked class on an affine chart. Fixing a candidate pole divisor and degree bounds gives linear equations. On the mixed curve we have a degree-36 starting divisor at the center, assembled from 18 quadrics, and 2,882 section coordinates in a symmetry-restricted search. A moving solution and a general existence argument are both missing. A separate calculation gives a rational primitive on affine quadrics in all even dimensions after removing a tangent section.
+
 ## Moving 729 planes to first order
 
 [Reduced cycle and proof](research/plane-transfers.md) · [Coefficients and third-order obstruction](research/plane-motion.md) · [Fermat hypersurfaces in every even dimension](research/fermat-transfers.md) · [Second-order local tests](research/line-jets.md) · [Research plan](research/next-run.md)

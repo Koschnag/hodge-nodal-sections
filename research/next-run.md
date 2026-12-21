@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — break the symmetry on the double contacts
+## Current priority — find a rational primitive on the mixed curve
+
+[Polynomial identity and positive controls](rational-primitive.md) · [Specialization and pencil exclusions](pencil-screen.md) · [Universal existence problem](detection-in-families.md)
+
+1. Work with the full marked line on the mixed curve $(h,b,w)=(1+s,s,0)$. Recover the affine top form by residue reduction, independently checking the marked moments and transport. Keep the invariant projection separate.
+2. Run the exact quadric controls. Calibrate the numerator and pole bounds at $s=0$ on the degree-36 product of 18 quadrics. The search is linear for a fixed denominator. If a candidate fails, check whether the failure is a degree cutoff, a bad representative or an obstruction to the given support before increasing the search.
+3. Vary the support as one divisor. Start with the 2,882 invariant section coordinates. Retain the kernel when solving the first variation. A positive certificate requires an exact identity over the function field or a finite extension, with a nonzero denominator. Do not equate finite jets with a moving solution.
+4. For the general theorem, seek a way to find the poles from a rational Hodge class without a supplied algebraic support. Require a second example with the known support withheld. Even success on the whole mixed curve would leave this step open.
+
+## Independent route — break the symmetry on the double contacts
 
 [Separate and joint tests](contact-orbits.md) · [Exact velocities and obstruction](plane-motion.md) · [First-order construction](plane-transfers.md) · [Local lifts and global linear system](line-jets.md) · [Fermat generalization](fermat-transfers.md) · [Independent bundle approach](curvature-test.md#6-testing-a-nonsplit-extension-before-applying-the-criterion)
 

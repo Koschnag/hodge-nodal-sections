@@ -79,7 +79,7 @@ def main():
                  "gram_witness", "dihedral_start", "split_preflight", "split_minimum", "split_incidence",
                  "split_verify", "bundle_test", "extension_bounds",
                  "orbit_euler", "split_transfer", "fermat_transfer", "line_jets",
-                 "plane_motion", "plane_obstruction",
+                 "plane_motion", "plane_obstruction", "rational_primitive",
                  "nodal_quadric", "nodal_rank", "cover_defect", "hodge_inverse",
                  "moving_class", "marked_bundle", "genus_two_pencil", "marked_circuits",
                  "elliptic_rank", "marked_obstruction", "period_square",
