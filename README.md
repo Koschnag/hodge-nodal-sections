@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## A local construction and a global obstruction
+
+[Nine nodes at each shared point](research/collision-model.md) · [Bounds for other collision patterns](research/collision-bounds.md) · [Checker](checks/collision_model.py) · [Next run](research/next-run.md)
+
+A local quartic with two planes reproduces both missing contributions to one matrix test at each of the 486 shared points. We give an argument for simultaneously realizing all 486 patterns on the mixed sextic curve. The resulting section has **11,178 ordinary double points** and zero primitive image. Matching this matrix alone is insufficient.
+
+If all nine branches at every shared point carry nonzero link coefficients in a detecting motion of this type, at least **48,792 active nodes** are needed in total. Independently, if every additional active branch tends to a shared point, some local algebra of the flat limit must have nonzero fourteenth power of its maximal ideal. These proposed bounds concern the degree-36 product limit. The construction of a moving cycle remains open.
+
 ## A test for smoothing the 18 quadrics
 
 [Node counts and necessary conditions](research/coupled-nodes.md) · [Construction and fixed-line obstruction](research/coupled-lift.md) · [Next run](research/next-run.md)

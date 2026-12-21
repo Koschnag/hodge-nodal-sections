@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — find the missing node relations
+## Current priority — supply the other node relations
+
+[Nine-node construction](collision-model.md) · [Conditions at other intersections](collision-bounds.md) · [Target form](sextic-primitive.md) · [Nodal pole criterion](nodal-pole-bound.md) · [Universal problem](detection-in-families.md)
+
+1. Start on the intersections of the 18 quadrics away from the 486 shared points. Separate the open transverse double loci, higher intersections and nontransverse strata. For each, determine which degree-36 first variations give positive-dimensional critical loci on the stratum. A motion with just the nine prescribed branches over every shared point would still need 37,614 further active nodes if all nine contribute. The flat-limit bounds also apply without these particular coefficients.
+2. On the candidate critical loci test the degree-56 base condition for the nine-branch model and the rank-1,944 first-derivative condition for the two plane vectors. The latter requires Hessian determinant order at least four in the parameter with $s=t^4$. At a transverse double crossing with variation of order two, a Morse critical point on the intersection can reach that order. Compute its signed contribution with one common global variation. Retain the kernel of the jet conditions when choosing the variation.
+3. For an alternative with all additional branches limiting to the shared points, compute a flat limit and its local maximal-ideal powers first. Some fourteenth power must survive. Also check the cubic order bounds. Large numbers of nodes alone do not suffice.
+4. Require the full degree-72 relation and a nonzero primitive image. For non-nodal candidates use a rational primitive on the complement or another independent cycle argument. These tests are specific to a marked family. The universal problem still requires a construction from arbitrary rational Hodge data.
+
+## Earlier priority — find the missing node relations
 
 [Specialization and node count](coupled-nodes.md) · [Seventh-order lift and obstruction](coupled-lift.md) · [Target form](sextic-primitive.md) · [Nodal pole criterion](nodal-pole-bound.md) · [Universal problem](detection-in-families.md)
 
