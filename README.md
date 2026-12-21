@@ -38,6 +38,9 @@ $$
 * At $u=3i$ the equation splits. [S](papers/split-transport.md) identifies the flat class with the primitive part of a sum of 405 graph planes by all 31 invariant middle pairings. Principle B then gives absolute Hodge transport. The integral class including the ambient part has degree 405 and square 45927. Its invariant primitive projection at $1$ has square $41553/8$.
 * [T](papers/formal-lift.md) deduces exact period vanishing at five, formal lifts in continuous Chow and rational continuous K-theory, and a restriction on surfaces of **all degrees**. The continuous groups still leave the algebraization problem.
 * [U](papers/total-space.md) gives an explicit surface cycle on a fivefold. A three-dimensional cycle meeting it with nonzero intersection number would suffice. [V](papers/hodge-germ.md) determines the cube-root invariant Hodge germ and the tangent rank 423 on the full 426-dimensional slice.
+* [W](papers/three-parameters.md) gives an explicit three-parameter family filling the **full marked Hodge germ** of the transported class. In the 426-dimensional transverse slice this germ is smooth of dimension three in the proposed proof. A polynomial kernel, a rank-29 calculation and flatness replace the earlier finite Taylor test.
+* [X](papers/split-lines.md) identifies 729 limit curves of degree nine in the spaces of lines on the 405 graph planes. Their contribution to the intersection of U is $+334611$.
+* [Y](papers/line-exclusion.md) gives a vanishing argument for the projected class of every surface swept out by lines on $X_{10}$. It forces **exact cancellation** on each horizontal component in X. The remaining contributions sum to $-334611$.
 
 These are unrefereed arguments. The programs certify the finite identities used in the proofs. The Hodge-theoretic and comparison steps require mathematical review.
 
@@ -98,6 +101,9 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [T · Exact periods and formal lifting](papers/formal-lift.md) | Filtration, isolation in the disk, continuous lifts and norm restriction in every degree | [Finite cross-check](checks/critical_periods.py) |
 | [U · A fivefold test](papers/total-space.md) | One sufficient intersection and an inverse Lefschetz image | Argument in prose |
 | [V · Hodge locus](papers/hodge-germ.md) | Local invariant curve, rank 423, pencil exclusions and Taylor terms | [Tangent and higher terms](checks/hodge_germ.py) |
+| [W · Three parameters](papers/three-parameters.md) | Explicit smooth marked Hodge germ and a differential criterion | [Matrix](checks/three_parameters.py), [integer kernel](checks/family_kernel.c), [coefficients](checks/family_anchor.json) |
+| [X · Limits of moving lines](papers/split-lines.md) | Dual nonics, local components and selected intersection contributions | [Line and weight tests](checks/split_lines.py) |
+| [Y · Exclusion of lines](papers/line-exclusion.md) | Repeated marks, vanishing on the target and cancellation in X | [Repeated marks](checks/line_exclusion.py), [ordered chart](archive/continuation/exhibits/Fano-Globalkurve.gp) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -118,11 +124,12 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-For the supplements run the first command below. The second also runs Notes I–IV and selected archive checks, and requires PARI/GP and a C17 compiler named `cc`. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X and the repeated marks of Y. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family
 ~~~
 
 Python 3.12 was used with the package versions in [requirements.txt](requirements.txt). From a clean environment at the repository root run

@@ -45,3 +45,5 @@ $$
 It is of type $(2,2)$ and primitive since $L^2\alpha=0$. By the Hodge–Riemann relations $\int_T\alpha\,d=\int_T\alpha^2 L>0$. An algebraic representative of **this value** of the inverse would therefore work in §2. Hard Lefschetz alone gives the cohomological inverse. No algebraicity of the inverse is assumed.
 
 Simple candidates illustrate the restriction. Products of divisors restrict to ambient classes. Cycles supported in other fibers restrict to zero at $3i$, and the self-intersection formula gives zero for cycles pushed from that fiber since its normal line is trivial. All these tests give zero. A useful candidate must have a horizontal component whose primitive restriction pairs nontrivially with the explicit graph sum.
+
+[Supplement X](split-lines.md) pursues this test with limits of families of lines, computing the contributions from 405 particular planes. [Supplement Y](line-exclusion.md) shows that the full intersection vanishes for each horizontal component arising from a family of lines.

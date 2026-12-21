@@ -36,6 +36,10 @@ def archive():
     python(source, markers=("rank 600 last row 928", cert["minor_sha256"], "det 3"))
     run("gp", "-q", "-f", "-s", "192M", "Unabhaengige-Chow-Jets-d-Karte.gp",
         cwd=exhibits, markers=("CHOW_SQUARE_INDEPENDENT_D_CHART_OK 14",))
+    run("gp", "-q", "-f", "-s", "256M", "Fano-Globalkurve.gp",
+        cwd=exhibits, markers=("FANO_GLOBAL_OK",))
+    run("gp", "-q", "-f", "-s", "256M", "Fano-Kreuzverhaeltnis-3.gp",
+        cwd=exhibits, markers=("FANO_QQBAR_OK",))
     elliptic = HISTORY / "elliptic"
     files = sorted(p.name for p in elliptic.glob("scan*.txt"))
     if len(files) != 5:
@@ -50,13 +54,14 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true", help="include Notes I–IV, full matrix and C17 check")
     parser.add_argument("--archive", action="store_true", help="add selected archived checks, needs PARI/GP")
+    parser.add_argument("--family", action="store_true", help="include the full polynomial family check (C17, GMP)")
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
                  "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors",
                  "fermat_five", "five_period", "conic_sign", "four_symmetry", "plane_periods",
                  "pair_periods", "central_guard", "plane_contacts", "critical_periods",
-                 "horizontal", "split_planes", "hodge_germ"):
+                 "horizontal", "split_planes", "hodge_germ", "split_lines", "line_exclusion"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")
@@ -71,6 +76,8 @@ def main():
             run("./unitary_pairs", cwd=work, markers=("Unitary column-pair obstruction verified.",))
     if args.archive:
         archive()
+    if args.family:
+        python(HERE / "three_parameters.py", markers=("307 polynomial identities", "915366 coefficient positions"))
     if args.lean:
         for name in ("Patterns.lean", "Residual.lean", "TwoPrimes.lean", "FiveBounds.lean"):
             output = run("lean", name, cwd=HERE)

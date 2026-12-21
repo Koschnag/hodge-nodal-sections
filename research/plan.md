@@ -29,10 +29,13 @@
 | Settle the infinite period identities | [Supplement T](../papers/formal-lift.md) | Comparison in the common reduction disk yields the identities, formal lifts and a degree-independent restriction. |
 | Seek a cycle on the total space | [Supplement U](../papers/total-space.md) | One nonzero intersection would suffice. Hard Lefschetz gives a cohomology class. No algebraic witness is known here. |
 | Compute the local Hodge germ | [Supplement V](../papers/hodge-germ.md) | The invariant germ is the new curve. The full kernel has three directions. The cubic and corrected quartic vanish. |
+| Integrate the three tangent directions | [Supplement W](../papers/three-parameters.md) | Three explicit parameters. The polynomial and rank tests give a proposed proof of the smooth marked germ. Algebraicity is open. |
+| Find moving line components | [Supplement X](../papers/split-lines.md) | 729 nonics contributing 334611 in total from the selected planes. Y determines the residual sum without computing the global grouping. |
+| Test all curves of lines | [Supplement Y](../papers/line-exclusion.md) | Every curve of lines gives zero after projection. The residual sum in X is exactly $-334611$ and the total vanishes on each horizontal component. |
 
 ## Next research questions in order
 
-1. **Produce an intersection in U.** Work with the displayed bidegree $(6,3)$ family. Try a threefold dominating its base, and compute the refined restriction at $3i$ against the graph sum with its ambient component removed. Products of divisors and vertical cycles have zero pairing. In parallel use V to study the ten-dimensional slice. Compute the next reduced Taylor terms and seek an exact family with a simpler total space. A tangent vector alone gives no such family.
+1. **Seek a different cycle for U.** The line construction is exhausted by Y. Try higher-degree curves, starting with the marked conic component below. For a relative construction, find a horizontal family whose full specialization at the split fiber pairs nontrivially with the graph sum. Include the degree of the incidence map, all residual curves and their scheme multiplicities. Use the explicit three-parameter locus of W to test whether a proposed cycle can deform with the marked class. Algebraicity at the single target fiber would also be useful even if the representative does not deform.
 2. **Algebraize a representative.** The exact period identities are now accounted for in T. The remaining step is to realize a nonzero projection by an algebraic cycle. For a formal approach, seek actual compatible perfect complexes of bounded presentation or a flat subscheme with a specified Hilbert polynomial. Verify their cycle classes. The continuous group statements do not produce those objects. With the four large orbits fixed, up to 107 monomial planes cannot repair the contact obstruction of O. For unramified lifting the exclusion covers every reduced choice of monomial planes.
 3. **Marked conic surface.** On the quotient in [L](../papers/conic-sign.md) compute the minimal polynomial of the marked component over $\mathbf Q(d^6+d^{-6})$, using the orbit coefficients to separate components if needed. Determine the square class of $\omega^2$ in that field. An odd valuation proves the projected class zero. If the obstruction disappears, specialize the selected surface at 5 with its multiplicities and compute $\deg(S_5\cdot T)$, including any excess. Degree parity or a nonzero $D_5$ would suffice. The unconstrained orbit sum always vanishes. By K, §7 a reduction consisting of prime-field planes and their diagonal sixth-root translates would also give zero.
 4. **Odd degree.** Look for a surface of odd degree or an integral cycle with odd middle multidegree on the cube. A rank-six Gram representation of $F_{10}$ would give degree 27. Retain the cyclic and smaller stabilizer cases from the [archived Gram search](../archive/continuation/notes/Kubikflaechen-Fermatkontrolle-und-Isolation.md). Use the exclusions of M and Q to prune candidates, checking the integral model before applying Q. Check equality of all 462 sextic coefficients before accepting a representation.
@@ -55,7 +58,7 @@ The [replay driver](../checks/replay.py) covers the new exact Python calculation
 
 ```sh
 python3 -B checks/replay.py
-OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family
 lean checks/Patterns.lean
 lean checks/Residual.lean
 lean checks/TwoPrimes.lean
@@ -63,7 +66,7 @@ lean checks/FiveBounds.lean
 gp -q -f checks/five_period.gp
 ```
 
-The second command requires PARI/GP and a C17 compiler named `cc`. The optional floating-point exploration in Q runs separately and does not count as a proof. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The four main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
+The second command requires PARI/GP, a C17 compiler named `cc` and the GMP development library for W. The option `--family` selects the full polynomial certificate. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with an OpenMP compiler. The optional floating-point exploration in Q runs separately and does not count as a proof. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The four main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
 
 | Tool | Appropriate use here | Limit |
 | --- | --- | --- |

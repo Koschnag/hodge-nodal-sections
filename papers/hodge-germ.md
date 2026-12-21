@@ -1,6 +1,6 @@
 # Supplement V. The local Hodge locus at coefficient ten
 
-**Research draft · 21 December 2026 · AI-assisted, unrefereed.** We study the full class $c_1$ transported in [S](split-transport.md), before applying the sixth-root projector. The cube-root invariant germ is a smooth curve. The dimension of the unrestricted germ remains to be determined.
+**Research draft · 21 December 2026 · AI-assisted, unrefereed.** We study the full class $c_1$ transported in [S](split-transport.md), before applying the sixth-root projector. The cube-root invariant germ is a smooth curve. [Supplement W](three-parameters.md) subsequently treats the unrestricted germ by a polynomial certificate and a flatness argument.
 
 ## 1. The local slice
 
