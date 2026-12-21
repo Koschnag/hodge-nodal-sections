@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## A test for smoothing the 18 quadrics
+
+[Node counts and necessary conditions](research/coupled-nodes.md) · [Construction and fixed-line obstruction](research/coupled-lift.md) · [Next run](research/next-run.md)
+
+In a deformation of the degree-36 product on the mixed curve, a detecting section with only ordinary double points would have to retain 6,804 exclusive nodes and have at least **33,651 nodes in total**. The proposed estimate combines specialization, interpolation and the relation on local link coefficients. It concerns this limit and this type of singularity.
+
+A fixed polynomial keeps the 6,804 critical values zero through order seven. An exact integer certificate obstructs order eight under the imposed line and symmetry conditions. Varying the polynomial allows exact sections with all 7,290 distinct old points moving as nodes, but these particular sections have zero primitive image. The unresolved step is to construct a section that actually carries the class.
+
 ## An explicit three-form on the marked sextic at the center
 
 [Central primitive and moving residue](research/sextic-primitive.md) · [A finite test for a nodal divisor](research/nodal-pole-bound.md) · [Rational primitives](research/rational-primitive.md) · [Next run](research/next-run.md)

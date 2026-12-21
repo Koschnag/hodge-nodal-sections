@@ -2,14 +2,14 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — find a coupled moving support
+## Current priority — find the missing node relations
 
-[Central primitive and moving target](sextic-primitive.md) · [Nodal pole bound](nodal-pole-bound.md) · [Specialization and pencil exclusions](pencil-screen.md) · [Universal problem](detection-in-families.md)
+[Specialization and node count](coupled-nodes.md) · [Seventh-order lift and obstruction](coupled-lift.md) · [Target form](sextic-primitive.md) · [Nodal pole criterion](nodal-pole-bound.md) · [Universal problem](detection-in-families.md)
 
-1. Use the corrected numerator $\widetilde P_s$ of the full marked line on $(h,b,w)=(1+s,s,0)$. Its specialization is the 18-term numerator $P_*$. The rational affine primitive at zero has explicit degree bounds. Keep it as a positive control.
-2. Seek a single section $Q_s$ of degree 36 specializing to the product $Q_0$, allowing ramification. The [2,882 invariant coordinates](rational-primitive.md#4-a-starting-denominator-of-degree-36) are an optional first restriction. Investigate singular loci of candidate smoothings before building a large matrix. An ample smooth section cannot carry this primitive class.
-3. For a generic nodal candidate use [equation (4)](nodal-pole-bound.md#3-one-homogeneous-linear-system-on-a-hypersurface). Work modulo syzygies and project to symmetry blocks only when equivariance is verified. For a non-nodal candidate a solution still suffices, but a failed bounded test gives no exclusion. The product at zero is non-nodal. Even if the generic fiber is nodal, the linear-system solutions can have poles in the base parameter, so failure of a regular lift at zero is insufficient.
-4. Require an exact generic-fiber certificate with nonzero denominator. Initial jets, period transport and the known central support alone cannot establish one. A solution on this curve would leave open the existence of suitable supports for general rational Hodge classes.
+1. Retain the 6,804 exclusive nodes of the degree-36 product on the mixed curve. Moving the old sites alone has a zero-image control. For a nodal nearby section the additional sites must number at least 26,847. Test their degree-57 base locus before solving for the full polynomial primitive.
+2. Start at the 486 shared torus nodes and the loci where the components fail to meet transversely. In local coordinates expand the product of the two nodal branches and the moving sextic. Seek simultaneous smoothings whose weighted evaluation matrices can reproduce the missing blocks of ranks at least 19 and 20. Require the total contribution to have rank at least 231. Ordinary transverse double crossings with Morse first variation alone fail this test.
+3. Allow the degree-36 coefficients to vary and keep the kernel of choices. The fixed-line obstruction concerns a narrower ansatz. Require an exact generic-fiber calculation of the image, for example by the nodal evaluation formula or the [degree-104 test](nodal-pole-bound.md#3-one-homogeneous-linear-system-on-a-hypersurface). If the nearby divisor is non-nodal, these node counts do not apply. A rational primitive verified directly is still sufficient.
+4. A success here would concern the full marked line on one curve. The task for a general proof is to produce a suitable support from rational Hodge data on arbitrary smooth projective varieties.
 
 ## Independent route — break the symmetry on the double contacts
 
