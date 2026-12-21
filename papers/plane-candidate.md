@@ -2,6 +2,8 @@
 
 **Research draft · 21 December 2026 · AI-assisted, unrefereed.** The construction lives on the Fermat fiber in characteristic five. Whether it deforms to an algebraic cycle on the complex fourfold is unknown.
 
+**Follow-up.** [Supplements S](split-transport.md) and [T](formal-lift.md) give the split-fiber realization and formal class lifts. The embedded obstruction in §4 is unchanged.
+
 ## 1. The lattice of projected plane classes
 
 Keep the notation of [J](fermat-five.md), [K](five-period.md) and [N](plane-signs.md). In the digit encoding of N, scale the first row of $B$ by $13=3+2u$ in $\mathbf F_{25}$ to obtain $B'$. For a class $w$ on $Y$ let $r(w)$ be the column of its pairings with the primitive projections of the five graph planes $A,B,C,\bar C,B'$, multiplied by 1296. Thus $r(w)=r(P_5 w)$. The Gram matrix in this order multiplied by 1296 is

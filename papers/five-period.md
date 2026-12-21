@@ -2,6 +2,8 @@
 
 **Research draft · 21 December 2026 · AI-assisted, unrefereed.** The conclusion is conditional only on the stated geometric input, a surface on the fixed fourfold. The calculation does not prove that a nonzero projected class lifts from characteristic five.
 
+**Follow-up.** [Supplement T, §3](formal-lift.md) removes the degree bound using a different argument.
+
 ## 1. Statement
 
 Use $X,Y,T,U,P,e_0,e_1,e_2$ as in [Supplement J](fermat-five.md). Let $S$ be an integral surface on $X_{\mathbf C}$ of degree $d\le10^{15}$. Put $v=P[S]$ and $D=D_5(S)=2\deg(S_5\cdot T)-9d$. Write its projected specialization as $x e_0+y e_1+z e_2$.

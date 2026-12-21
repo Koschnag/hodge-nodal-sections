@@ -2,6 +2,8 @@
 
 **Research draft · 21 December 2026 · AI-assisted, unrefereed.** The conclusion is a finite congruence for a specific class on the characteristic-five fiber. Neither an exact period identity nor an algebraic lift is established.
 
+**Follow-up.** [Supplement T](formal-lift.md) subsequently proves the exact identities by comparison along a different family.
+
 ## 1. Which tests remain?
 
 Take $Z$ from [O](plane-candidate.md) and $F_k=\sum X_i^6-kM$. Transport $[Z]$ horizontally from the Fermat center to $k=10$ in the common reduction disk of [K](five-period.md). A lift of the class to an algebraic surface cycle would force orthogonality to $\operatorname{Fil}^3$. We test the top form and the first coefficient derivatives, using the residue normalization in K.

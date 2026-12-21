@@ -55,7 +55,8 @@ def main():
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
                  "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors",
                  "fermat_five", "five_period", "conic_sign", "four_symmetry", "plane_periods",
-                 "pair_periods", "central_guard", "plane_contacts"):
+                 "pair_periods", "central_guard", "plane_contacts", "critical_periods",
+                 "horizontal", "split_planes", "hodge_germ"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")

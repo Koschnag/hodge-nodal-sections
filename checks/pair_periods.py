@@ -104,7 +104,7 @@ def transport():
     check(r % 25 == 7 and (u+r*v) % M == 0, "ratio and sign")
     check((9*al[1]*r*r-al[0]) % M == 0, "square before multiplying by 5")
     check(residue(-c0/c1*r*r-Q(5, 9)) == 0, "ratio of norms")
-    print("Pair test modulo 5^60 passed. The infinite equality remains open.")
+    print("Pair test modulo 5^60 passed. See Supplement T for the separate exact argument.")
 
 
 if __name__ == "__main__":

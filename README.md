@@ -24,9 +24,24 @@ where $e_{ij}$ are the equation degrees for the $i$th complete intersection. In 
 
 For the first row, replacing single binary factors by triples preserves the span. All 1170 selected supports now cost four degrees each. This improves the earlier 5851 construction. For the second row, the known families contribute 1001, 720 and 30 independent classes, respectively. [Supplement D](papers/fermat.md) checks the span and gives the degree calculation. Both results are existence bounds. No minimality is asserted.
 
-## The missing line at coefficient 10
+## The invariant line at coefficient 10
 
-For $t=5/3$, the invariant primitive $(2,2)$ line lies outside the 1170 directions. Its rationality and algebraicity remain unresolved here. The following results narrow the search.
+For $t=5/3$ the invariant primitive $(2,2)$ line lies outside the 1170 algebraic directions. **Supplements R–S give an argument that this line is rational and absolute Hodge. Its algebraicity remains open.** No new surface on the complex target is claimed.
+
+The key is a second family. Put the six coordinates in two triples, let $U$ sum $X_i^3X_j^3$ over the six pairs within triples, and put $M=\prod X_i$. Use
+
+$$
+\sum X_i^6-(1-u^2)U-(u^3+9u)M=0.
+$$
+
+* At $u=1$ the coefficient of $M$ is $-10$. [R](papers/horizontal.md) constructs a horizontal functional with nonzero value on the $M^2$ residue. The calculation checks 589 reduction identities and 13 derivative identities as polynomials. The fixed part theorem and a rank calculation give Betti rationality.
+* At $u=3i$ the equation splits. [S](papers/split-transport.md) identifies the flat class with the primitive part of a sum of 405 graph planes by all 31 invariant middle pairings. Principle B then gives absolute Hodge transport. The integral class including the ambient part has degree 405 and square 45927. Its invariant primitive projection at $1$ has square $41553/8$.
+* [T](papers/formal-lift.md) deduces exact period vanishing at five, formal lifts in continuous Chow and rational continuous K-theory, and a restriction on surfaces of **all degrees**. The continuous groups still leave the algebraization problem.
+* [U](papers/total-space.md) gives an explicit surface cycle on a fivefold. A three-dimensional cycle meeting it with nonzero intersection number would suffice. [V](papers/hodge-germ.md) determines the cube-root invariant Hodge germ and the tangent rank 423 on the full 426-dimensional slice.
+
+These are unrefereed arguments. The programs certify the finite identities used in the proofs. The Hodge-theoretic and comparison steps require mathematical review.
+
+### How to test a proposed surface
 
 For a proposed integral surface $S$ of degree $d$, specialize at 5 and intersect with the 27 planes cut out together by $y_i^3=3x_i^3$ for $i=0,1,2$ on the Fermat fiber, in two blocks of three coordinates. Write $T$ for their union. The intersection includes multiplicities and any excess terms.
 
@@ -34,11 +49,11 @@ $$
 D_5(S) = 2\deg(S_5\cdot T)-9d .
 $$
 
-[Supplement J](papers/fermat-five.md) detects nonzero projection by $D_5(S)\ne0$. In particular **any surface of odd degree would suffice**. For $d\le10^{15}$, [Supplement K](papers/five-period.md) derives $\|P[S]\|^2=19D_5(S)^2/1944$ using 5-adic congruences and a height bound. Both degree-12 controls have intersection 54 and give zero.
+[Supplement J](papers/fermat-five.md) detects nonzero projection by $D_5(S)\ne0$. In particular **any surface of odd degree would suffice**. Both degree-12 controls have intersection 54 and give zero.
 
-**A specific class to lift.** [The two signs](papers/plane-signs.md) and [the plane lattice](papers/plane-candidate.md) give the stronger condition $D_5=9n$ in that range. The projected specialization must equal $n(7a-6b+3c)/3$, of square $19n^2/24$. An integral cycle of odd degree would have odd $n$.
+For every integral surface cycle the projected specialization must equal $n(7a-6b+3c)/3$, with $D_5=9n$, $n\equiv d\bmod2$ and projected square $19n^2/24$. [K](papers/five-period.md), [N](papers/plane-signs.md) and [O](papers/plane-candidate.md) originally found this restriction up to degree $10^{15}$. [T, §3](papers/formal-lift.md) removes that cutoff using exact transport.
 
-On the characteristic-five Fermat fiber, [405 distinct planes](papers/plane-candidate.md#3-an-effective-odd-degree-candidate-passing-the-two-tests) give $D_5=729$ and self-intersection $45927$. The class passes the [finite period tests](papers/pair-periods.md) through $5^{60}$, including all fifteen additional character directions. However, the [reduced union cannot lift as an embedded scheme](papers/plane-candidate.md#4-a-geometric-obstruction-for-the-reduced-representative). Even replacing its 81 monomial planes by any other 81 distinct monomial planes leaves this obstruction in place. Algebraic liftability of the class is open. No positive example on the complex target has been established.
+The [405 planes](papers/plane-candidate.md#3-an-effective-odd-degree-candidate-passing-the-two-tests) on the characteristic-five Fermat fiber give $D_5=729$. The class passes the [finite period tests](papers/pair-periods.md) through $5^{60}$. The [reduced union cannot lift as an embedded scheme](papers/plane-candidate.md#4-a-geometric-obstruction-for-the-reduced-representative) to the target, even after replacing its 81 monomial planes by any other 81 distinct monomial planes while keeping the four large orbits. This is compatible with the formal class lifts in T.
 
 * [The marked conic component](papers/conic-sign.md) has a sign obstruction on a quotient of degree at most 328 over the displayed parameter. Whether the square root exists there remains open.
 * [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. Full four-coordinate symmetry is ruled out for smooth nonzero members of the pencil. At coefficient 10, [a separate lifting test](papers/cubic-reduction.md) excludes integral representations reducing to the span of six independent coordinate cubes after a linear change.
@@ -47,7 +62,7 @@ On the characteristic-five Fermat fiber, [405 distinct planes](papers/plane-cand
 * [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
 * [The mixed trace calculation](papers/mixed-completion.md) now includes the quartic numerator and accounts for singular pivots and triple poles. It excludes one class of rational sections over fields with the specified pole orders.
 
-The current priority is to find another geometric representative for the candidate class, or isolate the marked conic component and evaluate its one special-fiber intersection. Four linear intersections test cycles on the cube. A positive symmetric test $J$ on $X^2$ would already settle rationality. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
+The current priority is to exhibit an algebraic cycle with nonzero projection. [Supplement B](papers/simultaneous-equivalence.md) explains the further requirements of a universal proof.
 
 ## Which nodes carry the class?
 
@@ -78,6 +93,11 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [O · Plane lattice and candidate](papers/plane-candidate.md) | Divisibility by nine, five-plane obstruction and a 405-plane cycle with a local obstruction | [Planes](checks/plane_periods.py), [contacts](checks/plane_contacts.py) |
 | [P · Pair directions](papers/pair-periods.md) | Finite period tests in the full cube-root invariant space | [Pairs](checks/pair_periods.py), [guard digits](checks/central_guard.py) |
 | [Q · Cubic reduction](papers/cubic-reduction.md) | Obstruction for cubic spans reducing to six independent cubes | [C17](checks/unitary_pairs.c), [optional numerical search](checks/cyclic_exploration.py) |
+| [R · A rational Hodge line](papers/horizontal.md) | Polynomial horizontal solution and one-dimensional fixed part | [Connection and ranks](checks/horizontal.py) |
+| [S · Split fiber](papers/split-transport.md) | A graph-plane normalization and absolute Hodge transport | [Graphs and traces](checks/split_planes.py) |
+| [T · Exact periods and formal lifting](papers/formal-lift.md) | Filtration, isolation in the disk, continuous lifts and norm restriction in every degree | [Finite cross-check](checks/critical_periods.py) |
+| [U · A fivefold test](papers/total-space.md) | One sufficient intersection and an inverse Lefschetz image | Argument in prose |
+| [V · Hodge locus](papers/hodge-germ.md) | Local invariant curve, rank 423, pencil exclusions and Taylor terms | [Tangent and higher terms](checks/hodge_germ.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
