@@ -1,6 +1,6 @@
 # Supplement C. An intersection test for the invariant line and a symmetry obstruction
 
-**Research draft · 21 December 2026 · AI-assisted, unrefereed.** The trace criterion is sufficient. Its algebraicity conclusion uses an explicit input from a recent preprint. The symmetry obstruction and the calculation at the Fermat point are independent of that input. No correspondence passing the test at $t=5/3$ is supplied here.
+**Research draft · 21 December 2026 · AI-assisted, unrefereed.** The trace criterion is sufficient. Its algebraicity conclusion uses an explicit input from a recent preprint. The symmetry obstruction and the calculation at the Fermat point are independent of that input. The subsequent [Supplement G](frobenius-obstruction.md) proves that no algebraic correspondence can pass this test at $t=5/3$.
 
 ## 1. The five-dimensional space
 
@@ -59,4 +59,4 @@ Pairings, inverse pairings, permutations of slots and the volume are fixed by $\
 
 There is also a family obstruction. By the connected monodromy computation cited in [Zheng, discussion of the invariant system](https://hexagonmath.org/pdf/2612.04681v1#page=1), the connected algebraic monodromy on $V$ is $\mathrm{SO}_5$. Finite covers of a dense open retain this connected group. A relative cycle restricting from the smooth total space gives flat classes there. Its projected vector must therefore vanish and its projected endomorphism is scalar by irreducibility. The same holds for a flat continuation of those classes to a smooth special fiber. This argument places no restriction on genuinely new classes supported only at the special parameter.
 
-For $X_{5/3}$ a useful next input would be a correspondence confined to that fiber whose action on the two nonmiddle pairs can be distinguished from its transpose. [The finite tests](../checks/invariant.py) check the trace formula, the Fermat value, the contraction and the symmetry obstruction on model tensors. They do not construct this missing correspondence.
+**Update for $X_{5/3}$.** The two-prime argument in [Supplement G](frobenius-obstruction.md) proves that every projected algebraic correspondence on this fiber acts selfadjointly. Thus the original search for a nonzero skew action is closed on this fiber. Supplement G proposes the symmetric test $J$ and distinguishes an algebraic projector from a vector. [The finite tests](../checks/invariant.py) remain controls for the general criterion and its Fermat example.

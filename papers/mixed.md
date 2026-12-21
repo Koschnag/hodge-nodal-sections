@@ -19,7 +19,7 @@ $$
 
 where $(m,k)=(1,2),(2,0),(1,0)$ respectively. These are precisely the mixed trace identities considered here. The coefficient $B$ is the $\beta$ of the earlier notation, with $k_{\rm old}=B^2$ and $\ell_{\rm old}=Lj^2/8$. The letter $t$ here is an auxiliary coordinate.
 
-**Claim.** For $n=-1$ and $0$ every such solution has the parameterization below in terms of a nonconstant $h\in K$. The two rational functions $d(h)$ have degrees 20 and 25, with poles of orders 9 and 11 at infinity. In particular neither case can occur if all poles of $d$ in $K$ have order 3 or 6. For $n=1$ we construct a genus-one family on which $d$ has a pole of order 13. The same obstruction applies to this family. Exhaustiveness in the last case remains open.
+**Claim.** For $n=-1$ and $0$ every such solution has the parameterization below in terms of a nonconstant $h\in K$. The two rational functions $d(h)$ have degrees 20 and 25, with poles of orders 9 and 11 at infinity. In particular neither case can occur if all poles of $d$ in $K$ have order 3 or 6. For $n=1$ we construct a genus-one family on which $d$ has a pole of order 13. The same obstruction applies to this family. Exhaustiveness in the last case is proved separately in [Supplement F](mixed-completion.md).
 
 The pole test uses multiplicativity of ramification indices. A nonconstant map of smooth projective curves is surjective, so some pole above each specified pole must have order divisible by its order. It is essential to check the pole orders in the **actual** coefficient field, including any base extension. For instance, an extension can change the target pole orders 3 and 6 to 9 and 18. The family pole of order 9 always retains order divisible by 9 under pullback. The note makes no automatic descent assertion from a larger field.
 
@@ -112,4 +112,4 @@ $$
 
 With $j=2Bc$, the coefficient of index 1 in $F/2$ is $Bw-c$. Set $B=c/w$ and solve coefficient 2 for $L$ as above. Write $l=wL$. The certificate reduces all coefficients modulo the curve equation and checks that every required gate is generically nonzero. At the point over infinity with $c\sim h^2$, the reduced polynomials have $w\sim-h^8$ and $l\sim-2h^{15}$. It follows that $d=2w^5/(c^6 l)$ has pole order 13. These exponents use the unramified branch with parameter $1/h$.
 
-There may be other components. Attempts to compute a full saturated basis in this last case exceeded the allotted computation times. The exact substitution and valuation establish only the displayed family and its obstruction. Finding a cycle with nonzero projected trace is still open.
+The original attempts to compute a full saturated basis exceeded the allotted time. This substitution alone certifies one family. [Supplement F](mixed-completion.md) subsequently excludes other components on the admissible nonconstant chart by linearization at the poles. Finding a cycle with nonzero projected trace remains open.

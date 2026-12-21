@@ -9,15 +9,18 @@
 | Recover previous branches | [Index, files and replay commands](../archive/continuation/README.md) | Selected checks replayed. Several historical references have no separate public copy. |
 | Move supports with lower degrees | [Supplement A](../papers/residual.md) | Proof in prose, elementary identities checked. Try to lower the sufficient degree by generating the ideal of a union more efficiently. |
 | Isolate the universal condition | [Supplement B](../papers/simultaneous-equivalence.md) | Equivalence using Thomas. The proof from an input in the algebraic cycle group cannot start from an arbitrary Hodge class. |
-| Test a determinant cycle on the special fiber | [Supplement C](../papers/invariant-test.md) | Conditional intersection criterion. Automorphism graphs give zero for nonzero parameter. Need a genuinely different correspondence or an independent rationality argument. |
+| Test a determinant cycle on the special fiber | [Supplement C](../papers/invariant-test.md) | General conditional criterion. Supplement G rules out its use at coefficient 10, including on correspondences outside the automorphism algebra. |
 | Check a whole fiber | [Supplement D](../papers/fermat.md) | Full primitive space at the Fermat point. Its algebraicity was known. The calculation does not prove that the extra classes deform. |
-| Continue the mixed-pole calculation | [Supplement E](../papers/mixed.md) | Two classifications in the displayed system, one further explicit family. Completeness for the quartic numerator is open. |
+| Continue the mixed-pole calculation | [Supplement E](../papers/mixed.md) | Two classifications and an explicit genus-one family. The third classification is completed in F. |
+| Complete the mixed system | [Supplement F](../papers/mixed-completion.md) | The three cases exhaust the given system. The passage back to the twist is restricted to the geometric noncube case and total finite pole degree three. |
+| Determine allowed endomorphisms | [Supplement G](../papers/frobenius-obstruction.md) | Point counts, both splitting types and power stability. The skew action vanishes for every algebraic correspondence at coefficient 10. |
+| Reduce tensors on powers | [Supplement H](../papers/tensor-reduction.md) | An algebraic tensor breaking special orthogonal symmetry gives a rank-one projector. The three-case generator table uses the volume input. |
 
 ## Next research questions in order
 
-1. **Special fiber.** On $X_{5/3}$, establish whether the invariant primitive middle line contains a nonzero rational class. Work with the rank-five projector of Supplement C. An algebraic correspondence with positive trace test would establish rationality and, with the volume input, algebraicity. Seek a correspondence from a special incidence variety. First check whether its cohomological construction extends over an open set. If it does, the connected monodromy obstruction applies. A zero test on a candidate only eliminates that test on the candidate.
+1. **Special fiber.** On $X_{5/3}$ look for a correspondence $C$ for which $A=PCP$ has $J(A)=5\operatorname{tr}(A^2)-\operatorname{tr}(A)^2>0$. Check cycle support, both intersection degrees and every projector in the construction. Supplement G proves rationality if the test succeeds. A representative supported over a proper closed subset of the second factor would suffice for algebraicity. Seek a geometric incidence confined to this parameter. A class extending flatly over the open pencil has the monodromy obstruction of Supplement C.
 2. **Direct surface route.** For the [marked conic surface](../archive/continuation/notes/Gradintervall.md), justify component selection and compute the self-intersection of the projected cycle, including contributions on the boundary. A positive value would give a nonzero invariant Hodge vector by Hodge–Riemann. A degree bound, numerical period or one local intersection is insufficient.
-3. **Auxiliary equations.** In Supplement E, eliminate the remaining $n=1$ system with all conditions localized. The exhibited quadratic equation for $c$ is one component candidate. A proof of completeness must also handle constant $h$, denominators and every rank drop. The two timed-out eliminations give no evidence of emptiness.
+3. **Higher powers and auxiliary equations.** Apply the infinitesimal action in Supplement H before attempting to interpret a large algebraic tensor. A zero result places that tensor in the full special orthogonal invariants. For the twist equations, record pole orders in the actual coefficient field. Repeating the degree-three noncube search with all $d$-pole orders 3 or 6 is ruled out by F. A higher-degree chart or a genuinely different field would require fresh analysis.
 4. **Universal problem.** Work backwards from condition 3 of Supplement B. Find a construction of a nodal divisor and a lifting homology class from Hodge data alone. Audit every use of algebraic bundles, supports, inverses of Lefschetz maps and extension from a family. A proof for one parameter, all sextics, or all hypersurfaces would still need a valid reduction covering arbitrary varieties.
 
 ## Working rules for AI-assisted proofs
@@ -38,9 +41,10 @@ python3 -B checks/replay.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
 lean checks/Patterns.lean
 lean checks/Residual.lean
+lean checks/TwoPrimes.lean
 ```
 
-The second command requires PARI/GP. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The two Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
+The second command requires PARI/GP. The archive has additional [Coq, Singular, C and Lean commands](../archive/continuation/README.md). The release checks also worked with Python 3.13.5, SymPy 1.13.3 and NumPy 2.2.4. The three main Lean files use Std and were checked with Lean 4.36.0. They can also be requested with the driver's `--lean` option in a configured environment.
 
 | Tool | Appropriate use here | Limit |
 | --- | --- | --- |

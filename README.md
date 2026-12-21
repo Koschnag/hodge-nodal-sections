@@ -24,7 +24,15 @@ where $e_{ij}$ are the equation degrees for the $i$th complete intersection. In 
 
 For the first row, replacing single binary factors by triples preserves the span. All 1170 selected supports now cost four degrees each. This improves the earlier 5851 construction. For the second row, the known families contribute 1001, 720 and 30 independent classes, respectively. [Supplement D](papers/fermat.md) checks the span and gives the degree calculation. Both results are existence bounds. No minimality is asserted.
 
-**The special fiber remains open here.** The invariant primitive $(2,2)$ line at $t=5/3$ lies outside the 1170 directions. [Supplement C](papers/invariant-test.md) gives a sufficient test for rationality and, conditional on an algebraic volume tensor, algebraicity. Automorphism graphs alone cannot pass this test at nonzero parameter. [Supplement B](papers/simultaneous-equivalence.md) makes explicit the missing universal existence statement. [Supplement E](papers/mixed.md) resolves two cases of an auxiliary trace system and constructs one further family.
+## The missing line at coefficient 10
+
+For $t=5/3$, the invariant primitive $(2,2)$ line lies outside the 1170 directions. Its rationality and algebraicity remain unresolved here. The following three results narrow the search.
+
+* [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
+* [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
+* [The mixed trace calculation](papers/mixed-completion.md) now includes the quartic numerator and accounts for singular pivots and triple poles. It excludes one class of rational sections over fields with the specified pole orders.
+
+The current priority is to identify a cycle for which the new test $J$ is positive, or a projected tensor outside the special orthogonal invariants. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
 
 ## Which nodes carry the class?
 
@@ -43,6 +51,9 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [C · Invariant line](papers/invariant-test.md) | Trace test and symmetry obstruction | [Python](checks/invariant.py) |
 | [D · Fermat fiber](papers/fermat.md) | Single section for all 1751 directions | [Python](checks/fermat.py) |
 | [E · Mixed poles](papers/mixed.md) | Two classifications and a genus-one family | [Python](checks/mixed.py) |
+| [F · Completing the mixed trace calculation](papers/mixed-completion.md) | Exhaustiveness and the noncube obstruction for finite pole degree three | [Python](checks/quartic.py) |
+| [G · Two Frobenius operators](papers/frobenius-obstruction.md) | Restriction on all algebraic correspondence actions at coefficient 10 | [Python](checks/frobenius_obstruction.py), [Lean](checks/TwoPrimes.lean) |
+| [H · From powers to a projector](papers/tensor-reduction.md) | Stabilizer of an algebraic tensor and an explicit contraction | [Python](checks/tensor_reduction.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -92,9 +103,10 @@ python3 checks/Hodge_X10_Pruefung.py --alle-bloecke
 ```sh
 lean checks/Patterns.lean
 lean checks/Residual.lean
+lean checks/TwoPrimes.lean
 ```
 
-[Residual.lean](checks/Residual.lean) checks six integer recovery identities and the degree calculation in Supplement A. The four statements in Patterns.lean cover the six sorted exponent patterns, the sum of their multinomial weights, an integer inequality for fourfolds and the degree calculation. The file prints their axiom dependencies. The enumeration uses kernel reduction. The inequality uses `omega`. The bridge from these finite computations to cohomology, the cycle constructions and the Hodge-theoretic arguments remain mathematical proofs in prose.
+[TwoPrimes.lean](checks/TwoPrimes.lean) verifies residue enumerations and integer identities from Supplement G with Std. [Residual.lean](checks/Residual.lean) checks six integer recovery identities and the degree calculation in Supplement A. The four statements in Patterns.lean cover the six sorted exponent patterns, the sum of their multinomial weights, an integer inequality for fourfolds and the degree calculation. The file prints their axiom dependencies. The enumeration uses kernel reduction. The inequality uses `omega`. The bridge from these finite computations to cohomology, the cycle constructions and the Hodge-theoretic arguments remain mathematical proofs in prose.
 
 ## Prior work and scope
 
