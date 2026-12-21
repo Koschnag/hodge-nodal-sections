@@ -13,6 +13,14 @@ The proposed construction uses the quadric $x_1y_1+x_2y_2+x_3y_3=0$ on $\sum_{j=
 
 The arithmetic has separate exact and modular checks. The geometric proof is unrefereed. This does not claim all Hodge classes on this fourfold or the general Hodge conjecture.
 
+## What extends to other fourfolds?
+
+* [AJ · The image of a nodal section](papers/nodal-rank.md) computes the dimension of the primitive image using node evaluations. [An earlier public draft, Theorem 4](https://rstation.ai/problems/hodge_conjecture/papers/225), states the central restriction formula. AJ gives a topological derivation and a 27-node example with different ranks in the two ambient fourfolds.
+* [AK · A sextic family and weighted quadrics](papers/weighted-quadrics.md) keeps the 432-node threefold fixed while adding the quadric times an arbitrary quartic to the sextic equation. The same surface gives a primitive direction on every smooth member. For **very general** members this exhausts the primitive rational Hodge classes by [Di Gennaro and Franco](https://arxiv.org/pdf/math/0605341#page=6) and the defect calculation. The original fourfold is special. Back in the Dwork pencil, weighting the three paired products in the quadric yields only coordinate changes of the coefficient-ten example for the invariant projection.
+* [AL · Two ambient intersection forms](papers/nodal-blowup.md) compares the ruling differences on the exceptional quadrics in all even ambient dimensions. For unequal degrees the higher-degree side retains the full defect in the proposed proof. The argument gives algebraicity in dimension four. In higher dimensions it leaves algebraicity open.
+
+[Arithmetic checks for AJ–AL](checks/nodal_rank.py) · [Prior work and publication scope](research/literature-update.md)
+
 ## Current results
 
 [Recent literature and applicability](research/literature-update.md) · [Construction results and next search](research/next-run.md) · [Research plan and proof standards](research/plan.md) · [Recovered calculations](archive/continuation/README.md) · [Reproduction driver](checks/replay.py)
@@ -125,6 +133,9 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [AG · Equivariant extension bounds](papers/extension-bounds.md) | Orbit representations and a lower bound for arbitrary multiplicities on six types | [Pair stabilizers](checks/extension_bounds.py) |
 | [AH · All plane orbit bundles](papers/orbit-bound.md) | 84 irreducible factors and a bound for all multiplicities | [Checker](checks/orbit_euler.py), [matrix](checks/orbit_minor.txt) |
 | [AI · A nodal quadric section](papers/nodal-quadric.pdf) | Positive construction for the invariant line at coefficient ten, pending mathematical review | [TeX](papers/nodal-quadric.tex), [nodes and evaluations](checks/nodal_quadric.py) |
+| [AJ · Classes from a nodal section](papers/nodal-rank.md) | Evaluation formula and 27-node cubic–quartic comparison | [Ranks](checks/nodal_rank.py) |
+| [AK · Sextic family and weighted quadrics](papers/weighted-quadrics.md) | Constant nodal support and classification within the paired family | [Character blocks and sign identities](checks/nodal_rank.py) |
+| [AL · Ambient intersection forms](papers/nodal-blowup.md) | Blowup comparison and the higher-degree image | [Numerical consequences](checks/nodal_rank.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -145,7 +156,7 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH and the arithmetic for the nodal quadric. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH and the arithmetic for AI–AL. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py

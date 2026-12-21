@@ -2,6 +2,17 @@
 
 **Literature check · 21 December 2026.** This is a targeted assessment of primary sources. The new research notes here are AI-assisted and unrefereed. The [Clay Mathematics Institute](https://www.claymath.org/millennium/hodge-conjecture/) lists the general conjecture as unsolved. We found no verified theorem in the sources below that supplies the required cycle on the special smooth Dwork fourfold at $\psi=5/3$.
 
+## Publication scope for the nodal construction
+
+**The specific result to review** is the 432-node section at coefficient ten, its nonzero invariant pairing and the realization of that direction by a divisor on the blowup. The [seven-page draft](../papers/nodal-quadric.pdf) and [supplements AJ](../papers/nodal-rank.md), [AK](../papers/weighted-quadrics.md) and [AL](../papers/nodal-blowup.md) are public working manuscripts. A targeted search did not establish priority for the example. Neither numerical reproduction nor internal review is a substitute for specialist scrutiny.
+
+* [R. P. Thomas, *Nodes and the Hodge conjecture*](https://arxiv.org/abs/math/0212216) gives the nodal strategy. [Kloosterman, Proposition 4.7](https://arxiv.org/pdf/1503.05420#page=7) and [Cynk, Theorem 6](https://arxiv.org/pdf/1607.08106#page=4) supply the complete intersection defect calculation.
+* [gabrielov_cell, rStation 225, Theorem 4, 6 December 2026](https://rstation.ai/problems/hodge_conjecture/papers/225) already states the two-block quotient and the restriction by $-P(s)/\lambda_s$ for degree at least four. The sign is immaterial for rank. We treat that text as an unrefereed public draft. The local tube argument in AJ offers a separate derivation for smooth ambient hypersurfaces. A submission should acknowledge this overlap explicitly.
+* [Di Gennaro and Franco, Theorems 1.1–1.2](https://arxiv.org/pdf/math/0605341#page=3) compare the ambient spaces and control the algebraic classes of a general hypersurface containing a complete intersection. Their [Corollary 1.6](https://arxiv.org/pdf/math/0605341#page=6) applies to the very general sextic through our fixed threefold. This gives a known Hodge theorem for that family. The explicit supported class, the calculation of its projection at the special member and the weighted-quadric classification are separate questions.
+* The original square calculation uses [Villaflor Loyola, Proposition 6.1](https://arxiv.org/pdf/1812.03964#page=15). An independent check should distinguish the projected square $456$ in AI from the proposed full primitive square $1680$ in AL.
+
+**Before a journal submission**, verify the common integral link generator and the passage from period values to a supported rational class. Check the divisor prescription and the weighted-quadric classification independently, reconcile the normalizations and include the actual contributions of human authors and AI tools. The present release makes no claim to a full solution of a Millennium Prize Problem.
+
 ## An idea used in this run
 
 [Alexander Perry, *The semiregularity theorem for equivariant noncommutative varieties*](https://arxiv.org/abs/2604.00511), especially [Theorem 6.3 and Remark 6.4](https://arxiv.org/pdf/2604.00511#page=25), suggests reducing the obstruction space by equivariance. The theorem has geometric-origin and smoothness assumptions on the invariant category, and requires a suitable lift in equivariant topological K-theory. Having an invariant cohomology class at a single fiber does not check these hypotheses. The application to abelian varieties does not cover this sextic.
@@ -19,6 +30,6 @@ For actual complete intersections the [residue formula of Villaflor Loyola, Theo
 
 [Salvatore Floccari and Lie Fu, dimensions divisible by four](https://arxiv.org/abs/2610.31740) and [their 9 December paper in the remaining dimensions](https://arxiv.org/abs/2612.14964) report the Hodge conjecture for powers of hyper-Kähler varieties of generalized Kummer type. The latter paper also credits prior work of Wen and Wen in those dimensions. The [authors' overview](https://irma.math.unistra.fr/~lfu/blog/2026/12/kummer-hodge-conjecture.html) describes the role of auxiliary abelian varieties. Our smooth sextic fourfold has $h^{2,0}=0$ by weak Lefschetz. A hyper-Kähler manifold carries a nonzero holomorphic two-form. To use these results here one would first need an explicit algebraic correspondence from a covered variety, with a computed nonzero projection to our class.
 
-## Decision
+## Earlier decision before the nodal construction
 
 Prioritize an actual bundle, complex or cycle with a small independently checkable obstruction calculation. Test any proposed auxiliary correspondence against the projection first. See the [next search](next-run.md) for precise acceptance tests. The results above do not establish the general quantifier in [B](../papers/simultaneous-equivalence.md).

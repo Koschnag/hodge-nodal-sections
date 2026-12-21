@@ -8,14 +8,21 @@ The [nodal quadric argument](../papers/nodal-quadric.pdf) is a proposed solution
 
 ```sh
 python3 -B checks/nodal_quadric.py
+python3 -B checks/nodal_rank.py
 python3 -B checks/orbit_euler.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --archive --dihedral --catalog
 ```
 
+### Results to cross-check before widening the search
+
+[AJ](../papers/nodal-rank.md) gives the period test and compares it with a prior restriction formula. [AL](../papers/nodal-blowup.md) gives a separate proof of injectivity into the higher-degree hypersurface, with no invariant projector. Check the proposed relation $6\sigma_X^2-2\sigma_Q^2=4\sum_s\Delta_s^2$ from the local rulings and compare the square before averaging with the square after averaging.
+
+[AK](../papers/weighted-quadrics.md) explains why changing weights within the three paired monomials cannot produce a different positive Dwork parameter. To pursue the invariant line at a new parameter, first select a candidate where there is evidence of a rational invariant Hodge class. For a general smooth quadric, compute the nodes, the rank of the degree-eight matrix and the extra column $M^2/\lambda$. Require a transverse, ordinary double point check and a characteristic-zero certificate for any positive candidate. The fixed-section deformations in AK provide positive controls outside the pencil.
+
 ### Independent review and next construction
 
 1. Recompute the three node strata, the local coordinate volume factors and the multiplier $dF=\lambda dq$. The torus value is $14$. Recompute the $432$ by $1287$ evaluation rank in a second implementation. The degree-twelve test column uses $M^2/\lambda$. Losing this denominator changes the homogeneity.
-2. Review the conormal computation of the defect, the map from link homology to complement tubes and the proof that degree-eight evaluations give **all** relations. Check the boundary of each cap, its multiplicity and the passage from a class in a neighborhood of the quadric to one supported on its intersection with the fourfold. A proof of defect one alone would leave the primitive image undecided.
+2. Review the conormal computation of the defect, the map from link homology to complement tubes and the proof that degree-eight evaluations give **all** relations. Check the boundary of each cap, its multiplicity and the passage from a class in a neighborhood of the quadric to one supported on its intersection with the fourfold. Even with the injectivity result of AL, the invariant projection needs a separate test.
 3. Compute the divisor of §6 independently via the Picard group of the resolution. Seek explicit equations by considering the map to the product ratios $[p_1:p_2:p_3]$ on the line $p_1+p_2+p_3=0$. On a general fiber the torus coordinates $z_i=x_i^6/p_i^3$ satisfy $\sum_i p_i^3(z_i+1/z_i)=10p_1p_2p_3$. A usable curve must spread over that line. Check that the strict transform has unequal ruling degrees at a given torus node, including contributions from the boundary. This test follows from §6 and avoids recomputing a new period.
 4. Distinguish the class normalized using the caps, the divisor in (3) and an ample twist of a multiple of that divisor. The square 456 refers to the first normalization. Check the cup product constant independently. Seek the smallest integral ruling difference and degree, keeping all integral lattice claims separate from rational existence.
 5. The general problem requires a construction producing a suitable section from an arbitrary rational Hodge class, or another valid universal argument. Review [B](../papers/simultaneous-equivalence.md) before attempting to generalize this example. No general reduction to this fourfold is known here.
