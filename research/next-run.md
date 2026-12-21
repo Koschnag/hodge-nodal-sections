@@ -2,7 +2,18 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — finding enough marked configurations
+## Current priority — escaping the first-order obstruction
+
+[Two Koszul calculations](marked-motion.md) · [Rank growth in a family](elliptic-plateaus.md) · [Explicit mixed directions](elliptic-symbols.md)
+
+The rank-four calculation recovers two directions outside the earlier lift using graph symmetries. The rank-growth argument rules out using an arbitrarily long run of constant ranks as a uniform stopping rule. A working search needs information specific to the rational class or the base point.
+
+1. Audit the factorization in §2 of the motion log. For a fixed circuit compute the subspace of the dual value cokernel spanned by the weighted last terms of the shorter Koszul sequences. Compare it with the image of the obstruction map on deformations of the polarized pair. A motion obstruction alone need not supply a nonzero score.
+2. On the elliptic grid this cokernel has dimension ten, while the two base directions contribute an image of dimension one. Derive a criterion for the shorter sequence to separate the obstruction image. The joint 64-point equation in §5 has two independent obstructions. Search for such a system with no prescribed graph equation.
+3. For a general primitive rational class compare the tangent space to its Hodge locus with the image of a marked incidence. The proved implication goes from an existing moving configuration to a constraint on its functional. A converse would require producing the configuration and controlling higher-order lifting. Account for directions invisible to infinitesimal variation, including rigid varieties.
+4. Seek bounds depending on the input class. The degree bound in the elliptic family comes from a morphism between weight-one structures. No analogue for an arbitrary higher-weight class is established.
+
+## Earlier plan for finding enough marked configurations
 
 Start with [the relative pairing and fixed-degree rank](marked-circuits.md) and [the reproducible search](marked-search.md). No formal submission is planned. The general existence step remains open.
 

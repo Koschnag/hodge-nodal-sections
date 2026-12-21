@@ -4,6 +4,8 @@
 
 These tests use products of projective spaces, where the rational Hodge conjecture is already known by the cohomology ring. A further test on a product with two elliptic curves has a proper rational Hodge subspace. The first search takes no supporting surface or divisor as input. The second construction uses a prescribed coordinate subvariety and works in arbitrarily high even dimension. Neither test establishes existence on arbitrary varieties.
 
+**Follow-up.** The [mixed-symbol example](elliptic-symbols.md) tests two classes missed by the inherited configurations. The [rank-growth argument](elliptic-plateaus.md) studies what changes as the elliptic curves and degree vary.
+
 ## 1. A search on four projective lines
 
 Take $X=(\mathbf P^1)^4$ with affine coordinates $x,y,z,t$, hyperplane classes $h_i$ on the factors, polarization $H=\mathcal O(1,1,1,1)$ and $L=H^2$. Then $M=K_X L^2=L$, so the evaluation space and equation space both have dimension $81$. All higher cohomology vanishings in the two logs hold. Indeed $\Omega^1_X$ splits into the four line bundles of degree $-2$ on the respective factors. After filtering the exterior powers of $E$ the degrees in every factor are at least $2j-2\ge0$. This check does not use a third-jet separation assertion at $m=2$.
@@ -70,11 +72,11 @@ Every element of the denominator scores zero by the evaluation relation. Consequ
 
 For all $24$ coordinate permutations, compute $T$ of [the finiteness argument, §6](marked-circuits.md) by dividing the outer product of the score column by $25$. Exactly three answers occur, eight times each,
 
-$
+$$
 256\begin{pmatrix}4&2\\2&1\end{pmatrix},\qquad
 256\begin{pmatrix}1&2\\2&4\end{pmatrix},\qquad
 256\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
-$
+$$
 
 Thus this orbit contributes three distinct lines and rank two. It does not enumerate every circuit in this degree. The same matrices persist under arbitrary nonzero rescalings of the four coordinates if the equation and points are transported together. Indeed each minor acquires the inverse product of the four scale factors, and the Hessian determinant acquires its square.
 
@@ -138,18 +140,18 @@ For the last assertion one can avoid any argument using link boundaries. Add a g
 
 The same point search can also be tested where purely complex detection of every direction must fail. Take smooth projective elliptic curves and the product
 
-$
+$$
 E_1:\ v^2=x^3-2x,\qquad E_2:\ w^2=y^3-3,\qquad
 X'=E_1\times E_2\times\mathbf P^1_z\times\mathbf P^1_t .
-$
+$$
 
 Pull both fourfold configurations of §1 and their equations back along $(x,y,z,t)$, a finite map of degree four. Take $L'$ to be the pullback of $\mathcal O(2,2,2,2)$. It is very ample, of degrees $(4,4,2,2)$. Use $H'=L'$ at exponent one. All required vanishings hold by the exterior filtration and Künneth, since the elliptic factors have trivial cotangent and positive twists, and the rational factors have degrees at least zero after twisting. The proof uses the stated vanishings and first-jet surjectivity, and needs no third-jet separation here.
 
 Both $x,y$ are tenth roots of unity at the marked points of either configuration. Neither branch polynomial vanishes there. Thus the pullback has $80$ distinct marked nodes with identical local Hessians in the unramified charts. To verify the circuit anew, split evaluation of $K_{X'}(L')^2$ by the two deck involutions. In the local volume frame $dx\wedge dy\wedge dz\wedge dt$, the four blocks consist of monomials with exponent bounds
 
-$
+$$
 (2+2i,2+2j,2,2)\quad\text{times}\quad v^{-i} w^{-j},\qquad i,j\in\{0,1\}.
-$
+$$
 
 Indeed $dx/v$ is regular and nowhere zero, while $dx$ has pole order three at infinity and $x$ pole order two. The twist on $E_1$ allows pole order eight. The same calculation applies on $E_2$. Counting dimensions gives all sections.
 

@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Rank growth and the obstruction to moving marked points
+
+[First-order identity and trace on a support](research/marked-motion.md) · [Arbitrarily long rank plateaus](research/elliptic-plateaus.md) · [Four independent rows](research/elliptic-symbols.md) · [Exact checks](checks/elliptic_rank.py)
+
+The current research log gives two direct calculations with the jet complex. One bounds the possible rows using first-order deformations. The other constructs rows from smooth supports. Together they give examples in every even dimension at least four where the exact ranks stay constant for an arbitrarily long initial interval and eventually increase. All fibers in each family have the same Hilbert polynomial and Hodge numbers. In this method a plateau cannot certify completion from these data alone.
+
+On the product of two copies of $y^2=x^3-x$ and two projective lines, two configurations of **32 nodes** each recover the mixed directions missed by the inherited rows. One equation realizes both configurations at once with **64 marked nodes**. Together with the two inherited rows they give rank four at exponent one. This is a controlled example using the automorphisms of the curve. General existence from rational Hodge data remains open.
+
 ## Marked nodes and the general existence problem
 
 [Relative pairing and finite output at fixed degree](research/marked-circuits.md) · [Search without a prescribed surface](research/marked-search.md) · [Exact checks](checks/marked_circuits.py)
