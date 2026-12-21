@@ -65,8 +65,8 @@ def periods():
     r6, r3 = residue(2*c0*b4**2), residue(-2*c1*b3**2)
     check((8*r6-25) % M == 0 and (8*r3-5) % M == 0, "two plane ratios")
     check((4*(1+r6+r3)-19) % M == 0, "total ratio")
-    print("r6, r3 modulo 5^60", r6, r3)
-    print("b3, b4 modulo 5^60", b3, b4)
+    print(f"r6, r3 modulo 5^{N}", r6, r3)
+    print(f"b3, b4 modulo 5^{N}", b3, b4)
 
 
 def heights():

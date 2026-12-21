@@ -34,16 +34,20 @@ $$
 D_5(S) = 2\deg(S_5\cdot T)-9d .
 $$
 
-[Supplement J](papers/fermat-five.md) detects nonzero projection by $D_5(S)\ne0$. In particular **any surface of odd degree would suffice**. For $d\le10^{15}$, [Supplement K](papers/five-period.md) derives $\|P[S]\|^2=19D_5(S)^2/1944$ using 5-adic congruences and a height bound. Both degree-12 controls have intersection 54 and give zero. No surface with nonzero signal is established.
+[Supplement J](papers/fermat-five.md) detects nonzero projection by $D_5(S)\ne0$. In particular **any surface of odd degree would suffice**. For $d\le10^{15}$, [Supplement K](papers/five-period.md) derives $\|P[S]\|^2=19D_5(S)^2/1944$ using 5-adic congruences and a height bound. Both degree-12 controls have intersection 54 and give zero.
+
+**A specific class to lift.** [The two signs](papers/plane-signs.md) and [the plane lattice](papers/plane-candidate.md) give the stronger condition $D_5=9n$ in that range. The projected specialization must equal $n(7a-6b+3c)/3$, of square $19n^2/24$. An integral cycle of odd degree would have odd $n$.
+
+On the characteristic-five Fermat fiber, [405 distinct planes](papers/plane-candidate.md#3-an-effective-odd-degree-candidate-passing-the-two-tests) give $D_5=729$ and self-intersection $45927$. The class passes the [finite period tests](papers/pair-periods.md) through $5^{60}$, including all fifteen additional character directions. However, the [reduced union cannot lift as an embedded scheme](papers/plane-candidate.md#4-a-geometric-obstruction-for-the-reduced-representative). Even replacing its 81 monomial planes by any other 81 distinct monomial planes leaves this obstruction in place. Algebraic liftability of the class is open. No positive example on the complex target has been established.
 
 * [The marked conic component](papers/conic-sign.md) has a sign obstruction on a quotient of degree at most 328 over the displayed parameter. Whether the square root exists there remains open.
-* [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. A span stable under all permutations of four coordinates is ruled out for smooth nonzero members of the pencil.
+* [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. Full four-coordinate symmetry is ruled out for smooth nonzero members of the pencil. At coefficient 10, [a separate lifting test](papers/cubic-reduction.md) excludes integral representations reducing to the span of six independent coordinate cubes after a linear change.
 * [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. No positive example is known here. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
 * [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
 * [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
 * [The mixed trace calculation](papers/mixed-completion.md) now includes the quartic numerator and accounts for singular pivots and triple poles. It excludes one class of rational sections over fields with the specified pole orders.
 
-The current priority is to isolate the marked component and evaluate its one special-fiber intersection, or construct an odd-degree cycle. Four linear intersections test cycles on the cube. A positive symmetric test $J$ on $X^2$ would already settle rationality. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
+The current priority is to find another geometric representative for the candidate class, or isolate the marked conic component and evaluate its one special-fiber intersection. Four linear intersections test cycles on the cube. A positive symmetric test $J$ on $X^2$ would already settle rationality. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
 
 ## Which nodes carry the class?
 
@@ -70,6 +74,10 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [K · A bounded-degree norm formula](papers/five-period.md) | Period congruences and height proof | [Python](checks/five_period.py), [PARI/GP](checks/five_period.gp), [Lean](checks/FiveBounds.lean) |
 | [L · Sign of the marked conic](papers/conic-sign.md) | Arithmetic symmetry obstruction and quotient bound | [Python](checks/conic_sign.py) |
 | [M · Four permuted coordinates](papers/four-symmetry.md) | Exclusion for a stable six-dimensional span of cubics | [Python](checks/four_symmetry.py) |
+| [N · Period signs](papers/plane-signs.md) | Two divided periods select one projected direction | [Python](checks/plane_periods.py) |
+| [O · Plane lattice and candidate](papers/plane-candidate.md) | Divisibility by nine, five-plane obstruction and a 405-plane cycle with a local obstruction | [Planes](checks/plane_periods.py), [contacts](checks/plane_contacts.py) |
+| [P · Pair directions](papers/pair-periods.md) | Finite period tests in the full cube-root invariant space | [Pairs](checks/pair_periods.py), [guard digits](checks/central_guard.py) |
+| [Q · Cubic reduction](papers/cubic-reduction.md) | Obstruction for cubic spans reducing to six independent cubes | [C17](checks/unitary_pairs.c), [optional numerical search](checks/cyclic_exploration.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -90,7 +98,7 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-For the supplements run the first command below. The second also runs Notes I–IV and selected archive checks, and requires PARI/GP. The geometric arguments and external theorems require separate mathematical review.
+For the supplements run the first command below. The second also runs Notes I–IV and selected archive checks, and requires PARI/GP and a C17 compiler named `cc`. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py

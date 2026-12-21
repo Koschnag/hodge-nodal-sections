@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -47,13 +48,14 @@ def archive():
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--full", action="store_true", help="include Notes I–IV and full matrix")
+    parser.add_argument("--full", action="store_true", help="include Notes I–IV, full matrix and C17 check")
     parser.add_argument("--archive", action="store_true", help="add selected archived checks, needs PARI/GP")
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
                  "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors",
-                 "fermat_five", "five_period", "conic_sign", "four_symmetry"):
+                 "fermat_five", "five_period", "conic_sign", "four_symmetry", "plane_periods",
+                 "pair_periods", "central_guard", "plane_contacts"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")
@@ -61,6 +63,11 @@ def main():
         python(HERE / "Hodge_Rangtest.py")
         python(HERE / "Hodge_X10_Pruefung.py", "--alle-bloecke",
                markers=("15504 von 15504",))
+        with TemporaryDirectory() as work:
+            binary = Path(work)/"unitary_pairs"
+            subprocess.run(["cc", "-std=c17", "-O3", "-Wall", "-Wextra", "-Werror",
+                            str(HERE/"unitary_pairs.c"), "-o", str(binary)], check=True)
+            run("./unitary_pairs", cwd=work, markers=("Unitary column-pair obstruction verified.",))
     if args.archive:
         archive()
     if args.lean:
