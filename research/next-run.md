@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — sums of classes and the next inverse test
+## Current priority — test the common hyperplane
+
+[Three-summand constraints](three-summands.md) · [Positive controls and literature comparison](sum-recovery.md)
+
+1. For the full nodal class, test $F-a(q\ell)^2$ with $a\ne0$ and $\ell$ linear. Both surviving patterns require at least two decompositions with five cubics, possibly at different values of $a$ for the same hyperplane. Each singular scheme must contain a complete intersection of length 243 disjoint from $V(q\ell)$. A bound on the number of distinct singular points would miss nonreduced candidates. First test the rank of the Jacobian quotient in degrees at or above ten, where a five-cubic point scheme already has constant Hilbert function.
+2. For the average impose the 120 extra monomial annihilators in degree six on the 27 remaining patterns. Recover and verify the full period functional for any candidate. The two Dwork reconstructions by translated nodal classes have a different set of allowed summands.
+3. Extend the Fermat tensor test to unknown pairings and compare with the deformation of the cubic generators when the product term is turned on. A failure to deform a chosen representation leaves other cycles open.
+4. For the general rational Hodge conjecture the central missing step remains the production of supports without a supplied algebraic orbit. Keep the two positive tests as controls for recovery and distinguish them from an existence proof.
+
+## Earlier plan for sums of classes and the next inverse test
 
 [Period-square criterion](period-square.md) · [Canonical obstruction quotient](reduced-obstruction.md) · [Examples](obstruction-examples.md)
 

@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Reconstructing sums of classes
+
+[Two inverse calculations and literature comparison](research/sum-recovery.md) · [Three complete intersections on the Dwork fourfold](research/three-summands.md) · [Orbit checks](checks/nodal_sums.py) · [Fermat checks](checks/fermat_sum.py) · [Degree tests](checks/three_summands.py)
+
+On the coefficient-ten fourfold the 180 signed translates of the nodal class span 136 directions. Within this finite set we obtain sharp lengths **12** for the invariant average and **18** for the marked endpoint up to scale. This uses the earlier nodal construction. A separate Fermat example reconstructs three complete intersections from the summed periods. Its middle rank 297 proves minimality among projective complete intersections.
+
+For the full nodal class, only two of 220 degree patterns survive our necessary tests for three complete intersections. Both require a common cubic of the form $q\ell$. For the diagonal average 27 patterns remain. We have no such decomposition for either of these Dwork targets.
+
 ## Recovering a complete intersection and testing first-order motion
 
 [Period ideal and its square](research/period-square.md) · [The reduced obstruction space](research/reduced-obstruction.md) · [Two contrasting examples](research/obstruction-examples.md) · [Recovery checks](checks/period_square.py) · [Motion checks](checks/marked_obstruction.py)
