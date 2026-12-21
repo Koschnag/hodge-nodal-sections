@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## A degree-54 representative and finite pullbacks
+
+[Equations, divisor classes and minimum](research/half-surface.md) · [Pullbacks and higher degrees](research/cover-defect.md) · [Ideal test](checks/half_surface.py) · [Evaluation test](checks/cover_defect.py)
+
+On the coefficient-ten Dwork sextic, two surfaces of degree **54** over $\mathbf Q(i)$ come from a degree-nine equation on the 432-node threefold. Twelve translates of one sign, with the ambient term removed, represent the **integral primitive invariant generator**. The proposed minimum of 54 is for effective divisors outside the hyperplane subgroup on this particular threefold. The calculation also gives a rank-four bundle with that primitive second Chern class.
+
+A graded evaluation formula describes what happens to the defect under finite pullback. A coordinate squaring argument forces full rank one step above the defect degree. The proof identifies the integral divisor groups modulo hyperplanes and transfers the least degree for every admissible map. Applied to this example it gives a surface of degree $54m^3$ on selected smooth fourfolds of degree $6m$ for every $m\ge1$. For very general members of each fixed-support system, the surface and ambient class span the rational middle Hodge classes by an application of [Di Gennaro and Franco](https://arxiv.org/pdf/math/0605341#page=6). The missing step for the general conjecture is to find suitable supports from arbitrary rational Hodge data.
+
 ## Equations for two degree-84 surfaces
 
 [Surface equations and irreducibility](research/split-surface.md) · [Direct intersections and integral lattice](research/surface-pairings.md) · [Rank-four bundle and support test](research/surface-bundle.md) · [Conic check](checks/split_conic.py) · [Ideal and plane check](checks/split_surface.py)
@@ -73,7 +81,7 @@ The examples include product grids in every even dimension. On the coefficient-t
 
 [Read the seven-page proof draft](papers/nodal-quadric.pdf) · [TeX source](papers/nodal-quadric.tex) · [Exact checks](checks/nodal_quadric.py) · [Review questions](research/next-run.md)
 
-The proposed construction uses the quadric $x_1y_1+x_2y_2+x_3y_3=0$ on $\sum_{j=1}^3(x_j^6+y_j^6)=10\prod_{j=1}^3x_jy_j$. The section has **432 nodes**. Evaluation in degree eight has rank **431**. The resulting relation gives a nonzero invariant period via local fillings. In the draft the projected square of the rational class with the normalization of §5 is **456**. A rational divisor on the blowup is specified by intersection conditions. A general member after clearing denominators and adding a sufficiently ample ambient twist gives an irreducible surface. Expanded equations for an individual surface are still missing.
+The proposed construction uses the quadric $x_1y_1+x_2y_2+x_3y_3=0$ on $\sum_{j=1}^3(x_j^6+y_j^6)=10\prod_{j=1}^3x_jy_j$. The section has **432 nodes**. Evaluation in degree eight has rank **431**. The resulting relation gives a nonzero invariant period via local fillings. In the draft the projected square of the rational class with the normalization of §5 is **456**. A rational divisor on the blowup is specified by intersection conditions. A general member after clearing denominators and adding a sufficiently ample ambient twist gives an irreducible surface. The [later sign equations](research/half-surface.md) now give surfaces on this support.
 
 The arithmetic has separate exact and modular checks. The geometric proof is unrefereed. This does not claim all Hodge classes on this fourfold or the general Hodge conjecture.
 
@@ -220,7 +228,7 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH the arithmetic for AI–AL and the inverse tests in the research log. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. Add `--surface` to run the two sign ideals, graded resolution and 60 plane pairs with Singular. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH the arithmetic for AI–AL and the inverse tests in the research log. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. Add `--surface` to run both pairs of sign ideals, their graded resolutions and the plane tests with Singular. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py

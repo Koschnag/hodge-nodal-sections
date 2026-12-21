@@ -78,7 +78,7 @@ def main():
                  "horizontal", "split_planes", "hodge_germ", "split_lines", "line_exclusion",
                  "gram_witness", "dihedral_start", "split_preflight", "split_minimum", "split_incidence",
                  "split_verify", "bundle_test", "extension_bounds",
-                 "orbit_euler", "nodal_quadric", "nodal_rank", "hodge_inverse", "marked_circuits",
+                 "orbit_euler", "nodal_quadric", "nodal_rank", "cover_defect", "hodge_inverse", "marked_circuits",
                  "elliptic_rank", "marked_obstruction", "period_square",
                  "three_summands", "fermat_sum", "nodal_sums",
                  "nodal_separator", "coordinate_section", "ci_projection", "ci_trace",
@@ -106,6 +106,7 @@ def main():
                                                         "cross determinants verified."))
     if args.surface:
         python(HERE / "split_surface.py", markers=("Both degree-84 signs", "D_5 = 216.", "Projected square 456"))
+        python(HERE / "half_surface.py", markers=("Both degree-54 signs", "D_5 = 108", "605352 eta^2 verified."))
     if args.catalog:
         python(HERE / "split_catalog.py", markers=("All 42 split cubic complete-intersection orbits reproduced.",))
     if args.lean:

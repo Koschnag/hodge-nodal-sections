@@ -2,7 +2,17 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — extend the explicit surface construction
+## Current priority — find cycles beyond finite pullbacks
+
+[Degree-54 construction](half-surface.md) · [Transfer formulas](cover-defect.md) · [Period criterion](surface-bundle.md)
+
+The half-class problem on the original support now has an explicit answer. The degree-42 half is ineffective, its first hyperplane twist has equations and twelve translates recover the primitive invariant generator. On an admissible finite pullback of a nodal section every divisor class modulo the hyperplane comes from downstairs. Changing the covering forms preserves this limitation even for initial defect greater than one.
+
+1. For a proposed nodal complete intersection, reject weighted point data if the two evaluation blocks shifted by one do not have full joint rank. As a second test, require a positive increment in the additional period columns at the original degree for the desired direction.
+2. Seek supports outside the pullback construction. Start with a pair of different auxiliary sections of the same fourfold. Test independence of their projected period vectors, then seek a deformation preserving one target linear combination. A divisor on a support may still have zero primitive image.
+3. For an inverse test, hide the known support and use only the ambient equation and the rational period vector. Require the procedure to recover a support and certify its image on a second example. The existence of such supports for arbitrary rational Hodge data remains open.
+
+## Earlier priority — extend the explicit surface construction
 
 [Sign ideals](split-surface.md) · [Direct projection](surface-pairings.md) · [Bundle and period criterion](surface-bundle.md)
 

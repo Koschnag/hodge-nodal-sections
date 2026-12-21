@@ -85,4 +85,4 @@ $$
 \mathrm{Hdg}^4(X,\mathbf Z)^G=\mathbf Z\eta^2\oplus\mathbf Z A,\qquad A^2=16416 .
 $$
 
-This argument establishes the lattice and the rational algebraic representative $A=\frac12\sum_{a,b}(g_{ab})_*[Z]-84\eta^2$. **An integral Betti class represented by a rational cycle requires a further argument for integral algebraicity.** For that stronger statement the [earlier integral link lift](invariant-lattice.md) produces an integral algebraic class of the same primitive norm on this line, hence $\pm A$. The present equations by themselves supply an integral cycle for $2A$.
+This argument establishes the lattice and the rational algebraic representative $A=\frac12\sum_{a,b}(g_{ab})_*[Z]-84\eta^2$. **An integral Betti class represented by a rational cycle requires a further argument for integral algebraicity.** For that stronger statement the [earlier integral link lift](invariant-lattice.md) produces an integral algebraic class of the same primitive norm on this line, hence $\pm A$. The degree-84 equations by themselves supply an integral cycle for $2A$. The [later degree-54 equations](half-surface.md) give an explicit integral cycle for $A$.
