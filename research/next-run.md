@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — the general rational Hodge conjecture
+## Current priority — finding enough marked configurations
+
+Start with [the relative pairing and fixed-degree rank](marked-circuits.md) and [the reproducible search](marked-search.md). No formal submission is planned. The general existence step remains open.
+
+1. Audit the relative cup product and its comparison with local periods under changes of node coordinates, especially for divisors with multiple components. Independently compare the underlying interpolation construction with Green and Griffiths, §4.4.2.
+2. The elliptic pullback in §4 already has a **proper nonzero rational Hodge subspace** inside its complex primitive $(p,p)$ space. For the next test require a direction outside the pullback from a known example. Hide all support equations. Compute the quotient algebraically at a degree satisfying the vanishings and search for nonzero minors of the rows in §6. Use the independent Hodge data only for evaluation. Products of projective lines already pass but have no transcendental $(p,p)$ complement.
+3. Investigate how to bound the rank from below using rational Betti data. At fixed degree, moving the points in an irreducible family cannot supply a second independent row. Prove a new component exists or find a way to increase the rank with degree. The desired bound is the rational Hodge rank, which need not equal the dimension of the complex quotient. A plateau in computed ranks supplies no upper bound.
+4. Keep a negative control where minimal dependence forces a degenerate Hessian, and the very general sextic where the primitive rational Hodge space vanishes. Do not treat a nonzero multi-section witness as a successful construction.
+
+## Previous plan for globally nodal sections
 
 Work from [the first-jet calculation](jet-interpolation.md) and [its controls](jet-tests.md). The coefficient-ten search below is retained as a test case.
 

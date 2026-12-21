@@ -4,6 +4,8 @@
 
 [Calculations and examples](jet-tests.md) · [Earlier nodal formulation](../papers/simultaneous-equivalence.md) · [What to try next](next-run.md)
 
+**Literature and follow-up.** [Green and Griffiths, §4.4.2, equations (4.23)–(4.29)](https://publications.ias.edu/sites/default/files/acycles1%28609%29.pdf#page=31) already discuss the prolongation bundle, Koszul quotient, Hessian normalization and the global-to-fiber obstruction. The [marked-node log](marked-circuits.md) studies a sufficient test allowing arbitrary additional singularities and a finiteness consequence. The equivalence below retains its global nodality hypothesis.
+
 ## 1. Input and output
 
 Let $X$ be smooth, connected and projective over $\mathbf C$, of dimension $2p$ with $p\ge2$. Fix a very ample bundle $H$ and set $L=H^m$ for $m$ sufficiently large. Write $K=K_X$, $V=H^0(X,L)$, $M=K\otimes L^p$ and $B=H^0(X,M)$. Let

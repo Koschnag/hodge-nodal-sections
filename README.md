@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Marked nodes and the general existence problem
+
+[Relative pairing and finite output at fixed degree](research/marked-circuits.md) · [Search without a prescribed surface](research/marked-search.md) · [Exact checks](checks/marked_circuits.py)
+
+The latest working argument only requires ordinary double points at the selected points. It permits arbitrary other singularities. For a fixed variety and degree it predicts finitely many output lines, with a rank test by polynomial equations. In dimension four the resulting ranks would eventually equal the dimension of the primitive projections of algebraic classes. We have no bound on when this happens and no argument that they reach the full rational Hodge rank.
+
+On four projective lines a character search found a section with **20 marked nodes and a singular line**. Two configurations span the two-dimensional primitive dual, also checked by intersection with their supporting surfaces. Permutation grids extend the test to products of any even number of projective lines. On a product with two elliptic curves the same search lifts to **80 nodes** and reaches rational rank two inside a four-dimensional complex primitive space, subject to the geometric argument. These are controls on known algebraic examples. The first-jet framework has substantial prior art in [Green and Griffiths, §4.4.2](https://publications.ias.edu/sites/default/files/acycles1%28609%29.pdf#page=31).
+
 ## Research log on the general conjecture
 
 [First jets and a proposed interpolation test](research/jet-interpolation.md) · [Examples and inverse calculations](research/jet-tests.md) · [Exact checks](checks/hodge_inverse.py)
