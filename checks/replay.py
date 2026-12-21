@@ -52,7 +52,7 @@ def main():
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
-                 "quartic", "frobenius_obstruction", "tensor_reduction"):
+                 "quartic", "frobenius_obstruction", "tensor_reduction", "odd_tensors"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")

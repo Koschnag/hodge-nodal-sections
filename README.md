@@ -26,13 +26,14 @@ For the first row, replacing single binary factors by triples preserves the span
 
 ## The missing line at coefficient 10
 
-For $t=5/3$, the invariant primitive $(2,2)$ line lies outside the 1170 directions. Its rationality and algebraicity remain unresolved here. The following three results narrow the search.
+For $t=5/3$, the invariant primitive $(2,2)$ line lies outside the 1170 directions. Its rationality and algebraicity remain unresolved here. The following results narrow the search.
 
+* [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. No positive example is known here. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
 * [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
 * [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
 * [The mixed trace calculation](papers/mixed-completion.md) now includes the quartic numerator and accounts for singular pivots and triple poles. It excludes one class of rational sections over fields with the specified pole orders.
 
-The current priority is to identify a cycle for which the new test $J$ is positive, or a projected tensor outside the special orthogonal invariants. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
+The current priority is a special-fiber cycle with positive projected square on $X$ or $X^3$. A positive symmetric test $J$ on $X^2$ would already settle rationality. [Supplement B](papers/simultaneous-equivalence.md) explains why a universal Hodge proof has further requirements.
 
 ## Which nodes carry the class?
 
@@ -54,6 +55,7 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [F · Completing the mixed trace calculation](papers/mixed-completion.md) | Exhaustiveness and the noncube obstruction for finite pole degree three | [Python](checks/quartic.py) |
 | [G · Two Frobenius operators](papers/frobenius-obstruction.md) | Restriction on all algebraic correspondence actions at coefficient 10 | [Python](checks/frobenius_obstruction.py), [Lean](checks/TwoPrimes.lean) |
 | [H · From powers to a projector](papers/tensor-reduction.md) | Stabilizer of an algebraic tensor and an explicit contraction | [Python](checks/tensor_reduction.py) |
+| [I · Odd powers and descent](papers/odd-tensors.md) | Five finite-field trace pairs, inertia at 19, descent and a direct test on the cube | [Python](checks/odd_tensors.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
