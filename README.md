@@ -58,7 +58,7 @@ For every integral surface cycle the projected specialization must equal $n(7a-6
 
 The [405 planes](papers/plane-candidate.md#3-an-effective-odd-degree-candidate-passing-the-two-tests) on the characteristic-five Fermat fiber give $D_5=729$. The class passes the [finite period tests](papers/pair-periods.md) through $5^{60}$. The [reduced union cannot lift as an embedded scheme](papers/plane-candidate.md#4-a-geometric-obstruction-for-the-reduced-representative) to the target, even after replacing its 81 monomial planes by any other 81 distinct monomial planes while keeping the four large orbits. This is compatible with the formal class lifts in T.
 
-* [The marked conic component](papers/conic-sign.md) has a sign obstruction on a quotient of degree at most 328 over the displayed parameter. Whether the square root exists there remains open.
+* For the [marked conic component](papers/conic-sign.md), [Z](papers/conic-exclusion.md) rules out four possible equation spaces by full ranks at the marked branch. An odd symmetry then forces zero projection and settles the nonsquare test in L. Other conic families remain open.
 * [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. Full four-coordinate symmetry is ruled out for smooth nonzero members of the pencil. At coefficient 10, [a separate lifting test](papers/cubic-reduction.md) excludes integral representations reducing to the span of six independent coordinate cubes after a linear change.
 * [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. No positive example is known here. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
 * [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
@@ -104,6 +104,7 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [W · Three parameters](papers/three-parameters.md) | Explicit smooth marked Hodge germ and a differential criterion | [Matrix](checks/three_parameters.py), [integer kernel](checks/family_kernel.c), [coefficients](checks/family_anchor.json) |
 | [X · Limits of moving lines](papers/split-lines.md) | Dual nonics, local components and selected intersection contributions | [Line and weight tests](checks/split_lines.py) |
 | [Y · Exclusion of lines](papers/line-exclusion.md) | Repeated marks, vanishing on the target and cancellation in X | [Repeated marks](checks/line_exclusion.py), [ordered chart](archive/continuation/exhibits/Fano-Globalkurve.gp) |
+| [Z · The marked conic component](papers/conic-exclusion.md) | Odd stabilizer, nonsquare and vanishing for the marked surface | [Actions and bounds](checks/conic_sign.py), [four ranks](checks/conic_rank.cpp) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -124,12 +125,13 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X and the repeated marks of Y. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X and the repeated marks of Y. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family --conic
 ~~~
 
 Python 3.12 was used with the package versions in [requirements.txt](requirements.txt). From a clean environment at the repository root run

@@ -1,6 +1,6 @@
 # Supplement L. A sign test for the marked conic component
 
-**Research draft · 21 December 2026 · AI-assisted, unrefereed.** The test below is a sufficient obstruction. The global square test on the selected component is still open.
+**Research draft · 21 December 2026 · AI-assisted, unrefereed.** The test below is a sufficient obstruction. [Z](conic-exclusion.md) settles the global square test on this component using an odd geometric stabilizer.
 
 ## 1. Keeping the same conic
 
@@ -52,7 +52,7 @@ $$
 [K:\mathbf Q(s_0)]\le \left\lfloor\frac{12\cdot 2\cdot7884}{576}\right\rfloor=328.
 $$
 
-This is an upper bound on the function field degree. The defining polynomial of the selected quotient and the global component decomposition remain unknown.
+This is an upper bound on the function field degree. The defining polynomial of the selected quotient and the full component decomposition remain unknown. The sign can be decided without them.
 
 ## 3. Testing the sign
 
@@ -71,4 +71,4 @@ Over the larger ordered moment field it suffices to show $(T_0/w)(u^2-4v)$ nonsq
 
 The unrestricted orbit sum pairs every positive image with a negative one. It always has zero projection. For a direct application of [J](fermat-five.md), the specialization at 5 must keep the actual component or another cycle whose sign contributions do not cancel.
 
-Run `python3 -B checks/conic_sign.py`. The test verifies the transformations, the displayed rational identities, distinctness in the marked fiber and the numerical bound. It does not decide the square class in $K$.
+Run `python3 -B checks/conic_sign.py`. The test verifies the transformations, the displayed rational identities, distinctness in the marked fiber and the numerical bound. For the nonsquare conclusion in $K$, see the four ranks and the geometric proof of [Z](conic-exclusion.md).

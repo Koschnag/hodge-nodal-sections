@@ -1,4 +1,4 @@
-"""Supplement L. Verify the conic chart and the sign of its symmetry action."""
+"""Supplements L and Z. Verify the conic chart and the sign of its symmetry action."""
 from collections import Counter
 from itertools import product
 from pathlib import Path
@@ -46,16 +46,24 @@ def last(q):
     return a, e, d, c, i, h, g, f
 
 
+def plucker(t):
+    a, e, d, c, g, f, i, h = t
+    return (g*h-f*i)/(a*c-e)
+
+
 def symbolic():
     q = sp.symbols("a e d c g f i h")
     l, m = sp.symbols("l m")
     z, delta2, orientation = functions(q)
     for act, sign in ((endpoint, 1), (blocks, 1), (flip, -1), (last, -1)):
         check(all(sp.cancel(x-y) == 0 for x, y in zip(q, act(act(q)))), "involution")
+        factor = -1 if act in (blocks, last) else 1
+        check(sp.cancel(plucker(act(q))-factor*plucker(q)) == 0, "Plucker action")
         r, s, t = functions(act(q))
         check(sp.cancel(t-sign*orientation) == 0, "orientation")
         if act is blocks:
             check(sp.cancel(r+z/delta2) == sp.cancel(s-1/delta2) == 0, "pair exchange")
+    check(sp.cancel(l**3*plucker(diagonal(q, l, m))-plucker(q)) == 0, "diagonal ratio")
     r, s, t = functions(diagonal(q, l, m))
     check(sp.cancel(r-z) == 0 and sp.cancel(s-l**6*delta2) == 0, "diagonal")
     a, e, d, c, g, f, i, h = q
@@ -133,11 +141,39 @@ def orbit():
     check(2*12*7884//576 == 328, "quotient degree bound")
 
 
+    # The endpoint involution is free on these tuples. For each sign this
+    # leaves 144 conics, in groups of twelve over a common (d, q).
+    for sign in (-1, 1):
+        chosen = [t for t in result if result[t] == sign]
+        check(all(endpoint(t) != t and result[endpoint(t)] == sign for t in chosen),
+              "endpoint pairs")
+        counts = Counter((t[2], plucker(t)) for t in chosen)
+        check(len(counts) == 12 and set(counts.values()) == {24}, "images of conics")
+
+
+def character_sizes():
+    # Coefficient orbits under i -> 1002-i in the padded polynomial.
+    sizes = {}
+    for phase in (0, 3):
+        for sign in (-1, 1):
+            sizes[phase, sign] = sum(
+                1 for j in range(329) for i in range(502)
+                if (i-3*j) % 6 == phase and (i < 501 or (-1)**j == sign))
+    check(sizes == {(0, -1): 27636, (0, 1): 27472,
+                    (3, -1): 27471, (3, 1): 27636}, "character sizes")
+    check(24048//24 == 1002 and 7884//24 == 328, "bidegree")
+
+
 if __name__ == "__main__":
     symbolic()
     orbit()
+    character_sizes()
     archive = Path(__file__).resolve().parents[1]/"archive"/"continuation"/"exhibits"
     out = subprocess.check_output([sys.executable, "-B", "Gerader-Kegelschnitt-Bottintegral.py"],
                                   cwd=archive, text=True)
     check(out.count("[7884, 24048, 6768, 54864]") == 2, "two localization checks")
-    print("All 576 chart images, signs and the numerical degree bound verified.")
+    for source, marker in (("Chern-Projektivbuendelformel.py", "ORDINARY_CHERN_OK 7884 24048"),
+                           ("Intrinsische-Kegelschnittkarte.py", "Jacobian determinant mod17")):
+        out = subprocess.check_output([sys.executable, "-B", source], cwd=archive, text=True)
+        check(marker in out, source)
+    print("576 ordered conics, Plucker actions, character sizes and degree bounds verified.")

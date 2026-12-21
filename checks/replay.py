@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -50,11 +51,21 @@ def archive():
     python(elliptic / "target-hensel.py", markers=("NON_PHASE_TARGET_CURVE_HENSEL_CERTIFIED",))
 
 
+def conic():
+    with TemporaryDirectory() as work:
+        binary = Path(work)/"conic_rank"
+        subprocess.run([os.environ.get("CXX", "c++"), "-std=c++17", "-O3",
+                        "-Wall", "-Wextra", str(HERE/"conic_rank.cpp"),
+                        "-lflint", "-lgmp", "-o", str(binary)], check=True)
+        run("./conic_rank", cwd=work, markers=("Four conic character spaces verified.",))
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true", help="include Notes I–IV, full matrix and C17 check")
     parser.add_argument("--archive", action="store_true", help="add selected archived checks, needs PARI/GP")
     parser.add_argument("--family", action="store_true", help="include the full polynomial family check (C17, GMP)")
+    parser.add_argument("--conic", action="store_true", help="add four jet ranks (C++17, FLINT 3)")
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
@@ -78,6 +89,8 @@ def main():
         archive()
     if args.family:
         python(HERE / "three_parameters.py", markers=("307 polynomial identities", "915366 coefficient positions"))
+    if args.conic:
+        conic()
     if args.lean:
         for name in ("Patterns.lean", "Residual.lean", "TwoPrimes.lean", "FiveBounds.lean"):
             output = run("lean", name, cwd=HERE)
