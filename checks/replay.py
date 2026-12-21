@@ -67,6 +67,7 @@ def main():
     parser.add_argument("--family", action="store_true", help="include the full polynomial family check (C17, GMP)")
     parser.add_argument("--conic", action="store_true", help="add four jet ranks (C++17, FLINT 3)")
     parser.add_argument("--dihedral", action="store_true", help="add AA (Singular and PARI/GP)")
+    parser.add_argument("--catalog", action="store_true", help="regenerate the 42 cubic nets in AD")
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
     for name in ("residual", "residual_counts", "invariant", "fermat", "mixed",
@@ -74,7 +75,8 @@ def main():
                  "fermat_five", "five_period", "conic_sign", "four_symmetry", "plane_periods",
                  "pair_periods", "central_guard", "plane_contacts", "critical_periods",
                  "horizontal", "split_planes", "hodge_germ", "split_lines", "line_exclusion",
-                 "gram_witness", "dihedral_start", "split_preflight", "split_minimum", "split_incidence"):
+                 "gram_witness", "dihedral_start", "split_preflight", "split_minimum", "split_incidence",
+                 "split_verify", "bundle_test", "extension_bounds"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")
@@ -96,6 +98,8 @@ def main():
     if args.dihedral:
         python(HERE / "dihedral_exclusion.py", markers=("Prime 839,", "Prime 3329,",
                                                         "cross determinants verified."))
+    if args.catalog:
+        python(HERE / "split_catalog.py", markers=("All 42 split cubic complete-intersection orbits reproduced.",))
     if args.lean:
         for name in ("Patterns.lean", "Residual.lean", "TwoPrimes.lean", "FiveBounds.lean"):
             output = run("lean", name, cwd=HERE)

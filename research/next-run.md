@@ -1,28 +1,23 @@
 # Construction log and next search on the coefficient-ten sextic
 
-**21 December 2026 · AI-assisted, unrefereed.** The run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
+**21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
 ## Results and restart point
 
-* [AA](../papers/dihedral-exclusion.md) closes the dihedral cubic search over $\mathbf C$ in the draft. The two five-variable systems and one determinant cover all ten axis partitions without a rank assumption. The usable primes were 839 and 3329. The 2311 boundary test failed. A cyclically stable span without reflection symmetry is still open.
-* [AB](../papers/split-minimum.md) constructs 135 distinct planes representing **one third** of the old class in cohomology. It proves saturation with the ambient class and minimality within integral plane sums on that primitive line. The proof classifies all 1296 split planes. A single set of 27 coordinate graphs fails the first derivative test. Every reduced minimizing union has an embedded obstruction. No surface on the target has been constructed.
-* [AC](../papers/split-incidence.md) narrows the reduced plane complete intersections of equation degrees at most three to three cubics and $n=1$ up to sign. All three residual degree-18 populations failed the incidence test.
+* [AA](../papers/dihedral-exclusion.md) and [AE](../papers/block-rotation.md) give two separate exclusions for the span of six cubics on the target. A five-cycle without a reflection and asymmetric constructions are still open.
+* [AB](../papers/split-minimum.md) constructs 135 planes on the split fiber giving one third of the 405-plane class in cohomology. [AC](../papers/split-incidence.md) left one case for reduced plane complete intersections of equation degrees at most three. [AD](../papers/split-catalog.md) finishes that search. All 42 types of cubic intersections fail a first derivative in each of 96 orientations.
+* [AF](../papers/equivariant-bundle.md) gives a sufficient criterion inspired by [work of Perry](literature-update.md). [AG](../papers/extension-bounds.md) excludes character-only filtrations and the six-type example even with arbitrary multiplicities. Nonsplit extensions exist. Their existence alone does not give the right dimension.
 
 ```sh
-python3 -B checks/split_minimum.py
-python3 -B checks/split_incidence.py
-python3 -B checks/dihedral_exclusion.py
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --archive --dihedral --catalog
 ```
 
 ### First search to run next
 
-Seek a **mixed** class at $3i$ supported on graphs from different coordinate systems. A union of planes can serve as a starting point for the complete-intersection route below only if its whole class stays Hodge. The following finite search focuses on reduced unions with a nonzero averaged primitive class. It does not cover irreducible or nonreduced surfaces.
-
-1. Enumerate the graph matrices by `frames()` in [split_minimum.py](../checks/split_minimum.py). For computation in characteristic zero retain the permutation, phase, sign and triangle in §3 of AB. Work over $\mathbf Q(i,\sqrt3)$. Retain each cube-root orbit label and the five signed coordinates of AB. Seek an indicator vector of degree $D=d_1d_2d_3$ for $1\le d_j\le3$ and with the sum of the five-vectors equal to $(n,n,n,n,n)$. An odd permutation allows $n>0$. Require $D\equiv n\bmod 2$ and $D>5n$ by AB for a reduced embedded lift. Here the bound on the $d_j$ defines the first search window. It does not assume that complementing a factor preserves a plane decomposition.
-2. Start at $D=27$ with $n=1$. Use `populations(n,(27-5*n)//2)` and the `Table` class in [split_incidence.py](../checks/split_incidence.py). Require six line neighbors, twelve point neighbors and eight disjoint neighbors for every selected plane. Count a line shared by several planes once per neighbor. For each graph $L$ use [S](../papers/split-transport.md) to compute the column indexed by the 462 sextics $P$ with entries $\det(L)\tau(P(x,Lx)H(x,Lx))$, where $H=6iU+18M$. Seek subsets with zero column sum. Reduce at good primes to reject impossible subsets, and verify survivors in the number field. Use the character decomposition of $H_3$ to separate the systems. A partial enumeration cannot certify nonexistence.
-3. For each survivor compute the saturated ideal of the union. Test the minimal generators, codimension, multiplicities and the identity $F_{3i}=\sum a_j b_j$. Verify the derivative in the six-form ideal and the nonzero pairing. Determine the full flat Hodge subspace by connection equations before applying a variational theorem. Single derivatives are exclusion tests.
-4. A separate route uses the class $\gamma_a=[\Gamma]+a h^2$ of degree $135+6a$. Its square is $5103+270a+6a^2$ and the rank stays 423. Thus the reduced dimension for the pairs below is $\chi(F)-2340-135a-3a^2$. For a concrete candidate first compute the Hilbert polynomial and this number, then the actual obstruction and semi-regularity maps. The numerical test alone gives no pair. The reduced union (1) of AB is obstructed.
-5. Keep the original-coordinate verifier for a direct asymmetric or cyclic cubic construction. A positive identity on $X_{10}$ would settle the specific algebraicity test. The general problem still needs the reduction in [B](../papers/simultaneous-equivalence.md) or another argument covering arbitrary smooth projective varieties.
+1. Extend [the pair calculation](../checks/extension_bounds.py) to the invariant Euler form on **all fourteen signed orbits**. Work over the complex numbers. Use the actual stabilizers of order 18 for the two monomial types and order 36 for the remaining types. Record how each pair stabilizer maps into both single-plane stabilizers. Include the same-plane contribution $H^1(N_{P/X_*})$ via the normal sequence and all twists by irreducible representations. Use direct permutation and trace checks on generators as independent controls.
+2. Let $A$ be the sum of proposed factors, with nonnegative integral multiplicities. Impose the five coordinate equations of AB with the actual orbit sizes and representation dimensions. For a nonzero multiple of $c_*$ require $h^2(A)-2h^1(A)\le2$ by AG. Search for the smallest remaining examples or prove a uniform lower bound by explicit inequalities. A finite cutoff requires a proof before claiming exhaustion. First recover the six-type inequality of AG as a control.
+3. For survivors check the actual extension classes, their products and the maps in the long exact sequences. Prove the final bundle has the character, linearization and invariant dimension in AF. A lower bound of two is compatible with larger actual dimension. If the bound excludes all filtrations, change the input objects. One alternative is a semiregular pair from a surface with a component other than a plane, using the test below.
+4. Keep a direct route on $X_{10}$ independent of any variational argument. Check every proposed cubic identity in the original coordinates and prove that its projected class is nonzero. A direct surface would settle the specific algebraicity test. The general problem still needs a construction covering arbitrary varieties.
 
 ## What counts as a win
 
@@ -41,7 +36,7 @@ This has a short independent verification. The six cubics cannot vanish at a com
 ## Why these two approaches
 
 * The three-parameter construction in [W](../papers/three-parameters.md) identifies a local Hodge locus in the draft. It does not construct an algebraic surface. The line approach has zero total contribution by [Y](../papers/line-exclusion.md). [Z](../papers/conic-exclusion.md) settles the marked conic component and its translates. Other conics remain possible. Repeating those searches is low priority.
-* The direct search below uses a five-cycle on five coordinates and an even reflection. [M](../papers/four-symmetry.md) excludes a larger four-coordinate permutation symmetry. [Q](../papers/cubic-reduction.md) excludes a specific kind of integral reduction. AA gives the separate dihedral obstruction.
+* The archived direct search below used a five-cycle on five coordinates and an even reflection. [M](../papers/four-symmetry.md) excludes a larger four-coordinate permutation symmetry. [Q](../papers/cubic-reduction.md) excludes a specific kind of integral reduction. AA gives the separate dihedral obstruction. AE excludes stability under rotation of a triple by a primitive cube root.
 * [Zheng, Theorem C and Example 1.1](https://hexagonmath.org/pdf/2612.04681v1#page=3) distinguishes very general parameters from the volume class on every smooth sextic. The latter is a tensor on the fifth power. It does not supply our surface at $\psi=5/3$.
 * [Bae, Kool and Park, Corollaries 4.28 and 5.14](https://arxiv.org/pdf/2208.09474#page=89) offer a second route through a semiregular complete intersection on the split fiber. This has a precise additional condition on the **whole** class. The split rank check below matters for choosing the right input.
 
@@ -74,7 +69,7 @@ python3 -B checks/dihedral_start.py --emit > dihedral.json
 
 The [generator](../checks/dihedral_start.py) writes all 62 rows. Each entry `[m,x,y]` contributes $mxy$ to the left side of its row. Exponents are in the declared coordinate order. The generator expands the Fourier substitution independently in the fifth cyclotomic ring at all 462 sextic positions. It also tests the left-hand products on the Fermat control. The finite computations are preliminary checks. AA now excludes solutions in this chart.
 
-## Direct construction in two branches
+## Archived dihedral construction in two branches
 
 ### The symmetry and the target
 
@@ -143,7 +138,7 @@ Use [R](../papers/horizontal.md) with $F_u=\sum X_j^6+(u^2-1)U-(u^3+9u)M$, $u_*=
 * For a complete intersection $S=V(a_1,a_2,a_3)$ with $F_{u_*}=\sum a_j b_j$ and $1\le d_j=\deg a_j\le5$, all six forms are regular by smoothness. The tangent rank of $[S]$ is at most the degree-six dimension of the quotient by the six forms. Indeed each variation in their degree-six ideal comes by varying the factors and keeps the class Hodge to first order. The quotient dimension is the coefficient of $t^6$ in $\prod_j(1+\cdots+t^{d_j-1})(1+\cdots+t^{5-d_j})$, at most **141**. Since the ambient class contributes zero to the period form, such a surface cannot have class $\lambda c_*+a h^2$ with $\lambda\ne0$. Seek a mixed class, with additional primitive components.
 * There is a second warning about dividing the graph sum. Two planes on the characteristic-five Fermat fiber meet the reduction of $\widetilde Z$ with intersection numbers 63 and 66. The matrices and multiplicity counts are in the checker. For any **integral algebraic cycle** of class $\lambda c_*+a h^2$ on the split fiber, spread out and specialize as in J. The ambient contributions on the two planes agree, hence $3\lambda$ is integral. AB realizes the limiting denominator three. In particular $c_*/27$ cannot be repaired by any ambient correction. For the unscaled class $\gamma=[\widetilde Z]$, [Bae–Kool–Park, Theorem 4.6](https://arxiv.org/pdf/2208.09474#page=8) gives reduced dimension $n-\gamma^2/2+\rho_\gamma/2=n-22752$ with $n=\chi(F)$ for their pairs. The square is 45927. A nonnegative value would still require an actual object and a proof of semiregularity or nonzero reduced virtual cycle.
 
-**Task for this route.** Take new complete intersections on the split fiber outside the single-coordinate-system search excluded in AB. Verify the three equations and the decomposition of $F_{u_*}$. Test
+**Task for this route.** Take new complete intersections on the split fiber outside the reduced plane unions excluded in AC and AD. Verify the three equations and the decomposition of $F_{u_*}$. Test
 $$
 6iU+18M\ \in\ (a_1,b_1,a_2,b_2,a_3,b_3)_6 .
 $$
@@ -153,4 +148,4 @@ A complete intersection on this smooth Calabi–Yau fourfold has semiregular ide
 
 ## Dispatch prompt
 
-> Read AA, AB and AC before searching. On the split sextic enumerate the remaining degree-27 configurations for $n=1$. Prove completeness of any symmetry reduction. Use the exact line, point and disjointness constraints to prune the search, then the full first derivative and the saturated ideal. Record every residual case. For a surviving complete intersection check the whole flat class along R. Keep a direct cubic witness in the original coordinates if one is found. A separate reviewer should try to falsify each implication. No numerical approximation, finite Taylor test or mere equality of transported cohomology classes certifies an algebraic surface on the target.
+> Read AF and AG before searching. Compute the invariant Euler form for the orbit bundles on all fourteen signed types with their actual stabilizer representations. Verify the local Ext formulas independently. Recover the six-type bound and the character obstruction as controls. Find a viable multiplicity vector with nonzero primitive character proportional to the transported class or prove the stated bound in a precisely specified range. For a survivor compute the actual obstruction space of a constructed bundle. Report the first unproved implication. Keep the target-fiber statement separate from the universal conjecture.

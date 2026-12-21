@@ -7,7 +7,7 @@ $$
 (d_1,d_2,d_3)=(3,3,3),\qquad
 \operatorname{Av}_{H_3}[S]^\circ=\pm c_*/81 .
 $$
-No existence is asserted in this case. There is no restriction here on other surfaces, including nonreduced complete intersections.
+[AD](split-catalog.md) subsequently excludes this last case by an exhaustive catalogue and a derivative test. There is no restriction here on other surfaces, including nonreduced complete intersections.
 
 ## 1. Local geometry fixes the number of line neighbors
 
@@ -79,4 +79,4 @@ In the first row choose the first type of multiplicity six. In the next two rows
 
 For each surviving subset sum the top neighbor weights in each eligible type as in §3. In the first row twelve subsets pass the overlap count. Six have upper bound 27 and six have 29, both below the required 36. In each other row 120 subsets pass. Sixty have bound 16 and sixty have 21, both below the required 24. This eliminates $n=3$.
 
-Run `python3 -B checks/split_incidence.py` from the repository root. The remaining degree-27 possibility $n=1$ has not been exhausted. The calculation does not infer a Hodge or lifting assertion from passing an incidence test.
+Run `python3 -B checks/split_incidence.py` from the repository root. For the separate degree-27 computation at $n=1$ see [AD](split-catalog.md). The calculation does not infer a Hodge or lifting assertion from passing an incidence test.
