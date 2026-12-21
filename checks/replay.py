@@ -76,7 +76,8 @@ def main():
                  "pair_periods", "central_guard", "plane_contacts", "critical_periods",
                  "horizontal", "split_planes", "hodge_germ", "split_lines", "line_exclusion",
                  "gram_witness", "dihedral_start", "split_preflight", "split_minimum", "split_incidence",
-                 "split_verify", "bundle_test", "extension_bounds"):
+                 "split_verify", "bundle_test", "extension_bounds",
+                 "orbit_euler", "nodal_quadric"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")

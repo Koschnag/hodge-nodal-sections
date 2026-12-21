@@ -2,22 +2,27 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Results and restart point
+## Positive construction to review first
 
-* [AA](../papers/dihedral-exclusion.md) and [AE](../papers/block-rotation.md) give two separate exclusions for the span of six cubics on the target. A five-cycle without a reflection and asymmetric constructions are still open.
-* [AB](../papers/split-minimum.md) constructs 135 planes on the split fiber giving one third of the 405-plane class in cohomology. [AC](../papers/split-incidence.md) left one case for reduced plane complete intersections of equation degrees at most three. [AD](../papers/split-catalog.md) finishes that search. All 42 types of cubic intersections fail a first derivative in each of 96 orientations.
-* [AF](../papers/equivariant-bundle.md) gives a sufficient criterion inspired by [work of Perry](literature-update.md). [AG](../papers/extension-bounds.md) excludes character-only filtrations and the six-type example even with arbitrary multiplicities. Nonsplit extensions exist. Their existence alone does not give the right dimension.
+The [nodal quadric argument](../papers/nodal-quadric.pdf) is a proposed solution to the **invariant line problem at coefficient ten**. Its [source](../papers/nodal-quadric.tex) is standalone. The algebraic cycle is defined through the resolution of the section. Independent verification is the priority. A proof for this line alone would leave the full Hodge conjecture open.
 
 ```sh
+python3 -B checks/nodal_quadric.py
+python3 -B checks/orbit_euler.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --archive --dihedral --catalog
 ```
 
-### First search to run next
+### Independent review and next construction
 
-1. Extend [the pair calculation](../checks/extension_bounds.py) to the invariant Euler form on **all fourteen signed orbits**. Work over the complex numbers. Use the actual stabilizers of order 18 for the two monomial types and order 36 for the remaining types. Record how each pair stabilizer maps into both single-plane stabilizers. Include the same-plane contribution $H^1(N_{P/X_*})$ via the normal sequence and all twists by irreducible representations. Use direct permutation and trace checks on generators as independent controls.
-2. Let $A$ be the sum of proposed factors, with nonnegative integral multiplicities. Impose the five coordinate equations of AB with the actual orbit sizes and representation dimensions. For a nonzero multiple of $c_*$ require $h^2(A)-2h^1(A)\le2$ by AG. Search for the smallest remaining examples or prove a uniform lower bound by explicit inequalities. A finite cutoff requires a proof before claiming exhaustion. First recover the six-type inequality of AG as a control.
-3. For survivors check the actual extension classes, their products and the maps in the long exact sequences. Prove the final bundle has the character, linearization and invariant dimension in AF. A lower bound of two is compatible with larger actual dimension. If the bound excludes all filtrations, change the input objects. One alternative is a semiregular pair from a surface with a component other than a plane, using the test below.
-4. Keep a direct route on $X_{10}$ independent of any variational argument. Check every proposed cubic identity in the original coordinates and prove that its projected class is nonzero. A direct surface would settle the specific algebraicity test. The general problem still needs a construction covering arbitrary varieties.
+1. Recompute the three node strata, the local coordinate volume factors and the multiplier $dF=\lambda dq$. The torus value is $14$. Recompute the $432$ by $1287$ evaluation rank in a second implementation. The degree-twelve test column uses $M^2/\lambda$. Losing this denominator changes the homogeneity.
+2. Review the conormal computation of the defect, the map from link homology to complement tubes and the proof that degree-eight evaluations give **all** relations. Check the boundary of each cap, its multiplicity and the passage from a class in a neighborhood of the quadric to one supported on its intersection with the fourfold. A proof of defect one alone would leave the primitive image undecided.
+3. Compute the divisor of §6 independently via the Picard group of the resolution. Seek explicit equations by considering the map to the product ratios $[p_1:p_2:p_3]$ on the line $p_1+p_2+p_3=0$. On a general fiber the torus coordinates $z_i=x_i^6/p_i^3$ satisfy $\sum_i p_i^3(z_i+1/z_i)=10p_1p_2p_3$. A usable curve must spread over that line. Check that the strict transform has unequal ruling degrees at a given torus node, including contributions from the boundary. This test follows from §6 and avoids recomputing a new period.
+4. Distinguish the class normalized using the caps, the divisor in (3) and an ample twist of a multiple of that divisor. The square 456 refers to the first normalization. Check the cup product constant independently. Seek the smallest integral ruling difference and degree, keeping all integral lattice claims separate from rational existence.
+5. The general problem requires a construction producing a suitable section from an arbitrary rational Hodge class, or another valid universal argument. Review [B](../papers/simultaneous-equivalence.md) before attempting to generalize this example. No general reduction to this fourfold is known here.
+
+## Earlier searches
+
+[AA](../papers/dihedral-exclusion.md) and [AE](../papers/block-rotation.md) give two separate exclusions for the span of six cubics on the target. [AB](../papers/split-minimum.md), [AC](../papers/split-incidence.md) and [AD](../papers/split-catalog.md) treat reduced plane unions on an auxiliary fiber. The sufficient bundle condition in [AF](../papers/equivariant-bundle.md) led to [AG](../papers/extension-bounds.md) and then [AH](../papers/orbit-bound.md). The last calculation excludes all fourteen signed plane types in the specified equivariant filtration problem. The original targets, equations and search schedule are retained below as historical context.
 
 ## What counts as a win
 
@@ -148,4 +153,4 @@ A complete intersection on this smooth Calabi–Yau fourfold has semiregular ide
 
 ## Dispatch prompt
 
-> Read AF and AG before searching. Compute the invariant Euler form for the orbit bundles on all fourteen signed types with their actual stabilizer representations. Verify the local Ext formulas independently. Recover the six-type bound and the character obstruction as controls. Find a viable multiplicity vector with nonzero primitive character proportional to the transported class or prove the stated bound in a precisely specified range. For a survivor compute the actual obstruction space of a constructed bundle. Report the first unproved implication. Keep the target-fiber statement separate from the universal conjecture.
+> Audit the nodal quadric manuscript from first principles, starting with the passage from a relation among local four-cycles to a period on the smooth fourfold. Seek a counterexample to each identification and rederive the normalization. Then seek a concrete divisor whose strict transform has unequal degrees on the two rulings at one of the torus nodes. Verify the projection and preserve the distinction between the single invariant line, the rest of the fourfold and the universal conjecture.

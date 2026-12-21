@@ -3,7 +3,15 @@
 Can one singular divisor detect a prescribed subspace of primitive cohomology?
 These research notes give a construction when suitable algebraic representatives are available, study its degree, and test it on quadrics and on the Dwork sextic pencil.
 
-**Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The arguments below use algebraic input for the classes they detect. No proof of the general existence statement is claimed.
+**Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
+
+## New draft on the coefficient-ten fourfold
+
+[Read the seven-page proof draft](papers/nodal-quadric.pdf) · [TeX source](papers/nodal-quadric.tex) · [Exact checks](checks/nodal_quadric.py) · [Review questions](research/next-run.md)
+
+The proposed construction uses the quadric $x_1y_1+x_2y_2+x_3y_3=0$ on $\sum_{j=1}^3(x_j^6+y_j^6)=10\prod_{j=1}^3x_jy_j$. The section has **432 nodes**. Evaluation in degree eight has rank **431**. The resulting relation gives a nonzero invariant period via local fillings. In the draft the projected square of the rational class with the normalization of §5 is **456**. A rational divisor on the blowup is specified by intersection conditions. A general member after clearing denominators and adding a sufficiently ample ambient twist gives an irreducible surface. Expanded equations for an individual surface are still missing.
+
+The arithmetic has separate exact and modular checks. The geometric proof is unrefereed. This does not claim all Hodge classes on this fourfold or the general Hodge conjecture.
 
 ## Current results
 
@@ -26,9 +34,9 @@ For the first row, replacing single binary factors by triples preserves the span
 
 ## The invariant line at coefficient 10
 
-For $t=5/3$ the invariant primitive $(2,2)$ line lies outside the 1170 algebraic directions. **Supplements R–S give an argument that this line is rational and absolute Hodge. Its algebraicity remains open.** No new surface on the complex target is claimed.
+For $t=5/3$ the invariant primitive $(2,2)$ line lies outside the 1170 algebraic directions. Supplements R–S give an argument that this line is rational and absolute Hodge. [The nodal quadric draft](papers/nodal-quadric.pdf) proposes an independent algebraic construction on the target. Earlier notes record the open questions at their original dates.
 
-The key is a second family. Put the six coordinates in two triples, let $U$ sum $X_i^3X_j^3$ over the six pairs within triples, and put $M=\prod X_i$. Use
+The earlier transport argument uses a second family. Put the six coordinates in two triples, let $U$ sum $X_i^3X_j^3$ over the six pairs within triples, and put $M=\prod X_i$. Use
 
 $$
 \sum X_i^6-(1-u^2)U-(u^3+9u)M=0.
@@ -38,7 +46,7 @@ $$
 * At $u=3i$ the equation splits. [S](papers/split-transport.md) identifies the flat class with the primitive part of a sum of 405 graph planes by all 31 invariant middle pairings. Principle B then gives absolute Hodge transport. The integral class including the ambient part has degree 405 and square 45927. Its invariant primitive projection at $1$ has square $41553/8$.
 * [AB](papers/split-minimum.md) gives an explicit sum of **135 planes** on this split fiber representing one third of the 405-plane class in cohomology. The draft proves saturation with the ambient class and minimality among integral plane sums on this primitive line. The proof classifies all 1296 planes on the split fiber. The reduced minimizing unions have an embedded deformation obstruction.
 * [AC](papers/split-incidence.md) narrows the search for mixed classes among reduced unions of planes that are complete intersections of equation degrees at most three. [AD](papers/split-catalog.md) resolves the last case in the draft. There are **42 types** of reduced intersections of three cubics up to independent symmetries of the two ordered blocks. All 4032 orientation tests fail the necessary first derivative along the chosen curve.
-* [AF](papers/equivariant-bundle.md) gives a sufficient criterion for algebraicity at the target using an equivariant bundle on the split fiber with a specified Chern character and a two-dimensional invariant obstruction space. [AG](papers/extension-bounds.md) finds nonsplit extensions and rules out the dimension test for all equivariant filtrations using the six specified types. A bundle meeting both requirements is still missing.
+* [AF](papers/equivariant-bundle.md) gives a sufficient criterion for algebraicity at the target using an equivariant bundle on the split fiber with a specified Chern character and a two-dimensional invariant obstruction space. [AG](papers/extension-bounds.md) finds nonsplit extensions and rules out the dimension test for all equivariant filtrations using the six specified types. [AH](papers/orbit-bound.md) excludes this criterion for filtrations by all fourteen signed types with arbitrary stabilizer representations. The nodal construction uses a different method.
 * [T](papers/formal-lift.md) deduces exact period vanishing at five, formal lifts in continuous Chow and rational continuous K-theory, and a restriction on surfaces of **all degrees**. The continuous groups still leave the algebraization problem.
 * [U](papers/total-space.md) gives an explicit surface cycle on a fivefold. A three-dimensional cycle meeting it with nonzero intersection number would suffice. [V](papers/hodge-germ.md) determines the cube-root invariant Hodge germ and the tangent rank 423 on the full 426-dimensional slice.
 * [W](papers/three-parameters.md) gives an explicit three-parameter family filling the **full marked Hodge germ** of the transported class. In the 426-dimensional transverse slice this germ is smooth of dimension three in the proposed proof. A polynomial kernel, a rank-29 calculation and flatness replace the earlier finite Taylor test.
@@ -63,12 +71,12 @@ The [405 planes](papers/plane-candidate.md#3-an-effective-odd-degree-candidate-p
 
 * For the [marked conic component](papers/conic-sign.md), [Z](papers/conic-exclusion.md) rules out four possible equation spaces by full ranks at the marked branch. An odd symmetry then forces zero projection and settles the nonsquare test in L. Other conic families remain open.
 * [Six cubic forms](papers/four-symmetry.md) would supply a degree-27 cycle. Full four-coordinate symmetry is ruled out for smooth nonzero members of the pencil. [AA](papers/dihedral-exclusion.md) rules out a span stable under the dihedral group on five coordinates at coefficient ten, with cyclic symmetry alone still open. [AE](papers/block-rotation.md) separately excludes stability under multiplying any three coordinates by the same primitive cube root. At coefficient 10, [a separate lifting test](papers/cubic-reduction.md) excludes integral representations reducing to the span of six independent coordinate cubes after a linear change.
-* [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. No positive example is known here. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
+* [Odd powers and descent](papers/odd-tensors.md) give a sufficient test on the cube. For a codimension-six cycle $Z$ on $X^3$, a positive intersection $\deg(Z\cdot(P^{\otimes3})_*Z)$ would yield an algebraic vector on $X$. The external cube of the new class gives a conditional example using the nodal argument. All projected algebraic classes on all powers admit representatives over $\mathbf Q(\sqrt{19})$ in this argument.
 * [Two Frobenius operators](papers/frobenius-obstruction.md) force every algebraic correspondence on the invariant five-space to act by a scalar or by two scalars of multiplicities one and four. The skew test in Supplement C always vanishes here. A nonscalar action would prove rationality of the line. An additional support condition would give algebraicity.
 * [Tensors on powers](papers/tensor-reduction.md) give a construction of the rank-one projector from any projected algebraic tensor that breaks the full special orthogonal symmetry. The description of all projected algebraic tensors in §4 is conditional on an algebraic volume class.
 * [The mixed trace calculation](papers/mixed-completion.md) now includes the quartic numerator and accounts for singular pivots and triple poles. It excludes one class of rational sections over fields with the specified pole orders.
 
-The current priority is to exhibit an algebraic cycle with nonzero projection. [Supplement B](papers/simultaneous-equivalence.md) explains the further requirements of a universal proof.
+The current priority is an independent review of the nodal construction and an effective description of the divisor. [Supplement B](papers/simultaneous-equivalence.md) explains the further requirements of a universal proof.
 
 ## Which nodes carry the class?
 
@@ -115,6 +123,8 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [AE · Rotation of a triple](papers/block-rotation.md) | Cubic spans at smooth nonzero parameters | Argument in prose |
 | [AF · Equivariant bundle criterion](papers/equivariant-bundle.md) | Two transverse obstructions and a connected six-type input | [Period matrix and examples](checks/bundle_test.py) |
 | [AG · Equivariant extension bounds](papers/extension-bounds.md) | Orbit representations and a lower bound for arbitrary multiplicities on six types | [Pair stabilizers](checks/extension_bounds.py) |
+| [AH · All plane orbit bundles](papers/orbit-bound.md) | 84 irreducible factors and a bound for all multiplicities | [Checker](checks/orbit_euler.py), [matrix](checks/orbit_minor.txt) |
+| [AI · A nodal quadric section](papers/nodal-quadric.pdf) | Positive construction for the invariant line at coefficient ten, pending mathematical review | [TeX](papers/nodal-quadric.tex), [nodes and evaluations](checks/nodal_quadric.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -123,7 +133,7 @@ For the different moving supports in Supplements A and D, [an arithmetic cross-c
 | [II · Zwei Matrizen für den primitiven Rang](papers/rank.pdf) | Evaluation and differential ranks, arithmetic conditions, quadrics and contact orbits | German | [TeX](papers/rank.tex) |
 | [I · Was ein Knotenschnitt nachweist](papers/examples.pdf) | Nodal reduction and two families with 864 nodes but different primitive ranks | German | [TeX](papers/examples.tex) |
 
-The TeX files are standalone. To build Note IV, run the following command at the repository root with pdfLaTeX, Latin Modern, Microtype and the standard AMS packages installed.
+To build the nodal quadric manuscript, use `python3 -B papers/build_nodal.py` with pdfLaTeX, ReportLab and pypdf. The TeX files are standalone. To build Note IV, run the following command at the repository root with pdfLaTeX, Latin Modern, Microtype and the standard AMS packages installed.
 
 ```sh
 pdflatex -no-shell-escape -halt-on-error -output-directory=papers papers/relations.tex
@@ -135,7 +145,7 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF and AG. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH and the arithmetic for the nodal quadric. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py

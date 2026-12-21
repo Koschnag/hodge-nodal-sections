@@ -25,11 +25,11 @@
 | Check all remaining directions of that class | [Supplement P](../papers/pair-periods.md) | Scaled period tests vanish modulo $5^{60}$. T supplies a separate proof of exact vanishing. |
 | Test cubic reductions | [Supplement Q](../papers/cubic-reduction.md) | Pure-cube reductions of integral representations are excluded. The optional cyclic numerical exploration has no accepted witness. |
 | Prove Betti rationality | [Supplement R](../papers/horizontal.md) | Exact rational horizontal solution, fixed part of dimension one and nonzero projection. |
-| Normalize at a second algebraic point | [Supplement S](../papers/split-transport.md) | 405 graph planes, 31 middle traces and Principle B. Algebraicity at the endpoint remains open. |
+| Normalize at a second algebraic point | [Supplement S](../papers/split-transport.md) | 405 graph planes, 31 middle traces and Principle B. The full transported class is separate from the projected line treated in AI. |
 | Settle the infinite period identities | [Supplement T](../papers/formal-lift.md) | Comparison in the common reduction disk yields the identities, formal lifts and a degree-independent restriction. |
 | Seek a cycle on the total space | [Supplement U](../papers/total-space.md) | One nonzero intersection would suffice. Hard Lefschetz gives a cohomology class. No algebraic witness is known here. |
 | Compute the local Hodge germ | [Supplement V](../papers/hodge-germ.md) | The invariant germ is the new curve. The full kernel has three directions. The cubic and corrected quartic vanish. |
-| Integrate the three tangent directions | [Supplement W](../papers/three-parameters.md) | Three explicit parameters. The polynomial and rank tests give a proposed proof of the smooth marked germ. Algebraicity is open. |
+| Integrate the three tangent directions | [Supplement W](../papers/three-parameters.md) | Three explicit parameters. The polynomial and rank tests give a proposed proof of the smooth marked germ. A relative cycle is still open. |
 | Find moving line components | [Supplement X](../papers/split-lines.md) | 729 nonics contributing 334611 in total from the selected planes. Y determines the residual sum without computing the global grouping. |
 | Test all curves of lines | [Supplement Y](../papers/line-exclusion.md) | Every curve of lines gives zero after projection. The residual sum in X is exactly $-334611$ and the total vanishes on each horizontal component. |
 | Decide the sign for the marked conic | [Supplement Z](../papers/conic-exclusion.md) | Four exact rank tests force an odd symmetry and zero projection. Other conic components have not been exhausted. |
@@ -40,10 +40,12 @@
 | Test coordinate rotations | [Supplement AE](../papers/block-rotation.md) | Multiplying a triple by a primitive cube root cannot preserve a six-cubic span. |
 | Use equivariant obstructions | [Supplement AF](../papers/equivariant-bundle.md) | A two-dimensional invariant obstruction space would suffice for the prescribed bundle class. |
 | Test equivariant extensions | [Supplement AG](../papers/extension-bounds.md) | A lower bound excludes the connected six-type filtration even allowing all multiplicities. |
+| Check all fourteen types | [Supplement AH](../papers/orbit-bound.md) | The exact integer certificate excludes the dimension-two criterion on these filtrations. |
+| Construct the invariant class directly | [Supplement AI](../papers/nodal-quadric.pdf) | The nodal quadric gives a proposed positive construction. The tube pairing and divisor argument need independent review. |
 
 ## Next run
 
-The [next search](next-run.md) starts with invariant Euler bounds on the remaining orbit types before constructing more extensions. The [literature assessment](literature-update.md) separates transferable hypotheses from results limited to other families. A direct cubic representation on the target outside the exclusions in M, Q, AA and AE remains open.
+The [next review](next-run.md) starts with the proposed positive nodal construction. The earlier conditional tests below remain separate research questions. The [literature assessment](literature-update.md) separates transferable hypotheses from results limited to other families. A direct cubic representation on the target outside the exclusions in M, Q, AA and AE remains open.
 
 ## Longer-term research questions
 
@@ -66,7 +68,7 @@ The [next search](next-run.md) starts with invariant Euler bounds on the remaini
 
 ## Tools and checks
 
-The [replay driver](../checks/replay.py) includes AB, AC, AD verification, AF and AG by default. AA uses `--dihedral`. Regenerate the catalogue for AD with `--catalog`. From the repository root, with the dependencies in [requirements.txt](../requirements.txt), run
+The [replay driver](../checks/replay.py) includes AB, AC, AD verification, AF, AG, AH and the nodal arithmetic by default. AA uses `--dihedral`. Regenerate the catalogue for AD with `--catalog`. From the repository root, with the dependencies in [requirements.txt](../requirements.txt), run
 
 ```sh
 python3 -B checks/replay.py

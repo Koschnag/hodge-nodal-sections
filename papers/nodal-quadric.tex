@@ -1,0 +1,224 @@
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,booktabs,xcolor,microtype}
+\usepackage[top=23mm,bottom=22mm,left=23mm,right=23mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\hypersetup{pdftitle={A nodal quadric section and the invariant Hodge line of the coefficient-ten sextic},pdfauthor={Nodal Sections Research}}
+\pagestyle{empty}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{ink}{HTML}{142E43}
+\definecolor{sea}{HTML}{006C65}
+\definecolor{faint}{HTML}{EBF5F3}
+\definecolor{teal}{HTML}{00665F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\large\bfseries\color{sea}#1}\par\nopagebreak}
+\newcommand{\lead}[1]{{\sffamily\bfseries\color{ink}#1}\,}
+\newcommand{\pagehead}[2]{\clearpage\noindent{\sffamily\bfseries\small\color{sea}#1}\par\vspace{2pt}{\sffamily\bfseries\fontsize{20}{23}\selectfont\color{ink} #2\par}\vspace{4pt}}
+\newcommand{\panel}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{10pt}\noindent\colorbox{faint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup\vspace{2pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.13}
+\begin{document}
+{\sffamily\bfseries\small\color{sea}SUPPLEMENT AI \quad / \quad RESEARCH DRAFT \quad / \quad 21 DECEMBER 2026\par}
+\vspace{7pt}
+{\sffamily\bfseries\fontsize{24}{27}\selectfont\color{ink}
+A nodal quadric section and the invariant Hodge line of the coefficient-ten sextic\par}
+\vspace{6pt}
+{\sffamily AI-assisted mathematical draft. Not peer reviewed. Independent scrutiny is needed.}
+
+\sub{1 \quad The proposed result}
+Use coordinates $(x_1,y_1,x_2,y_2,x_3,y_3)$ on $\PP^5_\C$. Put $p_j=x_jy_j$, $M=p_1p_2p_3$ and
+\[
+ q=p_1+p_2+p_3,\qquad
+ F=\sum_{j=1}^3(x_j^6+y_j^6)-10M,\qquad
+ X=V(F),\quad Q=V(q),\quad Y=X\cap Q .
+\]
+The quadric $Q$ is smooth. So is $X$. A singular point cannot have a zero coordinate, and on the torus the gradient equations would give $(10/6)^6=1$.
+
+Let $G$ be the product-one diagonal sixth roots modulo scalars. With $h$ the hyperplane class, let $P$ denote the average over $G$ on middle cohomology followed by removal of $\Q h^2$. Both operations preserve algebraicity. We identify middle homology with cohomology on $X$ by duality.
+
+\panel{\lead{Theorem in this draft.} There is a rational algebraic surface cycle $S$ supported on $Y$ with $P[S]\ne0$. Indeed a single irreducible surface can be used. The section $Y$ has 432 ordinary double points and $b_4(Y)=2$. Its primitive image in $X$ is one-dimensional and projects nontrivially onto the invariant line.}
+
+For the rational class constructed by the tube in Section 5, the projected self-intersection is $456$ in the normalization of Section 7.
+
+The invariant primitive $(2,2)$ space has complex dimension one. In Griffiths' Jacobian description the invariant part of degree twelve at the Fermat point is spanned by $M^2$, since all six exponents must agree modulo six and are at most four. The Hodge ranks of this group summand are constant along the smooth pencil. Thus the theorem gives algebraicity of the entire invariant middle Hodge line at this particular parameter.
+
+\sub{How the construction works}
+A node relation on $Q$ will be certified by polynomials of degree eight. We fill its local tubes in $\PP^5\setminus X$ and integrate $M^2\Omega/F^3$. The answer is nonzero. The resulting class comes from $Y$, and every rational four-class in homology on $Y$ is algebraic. Section 6 specifies a divisor on the blowup by its intersections and gives an effective construction.
+
+Here $\Omega$ is the contraction of the ordered coordinate volume by the Euler field. Homology and cohomology use rational coefficients unless otherwise indicated. The proof does not require the proposed flat transport in Supplements R--T. Its conclusion concerns one summand on one fourfold. The general rational Hodge conjecture remains open.
+
+\pagehead{02 \quad / \quad THE SPECIAL FIBER}{The three kinds of nodes}
+\sub{2 \quad Tangency to the quadric}
+At a singular point of $Y$, write $dF=\lambda\,dq$ on the affine cone. Smoothness of $X$ implies $\lambda\ne0$. Multiplying the two partial derivative equations in a pair by the respective coordinates gives
+\[
+ 6x_j^6-10M=6y_j^6-10M=\lambda p_j .
+\]
+Thus $x_j^6=y_j^6=\epsilon_j p_j^3$ for a nonzero pair, with $\epsilon_j=\pm1$. A zero product forces both coordinates of that pair to vanish. For $s_2=\sum_{i<j}p_ip_j$, the three $p_j$ are roots of $z^3+s_2 z-M$. For each nonzero pair,
+\[
+ \lambda=(6\epsilon_j-10)p_j^2-10s_2 .
+\]
+On the torus, all signs equal would force three equal squares with zero sum of their nonzero square roots, which is impossible. After a common scaling the plus products are $\pm2$ and the minus products are $\pm1$. Their sum forces one plus and two minuses. On the boundary there is exactly one zero pair, and the other products are opposite with equal signs $\epsilon$.
+
+\begin{center}\small
+\begin{tabular}{@{}cllrrrr@{}}
+\toprule
+Type & $(p_1,p_2,p_3)$ & $(x_1^6,x_2^6,x_3^6)$ & $\lambda$ & Count & $J^{-1}$ & $c$\\
+\midrule
+$T$ & $(-2,1,1)$ & $(-8,-1,-1)$ & $14$ & $324$ & $864$ & $1$\\
+$+$ & $(0,1,-1)$ & $(0,1,-1)$ & $6$ & $54$ & $36$ & $-2$\\
+$-$ & $(0,1,-1)$ & $(0,-1,1)$ & $-6$ & $54$ & $144$ & $-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These data suffice for the gradient equations, including at a zero pair. Each row allows three choices of distinguished pair. Fix the representative with $p_2=1$ after relabeling. Each nonzero $x_j$ has six choices, $y_j$ is then determined, and simultaneous negation gives the same projective point. On the boundary the two orders of the remaining products are related by scaling. Write $\Sigma$ for the resulting 432 points.
+
+\sub{Local coordinates and the volume $J$}
+Use the local slice $p_2=1$. At a nonzero pair put $x_j^6=\epsilon_j p_j^3\exp(6z_j)$ with $z_j=0$ at the node. Its contribution to the Fermat sum is $2\epsilon_j p_j^3\cosh(6z_j)$. On $Q$ at $T$ take $p_3=1+v$. The constant in the $z_j$ variables is $-4v^2(2+v)$, and the quadratic part of $F|_Q$ is
+\[
+ -8v^2-288 z_1^2-36z_2^2-36z_3^2 .
+\]
+At a boundary node put $(a,b)=(x_1,y_1)$, $p_3=-1-ab$. The quadratic part is
+\[
+ (10-6\epsilon)ab+36\epsilon z_2^2-36\epsilon z_3^2 .
+\]
+All are nondegenerate. In either chart $\Res_Q(\Omega/q)$ in the indicated four coordinates has coefficient $\pm2$, since $dx_j\wedge dy_j=d\log x_j\wedge dp_j$ and the Euler field differentiates $p_2$ to $2p_2$. In Morse coordinates with $F|_Q=\sum u_i^2$ this coefficient at the origin is $J=\pm2/\sqrt{\det B}$, where $B$ is the quadratic matrix above. Choose the sign of one Morse coordinate so that $J$ is the positive value in the table.
+\pagehead{03 \quad / \quad RESOLUTION}{Why the defect is an evaluation defect}
+\sub{3 \quad Cohomology on the blowup}
+Set $N=432$, $B=\Bl_\Sigma Q$, with projection $\pi$, hyperplane pullback $H$ and total exceptional divisor $E$. The strict transform $Z$ of $Y$ is smooth. Its exceptional surfaces $D_s$, $s\in\Sigma$, are smooth quadrics in the respective $\PP^3$'s, with normal line $\cO(-1,-1)$ in $Z$. Write
+\[
+  \delta=N-\rk\bigl(H^0(Q,\cO_Q(8))\longrightarrow H^0(\Sigma,\cO_\Sigma(8))\bigr).
+\]
+We prove $b_4(Y)=1+\delta$ directly. The canonical and transform formulas give
+\[
+ K_B=-4H+3E,\quad Z\sim6H-2E,\quad K_B+Z=2H+E,\quad K_B+2Z=8H-E.
+\]
+The higher cohomology of $\cO_B$ and of $\cO_B(2H+E)$ vanishes. For the latter, adding $E$ contributes only $\cO_{\PP^3}(-1)$ on each component. Also $\cO_B(8H-E)$ computes $\mathcal I_{\Sigma/Q}(8)$ on $Q$, so it has $h^1=\delta$ and no higher cohomology in degrees above one. These assertions follow from the blowup projection, the exceptional divisor sequence and the line bundle sequence on a quadric.
+
+The restriction sequence for $\cO_Z$ and Serre duality now give $h^1(\cO_Z)=h^2(\cO_Z)=0$. By adjunction and duality on $Z$,
+\[
+ h^i(\cO_Z(-Z))=h^{3-i}(\cO_Z(K_B+2Z)),\qquad
+ h^1(\cO_Z(-Z))=0,\quad h^2(\cO_Z(-Z))=\delta .
+\]
+
+\lead{Ambient differentials.} The differential of the blowup gives an injection $T_B\to\pi^*T_Q$ with cokernel the sum of the universal quotients $T_{\PP^3}(-1)$ on the exceptional components. In a blowup chart the exceptional differential has image the tautological line and the three transverse columns carry the exceptional parameter. After twisting by $2H+E$ the cokernels are $T_{\PP^3}(-2)$, acyclic by Euler. The pullback term has the cohomology of $T_Q(2)$, by the same exceptional sequence. Its positive-degree cohomology vanishes by the Euler and normal sequences. In degree one this uses surjectivity onto quartics of the map from cubic vector fields given by $dq$, since the partials of $q$ span all linear forms.
+
+Consequently $H^i(B,\Omega^1_B(-Z))=0$ for $i=1,2,3$ by duality. The blowup formula gives $h^1(\Omega_B^1)=1+N$ and $h^2(\Omega_B^1)=0$, unchanged in these degrees on restricting the sheaf to $Z$. The conormal sequence
+\[
+ 0\longrightarrow\cO_Z(-Z)\longrightarrow\Omega_B^1|_Z\longrightarrow\Omega_Z^1\longrightarrow0
+\]
+therefore gives $b_2(Z)=h^1(\Omega_Z^1)=1+N+\delta$.
+
+\lead{Blowdown.} The $D_s$ are independent in $H_4(Z)$ by intersection with their ruling lines. They have $H_3=0$. Collapsing them to the nodes gives $H_4(Y)=H_4(Z)/\langle[D_s]\rangle$ by the pair sequences. Hence $b_4(Y)=1+\delta$. Every rational class in this homology group is algebraic, by duality on $Z$, $h^{2,0}(Z)=0$ and Lefschetz $(1,1)$.
+
+\pagehead{04 \quad / \quad THE RELATION}{From polynomial evaluations to a boundary}
+\sub{4 \quad Local tubes in the complement of the section}
+Let $U=Q\setminus Y$, $V=Y\setminus\Sigma$. At a node $s$ use the Morse coordinates of Section 2 and a small $\rho>0$. Use the following parametrized real four-cycle in $U$, with its full multiplicity.
+\[
+ T_s\colon\quad u=\rho e^{i\theta}\xi,\qquad
+ \theta\in\mathbb R/2\pi\mathbb Z,\quad \xi\in S^3\subset\mathbb R^4 .
+\]
+For a degree-eight form $A$ the global four-form $\beta_A=\Res_Q(A\Omega/(q F^2))$ on $U$ satisfies
+\[
+ \int_{T_s}\beta_A=2\pi i\,\vol(S^3)\,J_s A(s). \tag{1}
+\]
+Indeed $du_1\wedge\cdots\wedge du_4$ pulls back to $i\rho^4 e^{4i\theta}\,d\theta$ times the oriented sphere volume. The denominator cancels the scale and the angular integral retains only the constant Taylor coefficient. All node evaluations use the slices in Section 2.
+
+\lead{Why these periods give all relations.} A link $L_s$ of a node is the unit tangent sphere bundle of $S^3$, hence diffeomorphic to $S^3\times S^2$. Locally the tube map from $H_3(L_s)$ to $H_4$ of the complement in a small ball of $Q$ is an isomorphism by excision and Thom after deleting the center. The punctured ball has zero $H_4$ and $H_5$. By (1), $T_s$ is nonzero and spans this local group over $\Q$. Globally the tube map $H_3(V)\to H_4(U)$ is injective, since $H_5(Q\setminus\Sigma)=0$. Naturality identifies the relations among the $T_s$ with the kernel of $\bigoplus_s H_3(L_s)\to H_3(V)$.
+
+By the pair sequence of $(Y,V)$ this kernel has dimension $b_4(Y)-1$. Indeed the image of $H_4(V)$ in $H_4(Y)$ has dimension one. It contains a hyperplane surface avoiding the nodes. To see the upper bound truncate the cones and identify the exterior with that in a nearby smooth complete intersection. The exterior's $H_4$ injects into the smooth fiber's $H_4$ by Mayer--Vietoris since $H_4(L_s)=0$. The latter fiber has $b_4=1$ by weak Lefschetz and duality.
+
+Thus the complexified relation space has dimension $\delta$. It lies in the annihilator of the evaluations in (1), which also has dimension $\delta$, so the spaces agree. Degree-eight forms on $\PP^5$ restrict onto all such sections on $Q$.
+
+\sub{The particular rational relation}
+Use $c_s$ in the table on page 2. To check $\sum c_sJ_s A(s)=0$ average under the inverse sixth-root scalings of each pair and permutations of the pairs. The slices differ at most by scalings with eighth power one. The invariant monomials before permutation averaging are products of four $p_j$ or $p_i x_j^6,p_i y_j^6$. On the nodes their symmetric sums are spanned by $s_2^2$ and $\sum p_jx_j^6$. The values are $(9,1,1)$ and $(14,2,-2)$. The total weights by type are $\frac38(1,-8,-1)$, killing both. Hence $\sum c_s[T_s]=0$ in $H_4(U,\Q)$.
+\pagehead{05 \quad / \quad THE NONZERO PERIOD}{A local filling on the smooth fourfold}
+\sub{5 \quad A five-cycle in $\PP^5\setminus X$}
+In the same local slice as before, extend the coordinates $u$ on $Q$ to coordinates $(q,u)$ in the ambient space. Take $t=F$ in place of $q$. This is allowed since $\partial F/\partial q=\lambda_s\ne0$ at the node. In these coordinates
+\[
+ X=\{t=0\},\qquad Q=\{t=\textstyle\sum u_i^2\},\qquad
+ \Omega=g(t,u)\,dt\wedge du_1\wedge\cdots\wedge du_4,\qquad
+ g(0,0)=J_s/\lambda_s .
+\]
+In formulas involving $\Omega$ alone we mean its pullback by the local projective slice. For each node take the following parametrized five-chain $C_s$ in the complement of $X$.
+\[
+ t=\rho^2 e^{2i\theta},\qquad u=\rho e^{i\theta}v,\qquad
+ (\theta,v)\in S^1\times\overline{B^4},\quad v\in\mathbb R^4 .
+\]
+On the boundary $t=\sum u_i^2$, so $\partial C_s=-T_s$ with the product orientations. By Section 4 choose a rational five-chain $D$ in $U$ with $\partial D=\sum c_s T_s$. Smooth singular chains may be used. Then $\Gamma=D+\sum c_s C_s$ is closed in $\PP^5\setminus X$.
+
+\lead{Evaluation.} For any degree-twelve form $R$ put $\omega_R=R\Omega/F^3$. It restricts to zero on $U$ by holomorphic degree. On $C_s$ the factor from $dt\wedge du_1\wedge\cdots\wedge du_4$ is $2i\rho^6e^{6i\theta}$, canceled up to $2i$ by $t^3$. Again angular integration picks out just the constant term. Consequently
+\[
+ \int_\Gamma\omega_R=4\pi i\,\vol(B^4)\sum_{s\in\Sigma}c_sJ_s\,\frac{R(s)}{\lambda_s}. \tag{2}
+\]
+\panel{For $R=M^2$ the values of $R/\lambda$ are $(2/7,0,0)$. Thus the sum in (2) is $\frac38\cdot\frac27=\frac{3}{28}\ne0$. At a torus node $6(-8)-10(-2)=14(-2)$, explaining the multiplier $14$.}
+
+\sub{Why the period is supported on $Y$}
+Choose an arbitrarily small open neighborhood $W$ of $Y$ in $X$ retracting to $Y$, possible by compatible triangulation. A tubular neighborhood $N_Q$ of $Q$ in $\PP^5$ can be chosen so small that $N_Q\cap X\subset W$, by compactness. Take $\rho$ small enough for all the caps to lie in $N_Q$. The chain $D$ already lies in $Q$.
+
+Since $H_5(N_Q)=H_5(Q)=0$, the class of $\Gamma$ lifts to $H_6(N_Q,N_Q\setminus X)$, identified by Thom with $H_4(N_Q\cap X)$. By naturality its image in $H_4(X)$ is a class from $H_4(Y)$ whose tube is $[\Gamma]$. Thus (2) is, up to the common residue normalization, a pairing with that class. By Section 3 it is represented by an algebraic surface cycle. The test form for $M^2$ is $G$-invariant, and the residue kills the ambient class by the tube sequence for $\PP^5$. Therefore the primitive average is nonzero.
+
+\pagehead{06 \quad / \quad CONSTRUCTION AND CHECKS}{Specifying the surface class on the resolution}
+\sub{6 \quad A prescription using one exceptional quadric}
+The evaluation rank is 431, as checked below. Thus $\delta=1$, $b_4(Y)=2$ and $\dim\Pic(Z)_\Q=434$, using Section 3 and the exponential sequence. The primitive image of $Y$ is exactly one-dimensional by Section 5, since the hyperplane surface accounts for the ambient direction.
+
+Choose a torus node $s_0$ and order the two rulings of $D_{s_0}$. For a rational divisor class $L$ on $Z$ write $L|_{D_s}=(a_s,b_s)$ in the two ruling degrees. The following conditions specify a unique rational divisor class.
+\[
+ L H^2=0,\qquad a_s+b_s=0\quad(s\in\Sigma),\qquad
+ a_{s_0}-b_{s_0}=2. \tag{3}
+\]
+Indeed $H$ and the $D_s$ independently adjust the first $433$ conditions since $H^3=12$ on $Z$, $H|_{D_s}=0$ and $D_s|_{D_s}=(-1,-1)$. The one remaining direction maps nontrivially to $H_4(Y)$ modulo the hyperplane surface. If its two degrees at $s_0$ were equal, its restriction there would vanish. The Thom sequence for $D_{s_0}\subset Z$ then lifts its homology class to $Z\setminus D_{s_0}$. Its pushforward would have zero boundary in $H_3(L_{s_0})$ in the pair sequence of Section 4. This is impossible since the unique relation has every coefficient nonzero. This proves (3). Switching the two rulings negates $L$.
+
+Clear denominators by a positive integer $d$. Choose a very ample divisor $A$ on the blowup $B$ of $Q$ and restrict it to $Z$. Its pushforward to $X$ is ambient, since $\Pic(B)$ is generated by $H$ and the exceptional divisors. For sufficiently large $m$ the system $|dL+m(A|_Z)|$ is very ample. A general member is irreducible by Bertini and maps birationally to a surface in $Y$ with nonzero primitive average. This is a geometric existence construction. It does not provide expanded equations for that member or a least value of $m$.
+
+\sub{Reproducible checks and background}
+Run \texttt{python3 -B checks/nodal\_quadric.py}. For the pair scalings, sort monomials by the three exponent differences modulo six. At a representative, factor out $x_j^r$ for each nonzero pair, where $r$ is its character exponent in $[0,5]$. All remaining values are rational by $y_j=p_j/x_j$. On a zero pair a nonconstant term in that pair is zero. Distinct characters give independent blocks. The 108 blocks have ranks $3,5,7,8$ with multiplicities $62,39,6,1$, totaling $431$. A second check evaluates all $1287$ monomials at 432 individual points modulo 97. The rank is 431 and the extra column raises it to 432. The code checks arithmetic. The geometric arguments require mathematical review.
+
+{\small For comparison see \href{https://arxiv.org/pdf/1503.05420\#page=7}{R.\ Kloosterman, \emph{Nodal complete intersection threefold with defect}, Propositions 4.6--4.7}. In the Cayley calculation the extra evaluations $\lambda_s B_4(s)$ already come from degree eight, since the linear partials of $q$ span all linear forms and $dF=\lambda_s dq$ there. For the residue description see \href{https://publications.ias.edu/sites/default/files/infinitesimalvariations_0.pdf}{J.\ Carlson and P.\ Griffiths, \emph{Infinitesimal variations of Hodge structure and the global Torelli problem}}.}
+\pagehead{07 \quad / \quad INDEPENDENT NORMALIZATION}{The square of the projected class}
+\sub{7 \quad A numerical test of the construction}
+Let $\gamma$ be the class on $X$ supplied by the tube of Section 5, with the full circle and the coefficients of page 2. Its ambiguity from an ambient class is killed by $P$. The number computed here refers to this normalization of $\gamma$, before the choice of a multiple or an ample twist in Section 6.
+
+Let $\alpha=(2\pi i)^{-2}\Res_X(M^2\Omega/F^3)$ with the residue convention in which integration over a tube contributes $2\pi i$. By (2) and $\vol(B^4)=\pi^2/2$,
+\[
+ |\langle\alpha,P\gamma\rangle|
+ =\left|\frac{4\pi i\,(\pi^2/2)}{(2\pi i)^3}\cdot\frac{3}{28}\right|
+ =\frac{3}{112}.
+\]
+In fact the pairing is real, with the sign depending on the tube orientation.
+
+\lead{The Jacobian calculation.} Put $\tau=5/3$ and denote all six coordinates by $z_j$. In the Jacobian ring $z_j^6=\tau M$. The diagonal Hessian entries are $30z_j^4$ and the others are $-6\tau M/(z_i z_j)$, written as monomials. In a determinant term moving $r\ge2$ indices, the product of entries before its permutation sign is
+\[
+ 30^{6-r}(-6\tau)^r M^{r-2}\prod_{\text{fixed }j}z_j^6
+ \equiv 30^{6-r}(-6)^r \tau^6 M^4 .
+\]
+This polynomial computation involves no division in the Jacobian ring. On a given set of $r$ moved indices the sum of derangement signs is $(-1)^{r-1}(r-1)$, the determinant of the matrix with zeros on the diagonal and ones elsewhere. Since $\sum_{r=2}^6 {6\choose r}(r-1)/5^r=1$, the Hessian determinant is $30^6(1-\tau^6)M^4$ modulo the partials.
+
+By \href{https://arxiv.org/pdf/1812.03964\#page=15}{R.\ Villaflor Loyola, Proposition 6.1}, the residue cup product therefore gives
+\[
+ \langle\alpha,\alpha\rangle
+ =-\frac{6\cdot 5^6}{(2!)^2\,30^6(1-\tau^6)}
+ =-\frac{1}{4\cdot6^5(1-\tau^6)} .
+\]
+The class $\alpha$ belongs to the invariant primitive $F^2$. Its higher Hodge components pair trivially with $F^2$. Its middle component is on the one-dimensional space of Section 1. Hence
+\panel{\[
+  \langle P\gamma,P\gamma\rangle
+   = \frac{\langle\alpha,P\gamma\rangle^2}{\langle\alpha,\alpha\rangle}
+   =456>0 .
+\]}
+This last computation is supplementary. The nonvanishing proof on page 5 is independent of the cup product normalization. The result is compatible with $456=19\cdot24^2/24$ in Supplement T.
+\end{document}
