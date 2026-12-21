@@ -62,7 +62,7 @@ def conic():
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--full", action="store_true", help="include Notes I–IV, full matrix and C17 check")
+    parser.add_argument("--full", action="store_true", help="include contact orbits, Notes I–IV, full matrix and C17 check")
     parser.add_argument("--archive", action="store_true", help="add selected archived checks, needs PARI/GP")
     parser.add_argument("--family", action="store_true", help="include the full polynomial family check (C17, GMP)")
     parser.add_argument("--conic", action="store_true", help="add four jet ranks (C++17, FLINT 3)")
@@ -88,6 +88,7 @@ def main():
                  "invariant_lattice", "averaged_triples", "smoothing_twists", "split_conic"):
         python(HERE / (name+".py"))
     if args.full:
+        python(HERE / "contact_orbits.py", markers=("13 normal subgroups verified.",))
         python(HERE / "dwork.py")
         python(HERE / "relations.py", markers=("2048 cases",))
         python(HERE / "Hodge_Rangtest.py")
