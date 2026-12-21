@@ -5,11 +5,21 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## A test for deforming bundles and an explicit obstruction
+
+[Curvature argument in arbitrary dimension](research/curvature-test.md) · [Integral representative and obstruction](research/marked-bundle.md) · [Genus-two quotient](research/genus-two-pencil.md) · [Next tests](research/next-run.md)
+
+The curvature argument gives a proposed sufficient condition for carrying an existing holomorphic bundle along the Hodge locus of specified Chern characters. In the marked sextic example, at most **eight** invariant obstruction dimensions would suffice for a bundle with the required character. The existence of such a bundle is open.
+
+On the central fiber an effective sum of **45** degree-54 surfaces has primitive part $\pm(4/3)c$, where $c$ is the full transported class. This length is minimal for integral multiplicities within the specified orbit. A rank-four quotient and a smooth representative constructed from it both fail to deform in any nonzero marked tangent direction. This excludes these particular constructions to first order.
+
+On the original one-parameter family a quotient by a finite group leads to products of two genus-two curves. A differential calculation and two good reductions restrict the possible correspondences. The proposed conclusion is that any surface pairing nontrivially with the marked class on the geometric generic fiber must dominate a specified rational surface. A zero-cycle on the generic product with nonzero pairing remains to be found.
+
 ## Moving a class along its Hodge locus
 
 [Universal existence problem](research/detection-in-families.md) · [First and second derivatives](research/moving-class.md) · [Exact checker](checks/moving_class.py) · [Research plan](research/next-run.md)
 
-Which combinations of the known surfaces can stay algebraic under deformation? On the three-parameter germ of the transported class, each of 180 individual period tests has an invertible first derivative. Among the 136 independent columns from this orbit, the first two derivatives on the curve $(h,b,w)=(1+t,t,0)$ leave precisely the transported line, using the earlier Hodge-germ result for persistence. The calculation does not produce a relative cycle. A sufficient bundle criterion on this germ specifies seven invariant obstruction dimensions.
+Which combinations of the known surfaces can stay algebraic under deformation? On the three-parameter germ of the transported class, each of 180 individual period tests has an invertible first derivative. Among the 136 independent columns from this orbit, the first two derivatives on the curve $(h,b,w)=(1+t,t,0)$ leave precisely the transported line, using the earlier Hodge-germ result for persistence. The calculation does not produce a relative cycle. The earlier seven-dimensional sufficient condition is refined above.
 
 For the general conjecture, the proposed target is a family of divisors detecting the marked class over a dense set in each marked Hodge component. A fixed-degree closedness argument explains how detection would then extend to the whole component. The existence of such a family remains open.
 
