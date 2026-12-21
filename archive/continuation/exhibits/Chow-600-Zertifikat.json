@@ -1,0 +1,21 @@
+{
+  "field": 17,
+  "jet_orders": [0,599],
+  "parameter": "t=a-9",
+  "original_parameter_order": ["a","e","d","c","g","f","i","h"],
+  "marked_point": [9,2,2,1,12,3,15,6],
+  "seed": 20261207,
+  "chow_section_power": 2,
+  "rank_lower_bound": 600,
+  "last_selected_product_index_zero_based": 928,
+  "index_encoding": "little-endian unsigned 16-bit integers in descending elimination schedule's actual pivot selection order (as produced by verify.py)",
+  "pivot_rows_sha256": "142133e5e0e6c6d63c2ea4664b2a1da6142bdc81b72c75bf9a387955a888eeb7",
+  "pivot_columns_sha256": "a04f7223d8d922ec18e621d01804c96642c7dc060f5ab154f6e063796c3ff9fc",
+  "minor_encoding": "row-major bytes of least nonnegative residues, rows and columns in pivot selection order",
+  "minor_sha256": "681ba5b1bb6824c1e6f0df3efb5a38087218bcb00ac0bcc1c611092873127d26",
+  "minor_determinant_mod_17": 3,
+  "degree_lower_bound": 300,
+  "source_sha256": "8aea03c17cd71b61c40227990c2d73414789af17fa3aaeb1a185006eeea2012d",
+  "runtime": {"python": "3.13.5", "numpy": "2.2.4", "openblas_num_threads":1},
+  "all_seventeen_parameter_samples_verified_through_order_599": true
+}

@@ -1,0 +1,5 @@
+point 1 6 4 5 2 6 2 1 j=4
+point 4 3 5 5 4 3 1 1 j=4
+point 1 1 4 2 2 6 5 6 j=4
+point 4 4 5 2 4 3 6 6 j=4
+p=7 lambda=1 checked=3387468 solutions=4

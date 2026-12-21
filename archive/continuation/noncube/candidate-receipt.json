@@ -1,0 +1,29 @@
+[
+  {
+    "n": -1,
+    "full_trace_zero": true,
+    "all_pole_gates_nonzero": true,
+    "beta": "-1/92",
+    "j": "-108/23",
+    "L": "5/368",
+    "constant_d": "823851904/3645"
+  },
+  {
+    "n": 0,
+    "full_trace_zero": true,
+    "all_pole_gates_nonzero": true,
+    "beta": "-1/686",
+    "j": "27/343",
+    "L": "16384/343",
+    "constant_d": "4747561509943/373248"
+  },
+  {
+    "n": 1,
+    "full_trace_zero": true,
+    "all_pole_gates_nonzero": true,
+    "beta": "261*r/86377 + 52801/86377",
+    "j": "1004*r/86377 + 202450/86377",
+    "L": "6920042/86377 - 1570252*r/86377",
+    "constant_d": "64184169569/12393 - 16342457314*r/12393"
+  }
+]

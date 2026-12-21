@@ -5,35 +5,44 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The arguments below use algebraic input for the classes they detect. No proof of the general existence statement is claimed.
 
-## Main result under study
+## Current results
 
-Let $X$ be a smooth complex hypersurface of dimension $2p$ and degree $d$, with $p,d\ge 2$. Suppose a subspace $W$ has a basis consisting of $r$ primitive projections of middle-dimensional complete intersection cycles contained in $X$, taken in its ambient projective space.
-[Note III](papers/simultaneous.pdf) gives a sufficient bound on the degree $m$ of a single nodal section with primitive Gysin image $W$ and defect $r$.
+[Research plan and proof standards](research/plan.md) · [Recovered calculations](archive/continuation/README.md) · [Reproduction driver](checks/replay.py)
+
+Let $X$ be a smooth complex hypersurface of dimension $2p$ and degree $d$, with $p,d\ge2$. Suppose a subspace $W$ has a basis consisting of $r$ primitive projections of middle-dimensional complete intersection cycles contained in $X$, taken in its ambient projective space. [Supplement A](papers/residual.md) gives a sufficient bound on the degree $m$ of one section with at worst ordinary double points, primitive Gysin image $W$ and defect exactly $r$.
 
 $$
-m \ge 1 + r\,2^{p-1}(\lfloor pd/2\rfloor + 1).
+m\ge1+\sum_{i=1}^{r}(d-s_i),\qquad s_i=\min_j\min(e_{ij},d-e_{ij}),
 $$
 
-For fourfolds the argument gives the smaller bound $1+r(d+\lfloor d/2\rfloor-2)$.
-For every smooth member of the Dwork pencil $\sum x_i^6=6t\prod x_i$, four families yield a simultaneous bound of **5,851** for a particular **1,170-dimensional** rational subspace. This includes $t=5/3$. The construction chooses general sections and does not specify a polynomial of minimal degree.
+where $e_{ij}$ are the equation degrees for the $i$th complete intersection. In particular $m\ge1+r(d-1)$ suffices. The construction varies the complementary equations by a skew matrix. Its geometric proof uses the support lemma of [Note III](papers/simultaneous.pdf).
 
-| Input family | Multidegree | Independent directions added | Degree contribution |
+| Fourfold | Primitive subspace | Dimension | Sufficient degree |
 | --- | --- | ---: | ---: |
-| B | (3, 2, 3) | 360 | 1,440 |
-| U | (2, 2, 3) | 90 | 450 |
-| W | (2, 2, 3) | 360 | 1,800 |
-| V | (3, 2, 1) | 360 | 2,160 |
-| Total | | **1,170** | **5,850** |
+| Every smooth Dwork sextic, including coefficient 10 | Pure diagonal summand | 1170 | **4681** |
+| Fermat sextic only | Entire rational primitive Hodge space | 1751 | **6004** |
 
-The extra degree is used in the graph embedding. The primitive invariant $(2,2)$ line is **outside** this span. Whether it contains a nonzero rational class at $t=5/3$ is left undecided here. No count in this table measures progress as a fraction of the Hodge conjecture.
+For the first row, replacing single binary factors by triples preserves the span. All 1170 selected supports now cost four degrees each. This improves the earlier 5851 construction. For the second row, the known families contribute 1001, 720 and 30 independent classes, respectively. [Supplement D](papers/fermat.md) checks the span and gives the degree calculation. Both results are existence bounds. No minimality is asserted.
+
+**The special fiber remains open here.** The invariant primitive $(2,2)$ line at $t=5/3$ lies outside the 1170 directions. [Supplement C](papers/invariant-test.md) gives a sufficient test for rationality and, conditional on an algebraic volume tensor, algebraicity. Automorphism graphs alone cannot pass this test at nonzero parameter. [Supplement B](papers/simultaneous-equivalence.md) makes explicit the missing universal existence statement. [Supplement E](papers/mixed.md) resolves two cases of an auxiliary trace system and constructs one further family.
 
 ## Which nodes carry the class?
 
 [Note IV](papers/relations.tex) studies small deformations. For any one nonzero primitive projection of a rational algebraic cycle, the construction gives a section of defect one. Its sole relation among vanishing spheres, up to scale, uses every node. Smoothing even one of them kills the primitive image. On a smooth projective fourfold the converse gives a criterion for algebraicity of a primitive rational Hodge class. Producing the necessary section from the Hodge condition alone remains open.
 
-For the simultaneous sections of Note III, the minimum number of nonzero coefficients in a relation is $36(m^2-4m+9)$ for $m\ge 5851$. At degree 5,851 this is **1,231,589,016**. This minimum concerns the relation space of those particular sections. It does not count all their nodes. The calculation uses intersection numbers, so it requires no enumeration of the individual nodes.
+For the original simultaneous sections of Note III, the minimum number of nonzero coefficients in a relation is $36(m^2-4m+9)$ for $m\ge 5851$. At degree 5,851 this is **1,231,589,016**. This minimum concerns the relation space of those particular sections. It does not count all their nodes. The calculation uses intersection numbers, so it requires no enumeration of the individual nodes.
+
+For the different moving supports in Supplements A and D, [an arithmetic cross-check](checks/residual_counts.py) evaluates the normal bundle formula of Note IV with the new multidegrees. For instance, a residual surface of degrees $(3,4,3)$ gives $36(m^2-4m+9)=788149656$ at $m=4681$. This is a per-surface count and includes its crossings.
 
 ## Manuscripts
+
+| Supplement | Main claim | Finite checks |
+| --- | --- | --- |
+| [A · Moving complete intersections](papers/residual.md) | Degree reduction and the 4681 bound | [Python](checks/residual.py), [Lean](checks/Residual.lean) |
+| [B · Simultaneous realization](papers/simultaneous-equivalence.md) | Universal equivalence, using Thomas | Argument in prose |
+| [C · Invariant line](papers/invariant-test.md) | Trace test and symmetry obstruction | [Python](checks/invariant.py) |
+| [D · Fermat fiber](papers/fermat.md) | Single section for all 1751 directions | [Python](checks/fermat.py) |
+| [E · Mixed poles](papers/mixed.md) | Two classifications and a genus-one family | [Python](checks/mixed.py) |
 
 | Note | Contents | Language | Source |
 | --- | --- | --- | --- |
@@ -53,6 +62,13 @@ pdflatex -no-shell-escape -halt-on-error -output-directory=papers papers/relatio
 The [annotated archive](archive/README.md) links the reports, proof attempts, counterexamples and computational certificates from R00 through R41. Most are in German. Read each claim with its original hypotheses. Some branches are exploratory or were revised in later rounds. The [supplement](archive/supplement/) includes exact and numerical experiments on sextics. The four manuscript checks below run independently of this archive.
 
 ## Reproduce the checks
+
+For the supplements run the first command below. The second also runs Notes I–IV and selected archive checks, and requires PARI/GP. The geometric arguments and external theorems require separate mathematical review.
+
+~~~sh
+python3 -B checks/replay.py
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
+~~~
 
 Python 3.12 was used with the package versions in [requirements.txt](requirements.txt). From a clean environment at the repository root run
 
@@ -75,9 +91,10 @@ python3 checks/Hodge_X10_Pruefung.py --alle-bloecke
 
 ```sh
 lean checks/Patterns.lean
+lean checks/Residual.lean
 ```
 
-The four statements cover the six sorted exponent patterns, the sum of their multinomial weights, an integer inequality for fourfolds and the degree calculation. The file prints their axiom dependencies. The enumeration uses kernel reduction. The inequality uses `omega`. The bridge from these finite computations to cohomology, the cycle constructions and the Hodge-theoretic arguments remain mathematical proofs in prose.
+[Residual.lean](checks/Residual.lean) checks six integer recovery identities and the degree calculation in Supplement A. The four statements in Patterns.lean cover the six sorted exponent patterns, the sum of their multinomial weights, an integer inequality for fourfolds and the degree calculation. The file prints their axiom dependencies. The enumeration uses kernel reduction. The inequality uses `omega`. The bridge from these finite computations to cohomology, the cycle constructions and the Hodge-theoretic arguments remain mathematical proofs in prose.
 
 ## Prior work and scope
 

@@ -1,0 +1,11 @@
+D=x*(x^2-1)*(x^2-y*x+t);
+N=-(x^3-y*x^2+(t-1)*x+y)/6-y*(x^2-y*x+t-1)/15+(1-t)*(x-y)/20+y/15;
+Y=8*y^2+3*t^2-26*t+3;
+weightprod= -y*(5*t+1)/60*polresultant(D,N,x)/polresultant(D,deriv(D,x),x);
+q=subst(lift(Mod(weightprod,Y)),y,0);print("Q=",q);
+print("PRODUCT=",factor(numerator(q))," / ",factor(denominator(q)));
+print("QCONST=",q/((t-1)^2*(t+5)*(5*t+1)*(3*t^2-26*t+3)*(21*t^2+10*t+21)/(t^2*(11*t^2-10*t+11)^2))); R=numerator(10^6*q-1); R=R/content(R);
+print("R=",R);
+print("FACTORS=",factor(R));
+print("DEGENERATE=",gcd(R,numerator(lift(Mod(poldisc(D,x)^2,Y)))));
+print("CONE_SZERO=",gcd(R,3*t^2-26*t+3)); print("MULTIPLE=",gcd(R,deriv(R,t)));

@@ -1,0 +1,21 @@
+# Ein globaler Gradnachweis für die neue Kegelschnittkurve
+
+6. Dezember 2026. Sei \(\mathscr H\) die geometrische Hilbert-Komponente durch den markierten Kegelschnitt auf \(X_{10}\) aus [Notiz 8262](Asymmetrische-Kegelschnittflaeche-auf-X10.md). Die Größen \(a\) und \(d\) sind rationale Funktionen auf \(\mathscr H\). Bei \(d\) folgt das aus \((x_2-x_3)/(x_0-x_1)\). Die beiden möglichen normierten Umparametrisierungen bewahren \(a\). Somit steigt die rationale Funktion \(a\) von der normierten Kurve durch die endliche, generisch separable Abbildung auf \(\mathscr H\) ab. Sei \(\Gamma\subset\mathbf P^1_d\times\mathbf P^1_a\) der Abschluss ihres gemeinsamen Bilds. Dann hat \(\Gamma\) in der Segre-Einbettung Grad **mindestens 14**. Dies ist ein globaler numerischer Beleg zur einzelnen konstruierten Komponente. Der Grad der Fläche \(Z\) und \(D(Z)\) bleiben offen. Fläche und Markierung · Birationalität und Umparametrisierung
+
+## Exakter endlicher Entwicklungskeim
+
+Über \(\mathbf F_{17}\) dient \(T=d-2\) als lokaler Parameter. Die Jacobi-Matrix nach Fixierung von \(d\) ist an der Markierung invertierbar. Der formale implizite Funktionensatz bestimmt die acht Koeffizienten von \(q_\nu\) als Potenzreihen mit den angegebenen konstanten Gliedern. Die sieben Gleichungen lassen sich äquivalent bei \(s=0,1,\ldots,6\) auswerten, denn die sieben Werte \(s^2\bmod17\) sind verschieden und der Rest ist ein Polynom vom Grad höchstens sechs in \(s^2\). Bei jeder Stufe wird dasselbe invertierbare lineare System für die nächste Koeffizientenspalte gelöst. Die Berechnung bis einschließlich \(T^{209}\) liefert
+\[
+ a(T)=9+8T+12T^2+15T^3+10T^4+15T^5+15T^6+15T^7+O(T^8).
+\]
+Alle sieben Identitäten wurden unabhängig mit PARI/GP im formalen Potenzreihenring bei voller Präzision 210 geprüft. Berechnung der acht Reihen · Unabhängige Prüfung aller Koeffizienten
+
+## Lineare Unabhängigkeit und Grad
+
+Die \(169\) Funktionen \(T^i a^j,\ 0\le i,j\le12\), werden auf die ersten 169 Koeffizienten der markierten Reihe eingeschränkt. Mit steigender Ordnung in den Zeilen und Spaltenindex \(1+i+13j\) hat die \(169\times169\)-Matrix Determinante \(10\bmod17\). Also können ihre Spalten über keinem Erweiterungskörper der Restklasse linear abhängig sein.
+
+Dasselbe gilt in Charakteristik null. Für diesen Vergleich wird der lokale Punkt bei *festem \(d=2\)*, mit derselben einfachen Restklasse, über die henselsche Basis gehoben. Er liegt auf derselben geometrischen Kurve wie die Markierung bei festem \(a=9\): Beide liegen im selben glatten formalen Residuenrohr, in dem \(d-2\) und \(a-9\) lokale Parameter mit Einheit als Ableitung sind. Genauer ist die Vervollständigung am Restklassenpunkt isomorph zu \(\mathbf Z_{17}[[T]]\); sie ist regulär und geometrisch ein einzelner analytischer Zweig auch nach Erweiterung der Konstanten. Die Reihenentwicklung über \(\mathbf Z_{17}\) reduziert sich zu der gerade geprüften. Ihr Koeffizientenminor ist somit auch über \(\mathbf Q_{17}\) invertierbar. Eine algebraische Gleichung der markierten geometrischen Kurve im Gradkasten \((12,12)\) würde auf diesem charakteristisch-null-Keim eine lineare Abhängigkeit geben. Das gilt unabhängig von dem für die Koeffizienten gewählten Zahlkörper. Äquivalent kann man die Entwicklung um die \(a=9\)-Hebung direkt mit \(T=d-d(\text{Markierung})\) vornehmen. Ihr konstanter Wert reduziert sich zu demselben Punkt und ihre ersten 169 Zeilen haben denselben invertierbaren Minor.
+
+Als irreduzible Kurve auf \(\mathbf P^1\times\mathbf P^1\) besitzt \(\Gamma\) eine definierende bihomogene Gleichung eines Bigrades \((u,v)\). Beide Projektionen sind nicht konstant, weil \(da/dd=8\bmod17\). Daher sind \(u,v\ge1\). Wären beide höchstens zwölf, ergäbe Dehomogenisieren einen Widerspruch zur linearen Unabhängigkeit. Somit ist \(\max(u,v)\ge13\), und der Segre-Grad \(u+v\) beträgt mindestens 14. Dies bestimmt noch nicht, welche der beiden Projektionen den größeren Grad hat.
+
+Der nächsten konstruktiven Rechnung stehen damit ein überprüfter Zweig und eine exakt nachrechenbare Entwicklungsreihe zur Verfügung. Ein im endlichen Ausschnitt passendes Polynom muss anschließend im Ideal der sieben Gleichungen oder durch einen unabhängigen Gradbeweis verifiziert werden. Für die spätere Klassenrechnung ist die bereits bewiesene Birationalität der universellen Inzidenz zu verwenden.

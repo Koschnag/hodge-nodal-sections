@@ -1,0 +1,25 @@
+{
+  "triple-n-1-0.sing": {
+    "sha256": "18209e73228aa07ec8d0f4b6f50e6fd3f4a39ff75a6fffaf4be470437b765143",
+    "identical_to_executed_input": true,
+    "anti_palindromic": true,
+    "independent_coefficients": 5
+  },
+  "triple-n0-exact.sing": {
+    "sha256": "5d5d1dbe7cf70e4deb0217e5c2fa0cc61f75b7973e48d2a55517b9942360b109",
+    "identical_to_executed_input": true,
+    "anti_palindromic": true,
+    "independent_coefficients": 6
+  },
+  "triple-n1-reduced-exact.sing": {
+    "sha256": "9d396b0df449d65fcb1df21a04e3c1ecff080610dc948f003b0d416a3eb566e4",
+    "identical_to_executed_input": true,
+    "anti_palindromic": true,
+    "residual_total_degrees": [
+      6,
+      6,
+      6,
+      6
+    ]
+  }
+}

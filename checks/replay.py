@@ -1,0 +1,73 @@
+"""Replay a bounded set of exact checks. Run with plain Python 3.11+."""
+from argparse import ArgumentParser
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+HISTORY = ROOT / "archive" / "continuation"
+
+
+def run(*cmd, cwd=ROOT, markers=()):
+    print("+", *map(str, cmd), flush=True)
+    done = subprocess.run(cmd, check=True, text=True, cwd=cwd,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    for marker in markers:
+        if marker not in done.stdout:
+            raise RuntimeError(f"Missing {marker!r}\n{done.stdout[-1500:]}")
+    print(done.stdout.strip().splitlines()[-1], flush=True)
+    return done.stdout
+
+
+def python(path, *args, markers=()):
+    return run(sys.executable, "-B", path.name, *args, cwd=path.parent, markers=markers)
+
+
+def archive():
+    exhibits = HISTORY / "exhibits"
+    source = exhibits / "Chow-600-Quadrikprodukte.py"
+    cert = json.loads((exhibits / "Chow-600-Zertifikat.json").read_text())
+    if hashlib.sha256(source.read_bytes()).hexdigest() != cert["source_sha256"]:
+        raise ArithmeticError("Chow source hash mismatch")
+    python(source, markers=("rank 600 last row 928", cert["minor_sha256"], "det 3"))
+    run("gp", "-q", "-f", "-s", "192M", "Unabhaengige-Chow-Jets-d-Karte.gp",
+        cwd=exhibits, markers=("CHOW_SQUARE_INDEPENDENT_D_CHART_OK 14",))
+    elliptic = HISTORY / "elliptic"
+    files = sorted(p.name for p in elliptic.glob("scan*.txt"))
+    if len(files) != 5:
+        raise ArithmeticError("Expected five saved prime-field scans")
+    audit = python(elliptic / "audit_points.py", *files)
+    if audit != (elliptic / "finite-audit.txt").read_text():
+        raise ArithmeticError("Prime-field audit differs from saved output")
+    python(elliptic / "target-hensel.py", markers=("NON_PHASE_TARGET_CURVE_HENSEL_CERTIFIED",))
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--full", action="store_true", help="include Notes I–IV and full matrix")
+    parser.add_argument("--archive", action="store_true", help="add selected archived checks, needs PARI/GP")
+    parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
+    args = parser.parse_args()
+    for name in ("residual", "residual_counts", "invariant", "fermat", "mixed"):
+        python(HERE / (name+".py"))
+    if args.full:
+        python(HERE / "dwork.py")
+        python(HERE / "relations.py", markers=("2048 cases",))
+        python(HERE / "Hodge_Rangtest.py")
+        python(HERE / "Hodge_X10_Pruefung.py", "--alle-bloecke",
+               markers=("15504 von 15504",))
+    if args.archive:
+        archive()
+    if args.lean:
+        for name in ("Patterns.lean", "Residual.lean"):
+            output = run("lean", name, cwd=HERE)
+            if "sorryAx" in output or "declaration uses 'sorry'" in output:
+                raise ArithmeticError("Incomplete Lean proof")
+    print("Selected finite checks passed. Geometric proofs require separate review.")
+
+
+if __name__ == "__main__":
+    main()

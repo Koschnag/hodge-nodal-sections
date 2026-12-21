@@ -4,6 +4,8 @@ Die Berichte halten fest, welche Vermutungen in den einzelnen Runden untersucht 
 
 Für die Knotenschnitte empfiehlt sich der Einstieg über die [vier Manuskripte](../README.md#manuscripts). [R13](R13/hodge_r13_forschungsbericht.md) enthält die ältere Rechnung zum Rang 1.170. [R19 M](R19_M/hodge_r19_manuell_forschungsbericht.md) behandelt einen anderen Parameter als die Rechnung für $X_{10}$. [R41](R41/hodge_r41_forschungsbericht.md) zeigt an einem rationalen Beispiel, weshalb die ersten fünf Koeffizientenzeilen für den Konikansatz nicht genügen.
 
+Weitere Arbeiten zu markierten Kegelschnitten, Perioden, Polfällen und elliptischen Kurven sind im [Fortsetzungsarchiv](continuation/README.md) mit eigenen Prüfbefehlen dokumentiert.
+
 ## Hinweise zur Reproduktion
 
 Die Tabelle verlinkt den Bericht und den Ordner mit den zugehörigen Rechnungen. Wo mehrere Fassungen existieren, nennt die Tabelle die Zweige getrennt. Die Runde R00 bezeichnet die einleitende Prüfung. Die historischen Dateinamen weichen teils von der späteren Nummerierung ab.
