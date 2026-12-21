@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Moving a class along its Hodge locus
+
+[Universal existence problem](research/detection-in-families.md) · [First and second derivatives](research/moving-class.md) · [Exact checker](checks/moving_class.py) · [Research plan](research/next-run.md)
+
+Which combinations of the known surfaces can stay algebraic under deformation? On the three-parameter germ of the transported class, each of 180 individual period tests has an invertible first derivative. Among the 136 independent columns from this orbit, the first two derivatives on the curve $(h,b,w)=(1+t,t,0)$ leave precisely the transported line, using the earlier Hodge-germ result for persistence. The calculation does not produce a relative cycle. A sufficient bundle criterion on this germ specifies seven invariant obstruction dimensions.
+
+For the general conjecture, the proposed target is a family of divisors detecting the marked class over a dense set in each marked Hodge component. A fixed-degree closedness argument explains how detection would then extend to the whole component. The existence of such a family remains open.
+
 ## A degree-54 representative and finite pullbacks
 
 [Equations, divisor classes and minimum](research/half-surface.md) · [Pullbacks and higher degrees](research/cover-defect.md) · [Ideal test](checks/half_surface.py) · [Evaluation test](checks/cover_defect.py)

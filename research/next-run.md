@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — find cycles beyond finite pullbacks
+## Current priority — realize the moving combination
+
+[Family criterion and scope](detection-in-families.md) · [Orbit calculation and bundle criterion](moving-class.md) · [Reproduction](../checks/moving_class.py)
+
+1. Work with the transported class on the three-parameter germ. Equation changes along $(1+t,t,0)$ eliminate every other line in the known 136-dimensional orbit span as a possible flat Hodge line. Keep the distinction between the transported class and its invariant projection.
+2. Seek a single object representing the combination, for example through extensions of the explicit ideal presentations. Verify its Chern character before computing the invariant obstruction space. Test the seven-dimensional sufficient condition and, if it fails, compute actual obstructions before excluding the object. A direct sum retaining any independently obstructed summand cannot work.
+3. For an independent route seek a family of divisors on which restriction of the marked class stays nonzero. Verify that its image is dense in the marked component. A smooth source with surjective differential at a smooth base point would suffice. Use the same test on a different family with the central algebraic cycle withheld.
+4. The universal problem requires a proof of existence for arbitrary marked components, including isolated ones. Neither a fixed degree cutoff independent of the class nor a proof restricted to smooth sextics suffices.
+
+## Earlier priority — find cycles beyond finite pullbacks
 
 [Degree-54 construction](half-surface.md) · [Transfer formulas](cover-defect.md) · [Period criterion](surface-bundle.md)
 
