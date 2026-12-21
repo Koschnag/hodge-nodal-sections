@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Moving 729 planes to first order
+
+[Reduced cycle and proof](research/plane-transfers.md) · [Coefficients and third-order obstruction](research/plane-motion.md) · [Fermat hypersurfaces in every even dimension](research/fermat-transfers.md) · [Second-order local tests](research/line-jets.md) · [Research plan](research/next-run.md)
+
+At the split member of the one-parameter family, a reduced union of **729 distinct planes** has precisely the marked primitive class. The proposed construction moves its Chow form to first order along every Hodge tangent. It combines motions of subcycles sharing a line. The proof uses a rank calculation on 13,851 local dimensions, with 426 global conditions remaining after the pair and triple motions. There is also an argument for sums of standard planes on Fermat hypersurfaces in arbitrary even dimension, using linear and quadric cuts.
+
+The first-order conclusion concerns the ambient Chow variety with linear-section incidence equations over the dual numbers. For one projection, the moving points have local second-order lifts at each generic contact line. For the original curve we give explicit coefficients and verify all 729 sextic identities. **Every invariant first velocity in the specified span fails at order three** at nonzero base speed. Two exact identities force a less symmetric candidate to smooth only part of one contact orbit to first order. Simultaneous global lifting and a genuine family of cycles remain open.
+
 ## A test for deforming bundles and an explicit obstruction
 
 [Curvature argument in arbitrary dimension](research/curvature-test.md) · [Integral representative and obstruction](research/marked-bundle.md) · [Genus-two quotient](research/genus-two-pencil.md) · [Next tests](research/next-run.md)

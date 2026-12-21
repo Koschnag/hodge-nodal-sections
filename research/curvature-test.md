@@ -91,3 +91,31 @@ Without equivariance the same argument uses the full period rank 423 on the 426-
 The argument applies in arbitrary dimension with a starting holomorphic bundle satisfying the stated tests. For example, on a marked component a bundle realizing a nonzero multiple of the marked class up to known ambient terms, with the common-zero property, gives algebraicity on a local open set. For the [family criterion](detection-in-families.md), a single detector degree then works on a dense subset of that component by the countable closed-locus argument. A marked family with a group action needs that action on the neighborhood under consideration.
 
 No construction of the initial bundle from arbitrary rational Hodge data is supplied. In particular at an isolated marked point, the hypothesis that one already has the desired Chern character of a holomorphic bundle contains the missing algebraicity. The [explicit bundle test](marked-bundle.md) illustrates the independent problem of getting a small enough obstruction space even when a representative on the central fiber is known.
+
+## 6. Testing a nonsplit extension before applying the criterion
+
+On a Calabi–Yau fourfold consider a holomorphic bundle extension
+$$
+ 0\longrightarrow P\longrightarrow E_e\longrightarrow Q\longrightarrow0,
+ \qquad e\in\operatorname{Ext}^1(Q,P).
+$$
+All groups in this section can instead be taken on invariants if the extension is equivariant and the finite group preserves the volume form. Put
+$$
+ D=\operatorname{Ext}^2(P,P)\oplus\operatorname{Ext}^2(Q,Q),
+ \qquad \mu_e:\operatorname{Ext}^1(P,Q)\to D,\quad
+ \eta\mapsto(e\eta,\eta e).
+$$
+Products use the order of composition of endomorphism-valued Dolbeault forms. Suppose $\operatorname{Ext}^2(P,Q)=0$, hence also $\operatorname{Ext}^2(Q,P)=0$ by Serre duality. There are two useful tests.
+
+* In a first-order base direction $\xi$, the middle term lifts precisely when $(o_P(\xi),o_Q(\xi))\in\operatorname{im}\mu_e$, where $o$ denotes the obstruction from §4. The lift need not retain the subbundle.
+* With the direct-sum Serre pairing on $D$, the obstruction space is isomorphic to $(\operatorname{im}\mu_e)^\perp/\operatorname{im}\mu_e$. Its dimension is $\dim D-2\operatorname{rank}\mu_e$.
+
+For the first test use a smooth splitting and represent the holomorphic structure by a block upper triangular Dolbeault operator with upper entry a closed representative of $e$. Extend the smooth structures to the varied fiber to first order, retaining the triangular form at first. The curvature error has the two endpoint obstructions on the diagonal and zero lower entry. In a correction by an arbitrary matrix of $(0,1)$-forms, the lower-left equation asks that the lower-left entry $\eta$ be closed. The change to the diagonal errors modulo exact forms is $(e\eta,\eta e)$ by the graded commutator. Its overall sign can be absorbed in $\eta$. After solving these equations, the remaining upper-right error is closed by Bianchi and can be canceled since $\operatorname{Ext}^2(Q,P)=0$.
+
+For the second test, filter the Dolbeault complex of $\operatorname{End}E_e$ by matrix position, from the lower-left to the diagonal to the upper-right, using the decreasing filtration by position at least the given one. Its [filtered-complex spectral sequence](https://stacks.math.columbia.edu/tag/012K) has ordinary block cohomology on the first page with differential $[e,-]$. On the middle column in total degree two the incoming differential is $\mu_e$ and the outgoing differential is its Serre adjoint up to sign by graded trace cyclicity. Their composite is zero. There are no higher differentials touching this middle column, and the two outer columns are zero in degree two by hypothesis. This proves the quotient assertion.
+
+More generally put $h=\dim\operatorname{Ext}^2(P,Q)$, $r=\operatorname{rank}\mu_e$, and let $s$ be the rank of the differential from the degree-one diagonal groups to $\operatorname{Ext}^2(Q,P)$. Duality pairs this differential with the outgoing one from the degree-two lower-left group. Counting the three columns of the second page gives
+$$
+ \dim\operatorname{Ext}^2(E_e,E_e)\le\dim D+2h-2r-2s .
+$$
+Later differentials can only lower this bound. This provides a product-rank test for the sufficient bounds in §4. No extension attaining those bounds for the marked class is exhibited here.

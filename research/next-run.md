@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — find a multisection with nonzero pairing
+## Current priority — break the symmetry on the double contacts
+
+[Exact velocities and obstruction](plane-motion.md) · [First-order construction](plane-transfers.md) · [Local lifts and global linear system](line-jets.md) · [Fermat generalization](fermat-transfers.md) · [Independent bundle approach](curvature-test.md#6-testing-a-nonsplit-extension-before-applying-the-criterion)
+
+1. On the reduced 729-plane support the explicit first-order solution along the original curve fails at third order, as does every invariant choice in the tested span. Use the 729 contacts of the orbit in the obstruction calculation. Search first under a proper subgroup of index three. On each smaller orbit impose either zero smoothing $S$ or zero transverse difference $T$ as a rational function. Require both types among the smaller orbits. Impose incidence at nonzero speed without averaging it back over the whole group. If this fails, relax the subgroup or enlarge the space of first velocities.
+2. On surviving solutions check the other double contacts and the triple interpolation condition where the leading smoothing is nonzero. Keep the kernel of the first-order system. With $H=6iU+18M$ and $G=U-9iM$ in $F_{3i+s}=F_*+sH+s^2G-s^3M$ in the notation of the original curve, solve the simultaneous second-order equations for the projection to the first triple. Local second-order solutions need not glue.
+3. Success would still require other cuts, a Chow form and higher orders at fixed degree. Keep ramified arcs with zero initial base speed separate. A genuine arc with nonconstant base map and the specified central class would give the family witness in [Supplement U](../papers/total-space.md).
+4. Independently, seek an extension with the required second Chern character and enough rank in the two Yoneda product maps of the bundle test. The general existence problem for arbitrary rational Hodge data still requires a source of algebraic representatives beyond these special fibers.
+
+## Earlier priority — find a multisection with nonzero pairing
 
 [Genus-two reduction, §7](genus-two-pencil.md#7-a-remaining-test-on-the-generic-product) · [Explicit bundle and failed deformations](marked-bundle.md) · [Curvature criterion](curvature-test.md) · [Universal problem](detection-in-families.md)
 
