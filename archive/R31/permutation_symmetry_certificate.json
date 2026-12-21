@@ -1,0 +1,22 @@
+{
+  "status": "all exact assertions passed",
+  "sympy_version": "1.14.0",
+  "order3_restricted_quintic": "3*a**5*t**5 - 5*a**3*b*c*eta*t**5 + 60*a**3*t**3*u*v + 30*a**2*t**2*u**3 + 30*a**2*t**2*v**3 + 15*a*b*c*eta*t**3*u*v + 90*a*t*u**2*v**2 + b**5*t**5 - 5*b*c*eta*t**2*u**3 - 5*b*c*eta*t**2*v**3 + c**5*t**5 + 15*u**4*v + 15*u*v**4",
+  "order3_t0": "15*u**4*v + 15*u*v**4",
+  "quadratic_character_spaces": {
+    "0": [
+      "u*v",
+      "t**2"
+    ],
+    "1": [
+      "v**2",
+      "t*u"
+    ],
+    "2": [
+      "u**2",
+      "t*v"
+    ]
+  },
+  "order5_fixed_point_value": "5 - 5*eta",
+  "proof_scope": "Geometric representation and finite-group arguments are explained in scope note, not formally verified by this script."
+}

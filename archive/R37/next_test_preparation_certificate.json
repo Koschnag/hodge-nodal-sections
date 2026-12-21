@@ -1,0 +1,19 @@
+{
+  "status": "PASS: exact input audit and unchanged-equation preparation only; complement OPEN",
+  "date": "2026-12-05",
+  "source_input_sha256": "7ab408ca45c98bef95047bc1cc19600b96a942cecacd5492ff627141ac295696",
+  "source_input_checks_passed": 145,
+  "preparation_assertions_passed": 5,
+  "equations": 14,
+  "old_open_factors": 20,
+  "new_open_factors": 21,
+  "only_added_factor": "c + e",
+  "output_file": "next_even_fixed_system.json",
+  "output_sha256": "43b1b3e8f80510754a728d826c3fb4e43ba24d0c71814632973a2a9e784b924c",
+  "not_performed": [
+    "saturation",
+    "elimination",
+    "search for admissible points",
+    "proof of emptiness of c+e!=0"
+  ]
+}

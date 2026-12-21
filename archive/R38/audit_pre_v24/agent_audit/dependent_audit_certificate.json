@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-06",
+  "status": "PASS",
+  "method": "Independent reconstruction and exact polynomial expansion over QQ; no Groebner basis used",
+  "sympy_version": "1.14.0",
+  "assertion_count": 56,
+  "checks": [
+    "odd power coefficient 0",
+    "odd power coefficient 1",
+    "odd power coefficient 2",
+    "odd power coefficient 3",
+    "odd power coefficient 4",
+    "even power coefficient 0",
+    "even power coefficient 1",
+    "even power coefficient 2",
+    "even power coefficient 3",
+    "even power coefficient 4",
+    "even power coefficient 5",
+    "second coordinate solves E",
+    "fourth coordinate factor",
+    "third coordinate after common second coordinate zero",
+    "third coordinate in h=-d branch",
+    "classified odd equality 0",
+    "classified odd equality 1",
+    "classified odd equality 2",
+    "classified odd equality 3",
+    "classified odd equality 4",
+    "D1 versus Dd second coordinate",
+    "D1 versus Dd third coordinate after B=-2",
+    "even combination modulo q^2+1 0",
+    "even combination modulo q^2+1 1",
+    "even combination modulo q^2+1 2",
+    "even combination modulo q^2+1 3",
+    "even combination modulo q^2+1 4",
+    "even combination modulo q^2+1 5",
+    "division by 1+q permitted: inverse identity",
+    "odd relation coefficient solution",
+    "odd product factorization",
+    "normalized odd product coefficient 0",
+    "normalized odd product coefficient 1",
+    "normalized odd product coefficient 2",
+    "normalized odd product coefficient 3",
+    "normalized odd product coefficient 4",
+    "D1 middle coordinate equality",
+    "Dd middle coordinate equality",
+    "necessary odd product factor",
+    "B=2: reconstructed minor [0, 1, 2]",
+    "B=2: reconstructed minor [0, 1, 3]",
+    "B=2: reconstructed minor [0, 1, 4]",
+    "B=2: reconstructed minor [0, 2, 3]",
+    "B=2: exact membership target k**2",
+    "a*k=1: reconstructed minor [0, 1, 2]",
+    "a*k=1: reconstructed minor [0, 1, 3]",
+    "a*k=1: reconstructed minor [0, 1, 4]",
+    "a*k=1: reconstructed minor [0, 2, 3]",
+    "a*k=1: exact membership target B",
+    "R37 pivot determinant",
+    "R37 relation normalization",
+    "R37 pivot relation row 0",
+    "R37 pivot relation row 1",
+    "R37 pivot relation row 2",
+    "R37 pivot relation row 3",
+    "R37 relation gamma factor"
+  ],
+  "cases": [
+    {
+      "case": "B=2",
+      "minors": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "target": "k**2",
+      "verified": true,
+      "denominator_factors": []
+    },
+    {
+      "case": "a*k=1",
+      "minors": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "target": "B",
+      "verified": true,
+      "denominator_factors": [
+        "k"
+      ]
+    }
+  ],
+  "input_hashes": {
+    "agent_odd/dependent_membership.json": "7f9eea7aeb8e20d36cff73d4bb2eaec6a2199d9b139aa9407e2bb10dafbc79fc",
+    "inputs/r37_next_even_fixed_system.json": "43b1b3e8f80510754a728d826c3fb4e43ba24d0c71814632973a2a9e784b924c"
+  },
+  "scope": "Excludes D(d,c^2)=D(h,e^2) with h!=d under distinct form lines, c*e*(c+e)!=0, full last relation and product membership; gamma patch implication separately audited",
+  "proof_caveat": "Arithmetic identities support the accompanying human-readable logical case proof; no assertion about the general Hodge conjecture."
+}

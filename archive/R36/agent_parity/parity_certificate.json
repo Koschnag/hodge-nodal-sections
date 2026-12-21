@@ -1,0 +1,35 @@
+{
+  "status": "all exact identities verified over QQ",
+  "conclusions": [
+    "For a full-support fifth-power relation, the even span has dimension at most two.",
+    "With product membership, if d^5 or h^5 differs from 1 then P_even=0, hence e=-c and c(h-d)=0.",
+    "The entire e=-c branch is impossible under full support and pairwise nonproportional forms, including Delta=0.",
+    "Consequently every admissible member of the partial-reflection family must satisfy d^5=h^5=1 and c+e!=0."
+  ],
+  "even_coefficients_t_q": [
+    "1",
+    "5*q",
+    "5*(q**2 + 10*q*t - 3*t**2)/4",
+    "5*t*(q**2 + 10*q*t - 3*t**2)/4",
+    "5*q*t**3",
+    "t**5"
+  ],
+  "even_product": "-U*V*(-U**2 + U*V*b**2 - 2*U*V - V**2)*(U*c + U*e + V*c*h + V*d*e)",
+  "odd_product": "-(-U**2 + U*V*b**2 - 2*U*V - V**2)*(U**2 + U*V*c*e + U*V*d + U*V*h + V**2*d*h)",
+  "paired_central_difference": "B**2 + 20*B - C**2 - 20*C*d - 30*d**2 + 30",
+  "paired_identity": "K=-16*(d-1)*(B-d+1)-10*(d^2-1)-(C+2*d-B-2)*(2*B+4+16*d+C+2*d-B-2)",
+  "gcd_certificate_d3_d5": [
+    "d**3 + 1",
+    "-d",
+    "d - 1"
+  ],
+  "d_h_equal_one_minor_rows": [
+    0,
+    1,
+    2,
+    3,
+    5
+  ],
+  "d_h_equal_one_minor": "1000*b*(b - c)*(b + c)*(b - e)*(b + e)*(c - e)",
+  "limitations": "The remaining d^5=h^5=1, c+e!=0 branch is not decided by this script."
+}

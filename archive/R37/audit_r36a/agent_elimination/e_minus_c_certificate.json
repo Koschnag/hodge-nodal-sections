@@ -1,0 +1,40 @@
+{
+  "claim": "The e=-c branch on Delta*(d-1)!=0 has no full-five-support solution.",
+  "field": "QQ; final exceptional coefficient field has b^2=-2,c^2=2",
+  "product_consequences": [
+    "3b^2+c^2-d-h+2=0",
+    "c(d-h)=0",
+    "dh=1"
+  ],
+  "nonzero_factors_used": [
+    "b",
+    "D=2b^2-2c^2-d+1",
+    "d-1",
+    "c in second branch"
+  ],
+  "exception": [
+    "d=h=-1",
+    "b^2=-2",
+    "c^2=2"
+  ],
+  "four_support_relation": "c(f1^5-f2^5)-b(f3^5-f4^5)=0",
+  "O_value": "x**9*y - 6*x**5*y**5/5 + x*y**9",
+  "number_of_checks": 13,
+  "checks": [
+    "pivot_determinant",
+    "product_row3",
+    "product_row4",
+    "product_row9",
+    "c0_first_odd_coefficient",
+    "c0_relation_requires_a0_zero",
+    "power_row3_at_d_h_minus1",
+    "D_at_d_minus1",
+    "B_C_solution",
+    "explicit_four_support_relation",
+    "canonical_full_relation_coefficient_f0_zero",
+    "normalized_O_equality",
+    "normalized_O_value"
+  ],
+  "status": "all exact assertions passed",
+  "limits": "No claim for Delta=0 or d=1 in this certificate; no use of earlier Hodge or symmetry results."
+}

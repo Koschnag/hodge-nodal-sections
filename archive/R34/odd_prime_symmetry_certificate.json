@@ -1,0 +1,19 @@
+{
+  "status": "all exact Fourier coefficient assertions passed",
+  "coefficients_by_y_degree": [
+    "a**5",
+    "5*a**4*b",
+    "5*a**3*(a*c + 2*b**2)",
+    "10*a**2*b*(2*a*c + b**2)",
+    "5*a*(2*a**2*c**2 + 6*a*b**2*c + b**4)",
+    "b*(30*a**2*c**2 + 20*a*b**2*c + b**4)",
+    "5*c*(2*a**2*c**2 + 6*a*b**2*c + b**4)",
+    "10*b*c**2*(2*a*c + b**2)",
+    "5*c**3*(a*c + 2*b**2)",
+    "5*b*c**4",
+    "c**5"
+  ],
+  "conclusion": "If a*c is nonzero, the five forms obtained by a primitive fifth-root rotation of x have independent fifth powers. Thus a rank-four pure-power configuration with ten distinct roots admits no order-five shape automorphism.",
+  "order_three_reason": "An order-three PGL2 element has three distinct eigenspaces on binary quadratics. Only the xy eigenform is squarefree; an order-three permutation of five forms fixes at least two of them, impossible for distinct squarefree form lines.",
+  "scope": "Characteristic zero. This proves an obstruction for odd-prime shape symmetries, not absence of configurations with trivial stabilizer."
+}

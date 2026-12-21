@@ -1,0 +1,14 @@
+{
+  "status": "all exact assertions passed",
+  "boundary_coefficients": [
+    "5*r**2*u**2 - 10*r*u + 1",
+    "5*(2*r**2*u*v + r*tau*u**2 - 2*r*v + tau*u + u**2)",
+    "5*(2*r**2*u*w + r**2*v**2 + 2*r*tau*u*v - 2*r*w + tau*v + 2*u*v)",
+    "5*(2*r**2*v*w + 2*r*tau*u*w + r*tau*u + r*tau*v**2 + tau*w + tau + 2*u*w - 2*u + v**2)",
+    "5*(r**2*w**2 + 2*r*tau*v*w + r*tau*v + 2*v*w - 2*v)",
+    "-16*alpha + 5*r*tau*w**2 + 5*r*tau*w + 5*w**2 - 10*w + 1"
+  ],
+  "boundary_parameter_relation": "eta^5=tau^5/alpha",
+  "projective_chart_U5": "16-5*eta*c^2*w^2",
+  "scope": "Original-coordinate checks only; classification is certified separately."
+}

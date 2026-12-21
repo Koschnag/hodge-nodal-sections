@@ -1,0 +1,3969 @@
+{
+  "field": "QQ",
+  "variables": [
+    {
+      "index": 0,
+      "name": "s000",
+      "geometric_exponent": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "index": 1,
+      "name": "s001",
+      "geometric_exponent": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "index": 2,
+      "name": "s002",
+      "geometric_exponent": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "index": 3,
+      "name": "s003",
+      "geometric_exponent": [
+        0,
+        0,
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "index": 4,
+      "name": "s004",
+      "geometric_exponent": [
+        0,
+        0,
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "index": 5,
+      "name": "s005",
+      "geometric_exponent": [
+        0,
+        0,
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "index": 6,
+      "name": "s006",
+      "geometric_exponent": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "index": 7,
+      "name": "s007",
+      "geometric_exponent": [
+        0,
+        0,
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "index": 8,
+      "name": "s008",
+      "geometric_exponent": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 9,
+      "name": "s009",
+      "geometric_exponent": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 10,
+      "name": "s010",
+      "geometric_exponent": [
+        0,
+        0,
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 11,
+      "name": "s011",
+      "geometric_exponent": [
+        0,
+        0,
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 12,
+      "name": "s012",
+      "geometric_exponent": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "index": 13,
+      "name": "s013",
+      "geometric_exponent": [
+        0,
+        0,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "index": 14,
+      "name": "s014",
+      "geometric_exponent": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 15,
+      "name": "s015",
+      "geometric_exponent": [
+        0,
+        0,
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 16,
+      "name": "s016",
+      "geometric_exponent": [
+        0,
+        0,
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 17,
+      "name": "s017",
+      "geometric_exponent": [
+        0,
+        0,
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 18,
+      "name": "s018",
+      "geometric_exponent": [
+        0,
+        0,
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "index": 19,
+      "name": "s019",
+      "geometric_exponent": [
+        0,
+        0,
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "index": 20,
+      "name": "s020",
+      "geometric_exponent": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 21,
+      "name": "s021",
+      "geometric_exponent": [
+        0,
+        0,
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 22,
+      "name": "s022",
+      "geometric_exponent": [
+        0,
+        0,
+        3,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 23,
+      "name": "s023",
+      "geometric_exponent": [
+        0,
+        0,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 24,
+      "name": "s024",
+      "geometric_exponent": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "index": 25,
+      "name": "s025",
+      "geometric_exponent": [
+        0,
+        1,
+        0,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "index": 26,
+      "name": "s026",
+      "geometric_exponent": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 27,
+      "name": "s027",
+      "geometric_exponent": [
+        0,
+        1,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 28,
+      "name": "s028",
+      "geometric_exponent": [
+        0,
+        1,
+        0,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 29,
+      "name": "s029",
+      "geometric_exponent": [
+        0,
+        1,
+        0,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 30,
+      "name": "s030",
+      "geometric_exponent": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 31,
+      "name": "s031",
+      "geometric_exponent": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 32,
+      "name": "s032",
+      "geometric_exponent": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 33,
+      "name": "s033",
+      "geometric_exponent": [
+        0,
+        1,
+        3,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 34,
+      "name": "s034",
+      "geometric_exponent": [
+        0,
+        1,
+        3,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 35,
+      "name": "s035",
+      "geometric_exponent": [
+        0,
+        1,
+        3,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 36,
+      "name": "s036",
+      "geometric_exponent": [
+        0,
+        2,
+        0,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "index": 37,
+      "name": "s037",
+      "geometric_exponent": [
+        0,
+        2,
+        0,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "index": 38,
+      "name": "s038",
+      "geometric_exponent": [
+        0,
+        2,
+        0,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 39,
+      "name": "s039",
+      "geometric_exponent": [
+        0,
+        2,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 40,
+      "name": "s040",
+      "geometric_exponent": [
+        0,
+        2,
+        0,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 41,
+      "name": "s041",
+      "geometric_exponent": [
+        0,
+        2,
+        0,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 42,
+      "name": "s042",
+      "geometric_exponent": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 43,
+      "name": "s043",
+      "geometric_exponent": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 44,
+      "name": "s044",
+      "geometric_exponent": [
+        0,
+        2,
+        1,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 45,
+      "name": "s045",
+      "geometric_exponent": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 46,
+      "name": "s046",
+      "geometric_exponent": [
+        0,
+        2,
+        3,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 47,
+      "name": "s047",
+      "geometric_exponent": [
+        0,
+        2,
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 48,
+      "name": "s048",
+      "geometric_exponent": [
+        0,
+        3,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "index": 49,
+      "name": "s049",
+      "geometric_exponent": [
+        0,
+        3,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "index": 50,
+      "name": "s050",
+      "geometric_exponent": [
+        0,
+        3,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 51,
+      "name": "s051",
+      "geometric_exponent": [
+        0,
+        3,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 52,
+      "name": "s052",
+      "geometric_exponent": [
+        0,
+        3,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 53,
+      "name": "s053",
+      "geometric_exponent": [
+        0,
+        3,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 54,
+      "name": "s054",
+      "geometric_exponent": [
+        0,
+        3,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 55,
+      "name": "s055",
+      "geometric_exponent": [
+        0,
+        3,
+        1,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 56,
+      "name": "s056",
+      "geometric_exponent": [
+        0,
+        3,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 57,
+      "name": "s057",
+      "geometric_exponent": [
+        0,
+        3,
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 58,
+      "name": "s058",
+      "geometric_exponent": [
+        0,
+        3,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 59,
+      "name": "s059",
+      "geometric_exponent": [
+        0,
+        3,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 60,
+      "name": "s060",
+      "geometric_exponent": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "index": 61,
+      "name": "s061",
+      "geometric_exponent": [
+        1,
+        0,
+        0,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "index": 62,
+      "name": "s062",
+      "geometric_exponent": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 63,
+      "name": "s063",
+      "geometric_exponent": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 64,
+      "name": "s064",
+      "geometric_exponent": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 65,
+      "name": "s065",
+      "geometric_exponent": [
+        1,
+        0,
+        0,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 66,
+      "name": "s066",
+      "geometric_exponent": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 67,
+      "name": "s067",
+      "geometric_exponent": [
+        1,
+        0,
+        2,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 68,
+      "name": "s068",
+      "geometric_exponent": [
+        1,
+        0,
+        2,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 69,
+      "name": "s069",
+      "geometric_exponent": [
+        1,
+        0,
+        3,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 70,
+      "name": "s070",
+      "geometric_exponent": [
+        1,
+        0,
+        3,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 71,
+      "name": "s071",
+      "geometric_exponent": [
+        1,
+        0,
+        3,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 72,
+      "name": "s072",
+      "geometric_exponent": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 73,
+      "name": "s073",
+      "geometric_exponent": [
+        1,
+        2,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 74,
+      "name": "s074",
+      "geometric_exponent": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 75,
+      "name": "s075",
+      "geometric_exponent": [
+        1,
+        2,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 76,
+      "name": "s076",
+      "geometric_exponent": [
+        1,
+        3,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 77,
+      "name": "s077",
+      "geometric_exponent": [
+        1,
+        3,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 78,
+      "name": "s078",
+      "geometric_exponent": [
+        1,
+        3,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 79,
+      "name": "s079",
+      "geometric_exponent": [
+        1,
+        3,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 80,
+      "name": "s080",
+      "geometric_exponent": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "index": 81,
+      "name": "s081",
+      "geometric_exponent": [
+        2,
+        0,
+        0,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "index": 82,
+      "name": "s082",
+      "geometric_exponent": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 83,
+      "name": "s083",
+      "geometric_exponent": [
+        2,
+        0,
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 84,
+      "name": "s084",
+      "geometric_exponent": [
+        2,
+        0,
+        0,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 85,
+      "name": "s085",
+      "geometric_exponent": [
+        2,
+        0,
+        0,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 86,
+      "name": "s086",
+      "geometric_exponent": [
+        2,
+        0,
+        1,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 87,
+      "name": "s087",
+      "geometric_exponent": [
+        2,
+        0,
+        1,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 88,
+      "name": "s088",
+      "geometric_exponent": [
+        2,
+        0,
+        1,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 89,
+      "name": "s089",
+      "geometric_exponent": [
+        2,
+        0,
+        3,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 90,
+      "name": "s090",
+      "geometric_exponent": [
+        2,
+        0,
+        3,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 91,
+      "name": "s091",
+      "geometric_exponent": [
+        2,
+        0,
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 92,
+      "name": "s092",
+      "geometric_exponent": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "index": 93,
+      "name": "s093",
+      "geometric_exponent": [
+        2,
+        1,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "index": 94,
+      "name": "s094",
+      "geometric_exponent": [
+        2,
+        1,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 95,
+      "name": "s095",
+      "geometric_exponent": [
+        2,
+        1,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 96,
+      "name": "s096",
+      "geometric_exponent": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 97,
+      "name": "s097",
+      "geometric_exponent": [
+        2,
+        3,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 98,
+      "name": "s098",
+      "geometric_exponent": [
+        2,
+        3,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 99,
+      "name": "s099",
+      "geometric_exponent": [
+        2,
+        3,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 100,
+      "name": "s100",
+      "geometric_exponent": [
+        3,
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "index": 101,
+      "name": "s101",
+      "geometric_exponent": [
+        3,
+        0,
+        0,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "index": 102,
+      "name": "s102",
+      "geometric_exponent": [
+        3,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 103,
+      "name": "s103",
+      "geometric_exponent": [
+        3,
+        0,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 104,
+      "name": "s104",
+      "geometric_exponent": [
+        3,
+        0,
+        0,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 105,
+      "name": "s105",
+      "geometric_exponent": [
+        3,
+        0,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 106,
+      "name": "s106",
+      "geometric_exponent": [
+        3,
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 107,
+      "name": "s107",
+      "geometric_exponent": [
+        3,
+        0,
+        1,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 108,
+      "name": "s108",
+      "geometric_exponent": [
+        3,
+        0,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 109,
+      "name": "s109",
+      "geometric_exponent": [
+        3,
+        0,
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 110,
+      "name": "s110",
+      "geometric_exponent": [
+        3,
+        0,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 111,
+      "name": "s111",
+      "geometric_exponent": [
+        3,
+        0,
+        2,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 112,
+      "name": "s112",
+      "geometric_exponent": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "index": 113,
+      "name": "s113",
+      "geometric_exponent": [
+        3,
+        1,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "index": 114,
+      "name": "s114",
+      "geometric_exponent": [
+        3,
+        1,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 115,
+      "name": "s115",
+      "geometric_exponent": [
+        3,
+        1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 116,
+      "name": "s116",
+      "geometric_exponent": [
+        3,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "index": 117,
+      "name": "s117",
+      "geometric_exponent": [
+        3,
+        2,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "index": 118,
+      "name": "s118",
+      "geometric_exponent": [
+        3,
+        2,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 119,
+      "name": "s119",
+      "geometric_exponent": [
+        3,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "coefficient": 4,
+      "variables": [
+        0,
+        3,
+        4
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        0,
+        35,
+        117
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        0,
+        46,
+        114
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        0,
+        56,
+        110
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        0,
+        58,
+        108
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        0,
+        71,
+        97
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        0,
+        78,
+        90
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        1,
+        2,
+        5
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        1,
+        35,
+        116
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        1,
+        45,
+        114
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        1,
+        56,
+        109
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        1,
+        57,
+        108
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        1,
+        71,
+        96
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        1,
+        78,
+        89
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        2,
+        34,
+        118
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        2,
+        47,
+        113
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        2,
+        55,
+        111
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        2,
+        59,
+        107
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        2,
+        70,
+        98
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        2,
+        77,
+        91
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        3,
+        33,
+        118
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        3,
+        47,
+        112
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        3,
+        54,
+        111
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        3,
+        59,
+        106
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        3,
+        69,
+        98
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        3,
+        76,
+        91
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        4,
+        34,
+        116
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        4,
+        45,
+        113
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        4,
+        55,
+        109
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        4,
+        57,
+        107
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        4,
+        70,
+        96
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        4,
+        77,
+        89
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        5,
+        33,
+        117
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        5,
+        46,
+        112
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        5,
+        54,
+        110
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        5,
+        58,
+        106
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        5,
+        69,
+        97
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        5,
+        76,
+        90
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        6,
+        13,
+        18
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        6,
+        32,
+        117
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        6,
+        41,
+        115
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        6,
+        53,
+        111
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        6,
+        59,
+        105
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        6,
+        68,
+        97
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        6,
+        79,
+        85
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        7,
+        12,
+        19
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        7,
+        32,
+        116
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        7,
+        40,
+        115
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        7,
+        52,
+        111
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        7,
+        59,
+        104
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        7,
+        68,
+        96
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        7,
+        79,
+        84
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        8,
+        16,
+        20
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        8,
+        31,
+        118
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        8,
+        39,
+        115
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        8,
+        51,
+        110
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        8,
+        58,
+        103
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        8,
+        67,
+        98
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        8,
+        79,
+        83
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        9,
+        17,
+        21
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        9,
+        30,
+        118
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        9,
+        38,
+        115
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        9,
+        50,
+        109
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        9,
+        57,
+        102
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        9,
+        66,
+        98
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        9,
+        79,
+        82
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        10,
+        14,
+        22
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        10,
+        31,
+        116
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        10,
+        37,
+        115
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        10,
+        49,
+        110
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        10,
+        58,
+        101
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        10,
+        67,
+        96
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        10,
+        79,
+        81
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        11,
+        15,
+        23
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        11,
+        30,
+        117
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        11,
+        36,
+        115
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        11,
+        48,
+        109
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        11,
+        57,
+        100
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        11,
+        66,
+        97
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        11,
+        79,
+        80
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        12,
+        29,
+        119
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        12,
+        44,
+        113
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        12,
+        51,
+        108
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        12,
+        56,
+        103
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        12,
+        65,
+        99
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        12,
+        77,
+        88
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        13,
+        28,
+        119
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        13,
+        44,
+        112
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        13,
+        50,
+        108
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        13,
+        56,
+        102
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        13,
+        64,
+        99
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        13,
+        76,
+        88
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        14,
+        27,
+        119
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        14,
+        43,
+        114
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        14,
+        53,
+        107
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        14,
+        55,
+        105
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        14,
+        63,
+        99
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        14,
+        78,
+        87
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        15,
+        26,
+        119
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        15,
+        42,
+        114
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        15,
+        52,
+        106
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        15,
+        54,
+        104
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        15,
+        62,
+        99
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        15,
+        78,
+        86
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        16,
+        25,
+        119
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        16,
+        43,
+        112
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        16,
+        48,
+        107
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        16,
+        55,
+        100
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        16,
+        61,
+        99
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        16,
+        76,
+        87
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        17,
+        24,
+        119
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        17,
+        42,
+        113
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        17,
+        49,
+        106
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        17,
+        54,
+        101
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        17,
+        60,
+        99
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        17,
+        77,
+        86
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        18,
+        29,
+        116
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        18,
+        40,
+        113
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        18,
+        51,
+        104
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        18,
+        52,
+        103
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        18,
+        65,
+        96
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        18,
+        77,
+        84
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        19,
+        28,
+        117
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        19,
+        41,
+        112
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        19,
+        50,
+        105
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        19,
+        53,
+        102
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        19,
+        64,
+        97
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        19,
+        76,
+        85
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        20,
+        27,
+        116
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        20,
+        37,
+        114
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        20,
+        49,
+        105
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        20,
+        53,
+        101
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        20,
+        63,
+        96
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        20,
+        78,
+        81
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        21,
+        26,
+        117
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        21,
+        36,
+        114
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        21,
+        48,
+        104
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        21,
+        52,
+        100
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        21,
+        62,
+        97
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        21,
+        78,
+        80
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        22,
+        25,
+        118
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        22,
+        39,
+        112
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        22,
+        48,
+        103
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        22,
+        51,
+        100
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        22,
+        61,
+        98
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        22,
+        76,
+        83
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        23,
+        24,
+        118
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        23,
+        38,
+        113
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        23,
+        49,
+        102
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        23,
+        50,
+        101
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        23,
+        60,
+        98
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        23,
+        77,
+        82
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        24,
+        37,
+        48
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        24,
+        44,
+        110
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        24,
+        47,
+        105
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        24,
+        74,
+        90
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        24,
+        75,
+        85
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        25,
+        36,
+        49
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        25,
+        44,
+        109
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        25,
+        47,
+        104
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        25,
+        74,
+        89
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        25,
+        75,
+        84
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        26,
+        40,
+        50
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        26,
+        43,
+        111
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        26,
+        46,
+        103
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        26,
+        73,
+        91
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        26,
+        75,
+        83
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        27,
+        41,
+        51
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        27,
+        42,
+        111
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        27,
+        45,
+        102
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        27,
+        72,
+        91
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        27,
+        75,
+        82
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        28,
+        38,
+        52
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        28,
+        43,
+        109
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        28,
+        46,
+        101
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        28,
+        73,
+        89
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        28,
+        75,
+        81
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        29,
+        39,
+        53
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        29,
+        42,
+        110
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        29,
+        45,
+        100
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        29,
+        72,
+        90
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        29,
+        75,
+        80
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        30,
+        39,
+        108
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        30,
+        41,
+        107
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        30,
+        45,
+        54
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        30,
+        73,
+        88
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        30,
+        74,
+        87
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        31,
+        38,
+        108
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        31,
+        40,
+        106
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        31,
+        46,
+        55
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        31,
+        72,
+        88
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        31,
+        74,
+        86
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        32,
+        36,
+        107
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        32,
+        37,
+        106
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        32,
+        47,
+        56
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        32,
+        72,
+        87
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        32,
+        73,
+        86
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        33,
+        39,
+        104
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        33,
+        41,
+        101
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        33,
+        42,
+        57
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        33,
+        73,
+        84
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        33,
+        74,
+        81
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        34,
+        38,
+        105
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        34,
+        40,
+        100
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        34,
+        43,
+        58
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        34,
+        72,
+        85
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        34,
+        74,
+        80
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        35,
+        36,
+        103
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        35,
+        37,
+        102
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        35,
+        44,
+        59
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        35,
+        72,
+        83
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        35,
+        73,
+        82
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        36,
+        65,
+        95
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        36,
+        70,
+        94
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        37,
+        64,
+        95
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        37,
+        69,
+        94
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        38,
+        63,
+        95
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        38,
+        71,
+        93
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        39,
+        62,
+        95
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        39,
+        71,
+        92
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        40,
+        61,
+        95
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        40,
+        69,
+        93
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        41,
+        60,
+        95
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        41,
+        70,
+        92
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        42,
+        67,
+        94
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        42,
+        68,
+        93
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        43,
+        66,
+        94
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        43,
+        68,
+        92
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        44,
+        66,
+        93
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        44,
+        67,
+        92
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        45,
+        61,
+        94
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        45,
+        64,
+        93
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        46,
+        60,
+        94
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        46,
+        65,
+        92
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        47,
+        62,
+        93
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        47,
+        63,
+        92
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        48,
+        65,
+        89
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        48,
+        70,
+        84
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        49,
+        64,
+        90
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        49,
+        69,
+        85
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        50,
+        63,
+        89
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        50,
+        71,
+        81
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        51,
+        62,
+        90
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        51,
+        71,
+        80
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        52,
+        61,
+        91
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        52,
+        69,
+        83
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        53,
+        60,
+        91
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        53,
+        70,
+        82
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        54,
+        67,
+        84
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        54,
+        68,
+        81
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        55,
+        66,
+        85
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        55,
+        68,
+        80
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        56,
+        66,
+        83
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        56,
+        67,
+        82
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        57,
+        61,
+        88
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        57,
+        64,
+        87
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        58,
+        60,
+        88
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        58,
+        65,
+        86
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        59,
+        62,
+        87
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 3,
+      "variables": [
+        59,
+        63,
+        86
+      ],
+      "family": "C3"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        60,
+        81,
+        100
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        61,
+        80,
+        101
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        62,
+        84,
+        102
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        63,
+        85,
+        103
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        64,
+        82,
+        104
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        65,
+        83,
+        105
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        66,
+        89,
+        106
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        67,
+        90,
+        107
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        68,
+        91,
+        108
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        69,
+        86,
+        109
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        70,
+        87,
+        110
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        71,
+        88,
+        111
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        72,
+        96,
+        112
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        73,
+        97,
+        113
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        74,
+        98,
+        114
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        75,
+        99,
+        115
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": 4,
+      "variables": [
+        76,
+        92,
+        116
+      ],
+      "family": "C6_with_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        77,
+        93,
+        117
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        78,
+        94,
+        118
+      ],
+      "family": "C6_without_5"
+    },
+    {
+      "coefficient": -4,
+      "variables": [
+        79,
+        95,
+        119
+      ],
+      "family": "C6_without_5"
+    }
+  ],
+  "polynomial": "3*C3 - 4*C6_without_5 + 4*C6_with_5",
+  "meaning": "gradient vanishing is the complete second-jet Hodge condition; higher orders are not settled"
+}

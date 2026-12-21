@@ -1,0 +1,13 @@
+{
+  "status": "all assertions passed",
+  "sympy": "1.14.0",
+  "centered_relation": "-5*a**2*(r - 1)*(2*a*r + e)*(r**4 + r**3 + r**2 + r + 1)/4",
+  "normalized_residue": "w^5 P/64",
+  "P_at_a_eta_over_2": "64 - 3*e**5/2",
+  "P_a_at_branch": "-25*e**4/2",
+  "P_e_at_branch": "-5*e**4/4",
+  "eta_derivative": "-(k*s**5 - 6)/(5*s**7)",
+  "cover_critical_value_check": "(46656*e**5 - k**6)/(46656*e**5)",
+  "independent_uncentered_check": true,
+  "scope": "polynomial identities only; geometric and valuation arguments in report"
+}

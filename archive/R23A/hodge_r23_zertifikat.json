@@ -1,0 +1,29 @@
+{
+  "sympy": "1.14.0",
+  "quadratic_relation": "verified in Q(k,s)",
+  "v11_k6": -262144,
+  "v11_numerator_squarefree": true,
+  "exceptional_gcd": "r - 1/6",
+  "base_double_cover_genus": {
+    "ordinary_b": 3,
+    "exceptional_b": 2,
+    "ordinary_s": 17,
+    "exceptional_s": 12
+  },
+  "A5_order_counts": {
+    "1": 1,
+    "2": 15,
+    "3": 20,
+    "5": 24
+  },
+  "RH_solutions_g_n2_n3_n5": [
+    [
+      0,
+      3,
+      1,
+      0
+    ]
+  ],
+  "source_factorization": "verified",
+  "scope": "symbolic identities and finite enumeration only; geometric proof in report"
+}

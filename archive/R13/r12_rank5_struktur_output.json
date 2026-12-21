@@ -1,0 +1,154 @@
+{
+  "all_exact_assertions_passed": true,
+  "source_matrices": "r05_monodromy_ergebnisse.json",
+  "isotropic_plane": [
+    [
+      "-1",
+      "0"
+    ],
+    [
+      "3",
+      "-1"
+    ],
+    [
+      "-3",
+      "3"
+    ],
+    [
+      "1",
+      "-3"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "witt_basis_columns": [
+    [
+      "-1",
+      "0",
+      "97/2592",
+      "-101/5184",
+      "5/18"
+    ],
+    [
+      "3",
+      "-1",
+      "-593/5184",
+      "715/10368",
+      "-65/72"
+    ],
+    [
+      "-3",
+      "3",
+      "223/1728",
+      "-275/3456",
+      "9/8"
+    ],
+    [
+      "1",
+      "-3",
+      "-389/5184",
+      "493/10368",
+      "-47/72"
+    ],
+    [
+      "0",
+      "1",
+      "83/5184",
+      "-109/10368",
+      "11/72"
+    ]
+  ],
+  "normalized_Gram": [
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "witt_index": 2,
+  "split_even_clifford_image_dimension": 16,
+  "connected_monodromy_Lie_dimension": 10,
+  "spin_weight_three_Hodge_types": [
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "rank_five_Hodge_types": [
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "adjoint_Hodge_grade_multiplicities": {
+    "-3": 1,
+    "-2": 1,
+    "-1": 2,
+    "0": 2,
+    "1": 2,
+    "2": 1,
+    "3": 1
+  },
+  "clifford_identity": "M(v)^2 = (z^2 + 2*x1*y1 + 2*x2*y2) I4",
+  "scope": "Exact rational algebra only. Analytic VHS and nonholomorphy arguments are proved in r12_rank5_struktur.md. No geometric realization of the Spin VHS or algebraicity theorem is asserted."
+}

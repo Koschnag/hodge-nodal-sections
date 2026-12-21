@@ -1,0 +1,134 @@
+{
+  "status": "all exact assertions passed",
+  "paired_chart": {
+    "forms": [
+      "x*y",
+      "a*x*y + x**2 + y**2",
+      "-a*x*y + x**2 + y**2",
+      "b*x*y + c*y**2 + x**2",
+      "-b*x*y + c*y**2 + x**2"
+    ],
+    "normalized_odd_vectors": [
+      [
+        "1",
+        "2*a**2 + 4",
+        "a**4/5 + 4*a**2 + 6",
+        "2*a**2 + 4",
+        "1"
+      ],
+      [
+        "1",
+        "2*b**2 + 4*c",
+        "b**4/5 + 4*b**2*c + 6*c**2",
+        "2*c**2*(b**2 + 2*c)",
+        "c**4"
+      ]
+    ],
+    "necessary_pure_relation_conditions": [
+      "c^4=1",
+      "b^2+2c=a^2+2=S",
+      "(c^2-1)S=0"
+    ],
+    "necessary_product_conditions": [
+      "c^2=1",
+      "S=1+c"
+    ],
+    "central_difference": "-2*(c - 1)*(-8*S + 3*c + 3)/5",
+    "conclusion": "No full-support five-power relation together with nonzero product weight in this paired chart. c=1 violates pairwise distinctness; c=-1 forces the pure relation to four support."
+  },
+  "involution_lift": {
+    "verified_symbolic_representations": [
+      {
+        "kappa": 1,
+        "permutation": [
+          0,
+          2,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "kappa": 1,
+        "permutation": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "kappa": -1,
+        "permutation": [
+          0,
+          2,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "kappa": -1,
+        "permutation": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ]
+      }
+    ],
+    "scope": "General linear-algebra/geometric proof in accompanying note. Symbolic checks verify both permutation types and both characters; not formal verification of the full theorem."
+  },
+  "ulas_family": {
+    "forms": [
+      "x*y",
+      "t*x**2 + t*y**2 + x*y*(t**2 - 1)",
+      "t*x**2 + t*y**2 - x*y*(t**2 - 1)",
+      "t*x**2 - t*y**2 - x*y*(t**2 + 1)",
+      "t*x**2 - t*y**2 + x*y*(t**2 + 1)"
+    ],
+    "pure_relation": [
+      "64*t**2*(1 - t**8)",
+      "t**2 + 1",
+      "-t**2 - 1",
+      "t**2 - 1",
+      "1 - t**2"
+    ],
+    "annihilating_functional": "L(H)=t^2 H_3-2(t^4+1)H_1",
+    "product_obstruction": "-4*t**4*(t**4 + 1)",
+    "discriminants": [
+      "1",
+      "(t**2 - 2*t - 1)*(t**2 + 2*t - 1)",
+      "(t**2 - 2*t - 1)*(t**2 + 2*t - 1)",
+      "t**4 + 6*t**2 + 1",
+      "t**4 + 6*t**2 + 1"
+    ],
+    "resultants": [
+      "t**2",
+      "t**2",
+      "-t**2",
+      "-t**2",
+      "4*t**2*(t - 1)**2*(t + 1)**2",
+      "8*t**4",
+      "8*t**4",
+      "8*t**4",
+      "8*t**4",
+      "-4*t**2*(t**2 + 1)**2"
+    ],
+    "open_fixture": {
+      "t": 2,
+      "form_rank": 3,
+      "pure_power_rank": 4,
+      "full_support": true,
+      "ten_distinct_roots": true
+    }
+  },
+  "limits": [
+    "No classification of all full-support five-term identities.",
+    "No new nonsymmetric conic family.",
+    "Chow conclusion depends on the earlier R31/R32 theorems.",
+    "No Hodge conjecture conclusion."
+  ]
+}

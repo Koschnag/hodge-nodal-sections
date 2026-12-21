@@ -1,0 +1,59 @@
+{
+  "status": "all exact assertions and direct ideal certificates passed",
+  "equations": [
+    "-32*c**4 + 4*c**3*k + 32*c**3 + 12*c**2*k - c*k**2 - 12*c*k",
+    "-32*c**4 + 8*c**3*k + 12*c**2*k + 32*c**2 - 2*c*k**2 - 12*c*k + k**2 - 4*k",
+    "-16*c**4 + 4*c**3*k + 12*c**2*k - c*k**2 - 12*c*k + 16*c + k**2 - 4*k"
+  ],
+  "ideal_generators": [
+    "c**2 - c",
+    "k**2 - 4*k"
+  ],
+  "bezout_rows": [
+    [
+      "-13*c**3/48 + 5*c**2*k/96 - 5*c**2/24 + c*k**2/256 + 7*c*k/64 + 5*c/24 - k**2/256 + 11/96",
+      "13*c**3/48 - 7*c**2*k/384 - c**2/16 - c*k**2/512 - 13*c*k/128 - 11*c/96 + k**2/512 - k/24 + 1/16",
+      "c*k/192 - c/16 - k**2/512 + k/24 - 1/16"
+    ],
+    [
+      "-17*c**3/3 + 7*c**2*k/6 - 14*c**2/3 + c*k**2/16 + 9*c*k/4 + 11*c/3 - k**2/16 + 5/3",
+      "17*c**3/3 - 11*c**2*k/24 - c**2 - c*k**2/32 - 15*c*k/8 - 5*c/3 + k**2/32 - 13*k/12 + 1",
+      "-c*k/12 - 2*c - k**2/32 + 13*k/12"
+    ]
+  ],
+  "complementary_chart_equations": [
+    "-k**2 + 4*k",
+    "-2*k**2 + 8*k",
+    "-k**2 + 4*k"
+  ],
+  "survivors_all_support_four": [
+    {
+      "S": "z",
+      "Q": "4*z**2 + 4*z + 4",
+      "pair_sum_coefficients": [
+        0,
+        -32,
+        32
+      ]
+    },
+    {
+      "S": "z + 1",
+      "Q": "4*z**2 + 4*z + 4",
+      "pair_sum_coefficients": [
+        32,
+        32,
+        0
+      ]
+    },
+    {
+      "S": "1",
+      "Q": "4*z**2 + 4*z + 4",
+      "pair_sum_coefficients": [
+        -32,
+        0,
+        32
+      ]
+    }
+  ],
+  "scope": "Characteristic zero, ten distinct roots, form span three, pure fifth-power span four, unique full-support-five relation, product in that span. Any shape involution whose permutation is a single transposition is impossible. The quotient-basis normalization is not asserted to lift to a PGL2 reparametrization."
+}

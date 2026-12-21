@@ -1,0 +1,45 @@
+{
+  "iteration": "R37-M",
+  "research_date": "2026-12-05",
+  "new_verified_claim": "Under ten distinct projective roots, form rank three, fifth-power rank four, unique full-support relation and product-span, the specified monic even-fixed six-parameter family has c+e!=0. No pivot condition is needed for this subbranch exclusion.",
+  "stronger_new_lemma": "For e=-c and a*b*c*(h-d)!=0, a fifth-power relation with nonzero last two coefficients plus product-span forces one of g3,g4 to equal g1 or g2; no power-rank condition is needed.",
+  "exceptional_necessary_locus": [
+    "s=d+h",
+    "s^2+2*s+4=0",
+    "b^2=c^2=3",
+    "a=4+3*s/2",
+    "d*h=s-1",
+    "{d,h}={1,s-1}"
+  ],
+  "historical_dependencies": [
+    "R34 section 3.2 for c=e=0",
+    "R34 section 3.4 for h=d,e=-c"
+  ],
+  "saturation_decided": "(I6+<c+e>):S^infinity=(1)",
+  "not_decided": [
+    "I6:S^infinity",
+    "c+e!=0 complement",
+    "other rank patches",
+    "nonmonic coefficient boundaries",
+    "general seven-parameter locus",
+    "general rational Hodge conjecture"
+  ],
+  "verification": {
+    "secant_assertions": 50,
+    "independent_audit_assertions": 110,
+    "input_assertions": 145,
+    "preparation_assertions": 5,
+    "exact_ideal_memberships": 9,
+    "all_four_final_programs_exit_zero": true,
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "formal_proof_assistant": false
+  },
+  "source_input_sha256": "7ab408ca45c98bef95047bc1cc19600b96a942cecacd5492ff627141ac295696",
+  "next_system_sha256": "43b1b3e8f80510754a728d826c3fb4e43ba24d0c71814632973a2a9e784b924c",
+  "primary_sources": [
+    "https://stacks.math.columbia.edu/tag/00FV",
+    "https://arxiv.org/pdf/2401.17369"
+  ],
+  "next_test": "Saturate the same fourteen even-fixed equations by the original twenty nonzero factors and c+e; provide an exact unit certificate or an exact admissible point/component."
+}

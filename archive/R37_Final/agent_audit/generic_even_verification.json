@@ -1,0 +1,24 @@
+{
+  "status": "PASS: independent exact coefficient and cancellation audit",
+  "rows": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "degrees": [
+    22,
+    23,
+    22,
+    21
+  ],
+  "counts": [
+    838,
+    1053,
+    860,
+    681
+  ],
+  "equivalence": "On the recorded generic open branch, four equations are equivalent to Fsym lying in span of (U+aV)^5 and E1(B).",
+  "support_caution": "The first reconstructed coefficient is nonzero for full r0. The coefficient of E1 is proportional to r1+r2 and is allowed to be zero.",
+  "scope": "No emptiness, existence, or saturation result is asserted by this verifier."
+}

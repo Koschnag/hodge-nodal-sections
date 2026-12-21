@@ -1,0 +1,198 @@
+{
+  "status": "all assertions passed",
+  "rank6_nonzero": 306,
+  "rank6_zero": 141,
+  "kernel6": 120,
+  "pattern_counts": [
+    {
+      "partition": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "residues": [
+        2
+      ],
+      "count": 1
+    },
+    {
+      "partition": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "residues": [
+        2
+      ],
+      "count": 30
+    },
+    {
+      "partition": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "residues": [
+        2
+      ],
+      "count": 90
+    },
+    {
+      "partition": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "residues": [
+        2
+      ],
+      "count": 20
+    },
+    {
+      "partition": [
+        3,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "residues": [
+        1
+      ],
+      "count": 60
+    },
+    {
+      "partition": [
+        3,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "residues": [],
+      "count": 120
+    },
+    {
+      "partition": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "residues": [
+        0
+      ],
+      "count": 15
+    },
+    {
+      "partition": [
+        4,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "residues": [
+        1
+      ],
+      "count": 60
+    },
+    {
+      "partition": [
+        4,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "residues": [
+        0
+      ],
+      "count": 30
+    }
+  ],
+  "apolar_hilbert_0_to_6_nonzero": [
+    1,
+    6,
+    21,
+    56,
+    126,
+    246,
+    306
+  ],
+  "apolar_hilbert_0_to_6_fermat": [
+    1,
+    6,
+    21,
+    50,
+    90,
+    126,
+    141
+  ],
+  "ci_rank6": {
+    "(1, 1, 1)": 19,
+    "(1, 1, 2)": 32,
+    "(1, 1, 3)": 37,
+    "(1, 2, 2)": 54,
+    "(1, 2, 3)": 62,
+    "(1, 3, 3)": 71,
+    "(2, 2, 2)": 92,
+    "(2, 2, 3)": 106,
+    "(2, 3, 3)": 122,
+    "(3, 3, 3)": 141
+  },
+  "obstruction_products": [
+    [
+      [
+        0,
+        1,
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ]
+    ],
+    [
+      [
+        0,
+        2,
+        [
+          6,
+          6,
+          6,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  ],
+  "obstruction_unordered_triples": {
+    "(3, 3, 3, 3, 3, 3)": 240,
+    "(6, 6, 6, 0, 0, 0)": 40
+  },
+  "obstruction_residue_coefficient": "psi**2/3",
+  "limit": "Checks combinatorial polynomial identities and ranks; not a rational Hodge point or algebraic cycle certificate."
+}

@@ -1,0 +1,21 @@
+{
+  "all_exact_checks_passed": true,
+  "operator_theta4": "T**4*z**2 - 2*T**4*z + T**4 + 4*T**3*z**2 - 4*T**3*z + 427*T**2*z**2/72 - 337*T**2*z/72 + 139*T*z**2/36 - 193*T*z/72 + 715*z**2/768 - 755*z/1296",
+  "operator_theta5": "-T**5*z + T**5 - 5*T**4*z/2 - 85*T**3*z/36 - 25*T**2*z/24 - 137*T*z/648 - 5*z/324",
+  "bogner_reiter_specialization_matches": true,
+  "exterior_square_identity_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "exterior_square_image_rank_at_z2": 5,
+  "correct_frobenius_y0_z1": "755/1296",
+  "correct_frobenius_log_regular_z1": "227/648",
+  "correct_wronskian_z1": "491/324",
+  "dm_as_printed_frobenius_y0_z1": "757/1296",
+  "dm_as_printed_wronskian_z1": "245/162",
+  "scope": "Exact rational differential-module identity only; no new Hodge point or algebraic correspondence."
+}

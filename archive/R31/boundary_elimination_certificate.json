@@ -1,0 +1,71 @@
+{
+  "status": "all exact assertions passed",
+  "scope": "a1=0, a2*a3 != 0, smooth conics in the explicit original Walcher chart; a2=0 follows by pair exchange",
+  "normalization": {
+    "lambda": "a3^5",
+    "beta": "eta*a2*a3^2",
+    "alpha": "a2^5",
+    "q": "a3^2*u",
+    "h": "a3*v",
+    "D": "lambda^2",
+    "k": "lambda*h",
+    "eta5": "beta^5/(D*alpha)"
+  },
+  "q_equation": "5*q**2 - 10*q + 1",
+  "beta": "-(140*k*q - 260*k + 5*q + 1)/16",
+  "D_w": "-5*k*(76*k*q - 148*k + 3*q - 1)/64",
+  "linear_equations": {
+    "H": "-10*k*q + 18*k - 3*q",
+    "A": "-5*k*(6880*k**2*q - 13024*k**2 + 76*k*q - 164*k + 7*q - 1)/256",
+    "e": "-k*(140*k*q - 260*k + 5*q + 33)/16",
+    "C": "-5*k**2*(52080*k**2*q - 98640*k**2 + 2560*k*q - 4896*k + 25*q - 23)/1024"
+  },
+  "resultant": "H*C-e*A = -5*k^2*C3/1024",
+  "C3": "460800*k**3*q - 872960*k**3 + 79600*k**2*q - 150800*k**2 + 120*k*q - 184*k - 7*q + 5",
+  "factorization": "C3=(180*q-341)*(8*k-9*q+1)*Q2/2 modulo q^2-2q+1/5",
+  "Q2": "640*k**2 + k*(820*q + 20) - 185*q + 19",
+  "singular_factor": "k=(9q-1)/8 gives 4*q*D*w-k^2=0",
+  "eta5_polynomial": "180249344*z**4 - 88422411088*z**3 + 3246872530979*z**2 - 11502201690*z + 360855",
+  "eta5_polynomial_degree": 4,
+  "eta5_squarefree": true,
+  "branches": [
+    {
+      "q": "2*sqrt(5)/5 + 1",
+      "quadratic": "640*k**2 + k*(328*sqrt(5) + 840) - 166 - 74*sqrt(5)",
+      "beta": "15*k/2 + sqrt(5)*(-7*k/2 - 1/8) - 3/8",
+      "D": "155*k/256 + sqrt(5)*(35/1024 - 157*k/256) + 69/1024",
+      "w": "76*k/11 + sqrt(5)*(2 - 92*k/55) + 27/5",
+      "alpha": "-1603*k/484 + sqrt(5)*(971*k/605 + 401/1760) + 493/1760",
+      "smoothness_numerator": "-27*k/8 + sqrt(5)*(51/320 - 5*k/4) + 23/64",
+      "eta5": "-1286855*k/1012 + sqrt(5)*(581849*k/1012 + 44995/8096) + 18259/736",
+      "eta5_polynomial": "z**2 + z*(-1985771/8096 + 743319*sqrt(5)/8096) + 2511*sqrt(5)/89056 + 6885/89056",
+      "unit_resultants": {
+        "beta": "30*(-sqrt(5) - 1)",
+        "D": "5*(-205 - 89*sqrt(5))/256",
+        "alpha": "69*(-229 + 149*sqrt(5))/242",
+        "smoothness_numerator": "(-9557*sqrt(5) - 21370)/8",
+        "H": "64*(40*sqrt(5) + 97)"
+      }
+    },
+    {
+      "q": "1 - 2*sqrt(5)/5",
+      "quadratic": "640*k**2 + k*(840 - 328*sqrt(5)) - 166 + 74*sqrt(5)",
+      "beta": "15*k/2 + sqrt(5)*(7*k/2 + 1/8) - 3/8",
+      "D": "155*k/256 + sqrt(5)*(157*k/256 - 35/1024) + 69/1024",
+      "w": "76*k/11 + sqrt(5)*(92*k/55 - 2) + 27/5",
+      "alpha": "-1603*k/484 + sqrt(5)*(-971*k/605 - 401/1760) + 493/1760",
+      "smoothness_numerator": "-27*k/8 + sqrt(5)*(5*k/4 - 51/320) + 23/64",
+      "eta5": "-1286855*k/1012 + sqrt(5)*(-581849*k/1012 - 44995/8096) + 18259/736",
+      "eta5_polynomial": "z**2 + z*(-1985771/8096 - 743319*sqrt(5)/8096) - 2511*sqrt(5)/89056 + 6885/89056",
+      "unit_resultants": {
+        "beta": "30*(-1 + sqrt(5))",
+        "D": "5*(-205 + 89*sqrt(5))/256",
+        "alpha": "69*(-149*sqrt(5) - 229)/242",
+        "smoothness_numerator": "(-21370 + 9557*sqrt(5))/8",
+        "H": "64*(97 - 40*sqrt(5))"
+      }
+    }
+  ],
+  "conclusion": "Exactly four nonzero eta^5 values (and twenty eta values) admit smooth conics in this boundary chart; none has eta^5=1. In particular no family exists over a nonconstant eta(s).",
+  "sufficiency": "For each reconstructed (q,k,D,w,alpha,beta), choose a3 with a3^10=D, lambda=a3^5 and h=k/lambda. For each eta with eta^5=beta^5/(D*alpha), choose a2=beta/(eta*a3^2); then a2^5=alpha. Set u=q/a3^2,v=h/a3. The verified coefficient identities give F=Q*C and the verified unit determinant gives smoothness."
+}

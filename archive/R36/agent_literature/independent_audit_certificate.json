@@ -1,0 +1,10 @@
+{
+  "status": "exact identities verified over QQ",
+  "endpoint_product_relation": "c+e=5*(d-1+2*c^2-2*b^2)*lambda3 after lambda4=0",
+  "consequence_on_c_plus_e_nonzero": "Delta!=0; d^5=h^5=1; if d=1 and h!=1 swap f3,f4",
+  "minimal_hypotheses_audit": "pairwise nonproportional fi, all pure relation coefficients nonzero, product lies in pure span; rank4 and ten distinct roots not used",
+  "cyclotomic_certificates": "separate agent certificates; not recomputed by this script",
+  "paired_endpoint_condition": "d^4=1 then d^2=1; S=b^2+2=c^2+2d=1+d",
+  "remaining_proof_dependency": "exact cyclotomic product certificates for k=0,1,2,3,4",
+  "source": "Ulas arXiv:2401.17369v1, section3 pages3-4; used only for comparison, not for proof"
+}

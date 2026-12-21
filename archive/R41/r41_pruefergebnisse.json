@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "theorem": "one repeated b-pair: rank(first 5 coefficient rows of 4 powers) exactly 3 iff two explicit equations",
+  "minor_rows_0_1_2": "25*C*(u - v)",
+  "minor_rows_0_1_2_3": "-250*C*E*(u - v)*(C**2 - E**2 + 2*W - 2*Z)",
+  "kernel_vector": [
+    "(C - E)*(-3*C*E + T - 2*v)",
+    "(C - E)*(3*C*E - T + 2*u)",
+    "E*(2*u - 2*v)",
+    "C*(-2*u + 2*v)"
+  ],
+  "kernel_residual_rows_0_through_4": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "-5*(C - E)*(u - v)*(3*C**3*E + 3*C**2*E**2 + 3*C*E**3 - 4*C*E*T + 6*C*E*u + 6*C*E*v + T**2 - 2*T*u - 2*T*v + 4*u*v)"
+  ],
+  "second_polynomial": "3*C**3*E + 3*C**2*E**2 + 3*C*E**3 - 4*C*E*T + 6*C*E*u + 6*C*E*v + T**2 - 2*T*u - 2*T*v + 4*u*v",
+  "example": {
+    "R38_coordinates": {
+      "ell": "2",
+      "b2": "-3",
+      "d2": "-57/44",
+      "b3": "-2",
+      "d3": "1/4",
+      "b4": "-1",
+      "d4": "-11/4"
+    },
+    "sheared_coordinates": {
+      "u": "-1/4",
+      "v": "-39/11",
+      "C": "1",
+      "E": "2",
+      "W": "-1/2",
+      "Z": "-2",
+      "T": "0"
+    },
+    "original_46_open_geometric_factors_nonzero": true,
+    "R38_pivot": "3625/44",
+    "first_five_four_power_matrix_rank": 3,
+    "full_eleven_five_power_matrix_rank": 5,
+    "full_five_by_five_minor_rows": [
+      0,
+      1,
+      2,
+      5,
+      6
+    ],
+    "full_five_by_five_minor": "-31591875/1936"
+  },
+  "prior_R38_json_sha256": "9a3f852f12adf650ef015e13515e02c2368555817e45eec3d371da720c1ca20f",
+  "limits": "No decision of the full seven-variable ideal or original Hodge problem."
+}

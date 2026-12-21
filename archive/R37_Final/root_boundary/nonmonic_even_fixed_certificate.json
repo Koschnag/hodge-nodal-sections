@@ -1,0 +1,37 @@
+{
+  "status": "all exact identities verified",
+  "field": "QQ",
+  "forms": [
+    "a*y**2 + x**2",
+    "b*x*y + x**2 + y**2",
+    "-b*x*y + x**2 + y**2",
+    "c*x*y + x**2",
+    "e*y**2 + x*y"
+  ],
+  "odd_quartics": [
+    "B**2*U**2*V**2 + 10*B*U*V*(U + V)**2 + 5*(U + V)**4",
+    "C**2*U**2*V**2 + 10*C*U**3*V + 5*U**4",
+    "5*E**2*V**4 + 10*E*U*V**3 + U**2*V**2"
+  ],
+  "product_odd_divided_by_xy": "(U + V*a)*(U + V*c*e)*(-B*U*V + (U + V)**2)",
+  "normalized_pure_odd_coefficients": [
+    "0",
+    "10*(B - C + 2)",
+    "(B**2*E**2 + 20*B*E**2 - C**2*E**2 + 30*E**2 - 1)/E**2",
+    "10*(B*E + 2*E - 1)/E",
+    "0"
+  ],
+  "necessary_f": "B**2 - 12*B - 22",
+  "necessary_g": "3*B + 2",
+  "remainder_determinant": "-80*B**2*(B + 2*C - 2)",
+  "unit_identity": "((3*B-38)*(3*B+2)-9*(B**2-12*B-22))/122 = 1",
+  "nonzero_factors_used": [
+    "b",
+    "c",
+    "e",
+    "r3",
+    "r4"
+  ],
+  "coverage_scope": "Excludes the only genuinely remaining nonmonic chart after the complete monic case and the odd-fixed xy case have been established. Does not itself reprove those prior cases.",
+  "no_groebner_or_numeric_method": true
+}

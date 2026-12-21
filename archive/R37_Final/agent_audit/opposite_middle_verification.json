@@ -1,0 +1,12 @@
+{
+  "status": "PASS: exact QQ expansion certificate and endpoint proof identities",
+  "branch": "e=-c in the monic six-parameter even-fixed family on Delta6!=0",
+  "opposite_middle_conclusion": "h!=d is impossible; h=d has a nontrivial shape involution and is excluded by R34 under its recorded ten-root, rank4, full-support assumptions",
+  "bezout_target": "C*(d-1)*(h-1)",
+  "bezout_generators": 6,
+  "bezout_multiplier_terms": 1706,
+  "minimal_hypotheses_for_h_ne_d": "a!=0, c!=0, q=B-C-2d+2!=0, nonzero pure coefficients r3,r4, P in span of powers; pure relation implies Hh in span H1,Hd",
+  "rank4_link": "Delta6!=0 gives independence of the first four fifth-power columns; the full-support pure relation then gives rank exactly4",
+  "external_dependency": "R34-M shape-group-triviality theorem for the h=d endpoint only; no new literature theorem used",
+  "not_claimed": "No exclusion of e+c!=0, no conclusion outside the chart, no general Hodge result"
+}

@@ -1,0 +1,169 @@
+{
+  "Hesse_discriminant_factorization": true,
+  "both_three_conic_factorizations": true,
+  "base_intersections_in_u_v": [
+    {
+      "u": "-I",
+      "v": -1,
+      "jacobian": "4"
+    },
+    {
+      "u": "I",
+      "v": 1,
+      "jacobian": "-4"
+    }
+  ],
+  "actual_base_intersections": 36,
+  "nodes_per_component_pair": 144,
+  "total_torus_nodes": 432,
+  "raw_defect_characters": [
+    [
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      2,
+      3,
+      5
+    ],
+    [
+      2,
+      5,
+      3
+    ],
+    [
+      4,
+      1,
+      5
+    ],
+    [
+      4,
+      3,
+      5
+    ],
+    [
+      4,
+      5,
+      1
+    ],
+    [
+      4,
+      5,
+      3
+    ]
+  ],
+  "canonical_twist": [
+    0,
+    -1,
+    -1
+  ],
+  "adjoint_defect_characters": [
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      4
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      4,
+      0,
+      4
+    ],
+    [
+      4,
+      2,
+      4
+    ],
+    [
+      4,
+      4,
+      0
+    ],
+    [
+      4,
+      4,
+      2
+    ]
+  ],
+  "four_component_difference_systems": [
+    [
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        4,
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        4,
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        4,
+        4,
+        2
+      ]
+    ]
+  ],
+  "C_square": 36,
+  "degree_of_E_dual_on_C": 12,
+  "degree_of_pairwise_component_curve": 48,
+  "h_times_D_squared": -144,
+  "sum_torus_node_local_charge_squares": 864,
+  "sum_vertex_local_charge_squares": 0,
+  "pushforward_square": 576,
+  "component_difference_gram_determinant": 248832,
+  "all_eight_block_gram_determinant": 3833759992447475122176,
+  "mixed_000222_projection": "OPEN; not implied by the nonzero norm or K-character support",
+  "scope": "Exact algebra and pairing arithmetic; the geometric comparison proof is in the companion note."
+}

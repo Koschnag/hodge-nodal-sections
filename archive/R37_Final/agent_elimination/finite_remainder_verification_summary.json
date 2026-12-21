@@ -1,0 +1,10 @@
+{
+  "status": "all exact identities verified",
+  "field": "QQ",
+  "remainder_determinant": "80*B**2*(d**2 - 1)*(B*(d**2 + 1) + 2*C - 2*(d - 1)**2)",
+  "mixed_branch_final_obstruction": 4096,
+  "finite_i_certificate_sha256": "276b018d19b7de2fb1e2000c1ae140e7cbf69dd3b4496204b58b49be3516c14c",
+  "finite_i_multiplier_terms": 579,
+  "finite_i_max_multiplier_degree": 19,
+  "no_groebner_method_used_by_verifier": true
+}

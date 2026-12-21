@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact QQ polynomial identities",
+  "pivot_determinant": "50*b*(2*b**2 - 2*c**2 - d + 1)",
+  "product_endpoint_identity": "c+e=5*(d+2*c^2-1-2*b^2)*lambda_3",
+  "singular_pivot_identity": "R2-5*(1+2*b^2)*R0=5*((r3+r4)*a+r4*(h-d)) on e=-c",
+  "vandermonde_d_h_one": "-1000*b*(-b**2 + c**2)*(-b**2 + e**2)*(-c + e)",
+  "r35_residuals_matched": true,
+  "no_full_relation_or_product_existence_claim": true
+}

@@ -1,0 +1,62 @@
+{
+  "status": "all five direct polynomial identities verified",
+  "field": "QQ",
+  "forms": [
+    "x*y",
+    "b*x*y + x**2 + y**2",
+    "-b*x*y + x**2 + y**2",
+    "c*x*y + d*y**2 + x**2",
+    "e*x*y + h*y**2 + x**2"
+  ],
+  "delta": "50*b*(2*b**2 - 2*c**2 - d + 1)",
+  "product_last_residual": "10*b*(c + e)*(d - 1)*(d**4 + d**3 + d**2 + d + 1)",
+  "schur_necessity_without_inverting_delta_verified": true,
+  "certificate_scope": "If d is a primitive fifth root and h^5=1, the necessary product Schur residuals imply c+e=0. Coefficients and all identities are rational. This is a necessary-condition exclusion certificate, not a witness of existence.",
+  "cases": [
+    {
+      "k": 0,
+      "h": "1",
+      "identity_verified": true,
+      "file": "cyclo_k0_compact.json",
+      "sha256": "5dcfcc83fb39f42d0bd4ba7689ce6ae0a6defbe517f328c0afca87b001ad01e9",
+      "multiplier_terms": 108,
+      "max_multiplier_total_degree": 7
+    },
+    {
+      "k": 1,
+      "h": "d",
+      "identity_verified": true,
+      "file": "cyclo_k1_compact.json",
+      "sha256": "1b3a572061f7f36f282c3bd8272a2efbe8caa52a22a41627ba172508409110b2",
+      "multiplier_terms": 88,
+      "max_multiplier_total_degree": 6
+    },
+    {
+      "k": 2,
+      "h": "d**2",
+      "identity_verified": true,
+      "file": "cyclo_k2_compact.json",
+      "sha256": "525d6b9cb165147f095fc60e4821274d59dcc5b07e81c509d357b983d9985ca8",
+      "multiplier_terms": 117,
+      "max_multiplier_total_degree": 7
+    },
+    {
+      "k": 3,
+      "h": "d**3",
+      "identity_verified": true,
+      "file": "cyclo_k3_compact.json",
+      "sha256": "ae1ad648e6ebc066987207f0e24bfe09384784c927d52c78827fdc63bbe6acb7",
+      "multiplier_terms": 117,
+      "max_multiplier_total_degree": 7
+    },
+    {
+      "k": 4,
+      "h": "d**4",
+      "identity_verified": true,
+      "file": "cyclo_k4_compact.json",
+      "sha256": "3e1eee9b6c91568f4ba63db1e3be6dabdeac3c031deda1ba73fa7510959e7608",
+      "multiplier_terms": 121,
+      "max_multiplier_total_degree": 7
+    }
+  ]
+}

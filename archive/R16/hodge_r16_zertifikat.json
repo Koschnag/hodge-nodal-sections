@@ -1,0 +1,36 @@
+{
+  "round": "R16",
+  "sympy_version": "1.14.0",
+  "first_hypergeometric_coefficients": [
+    "1/720",
+    "4/315",
+    "81/2240",
+    "64/945",
+    "625/6048"
+  ],
+  "scaled_variable": "y=psi/d1; kappa=d1**6",
+  "p_of_y": "963*kappa*y**7/2240 - 1728*y**7 + 216*y**5 - 72*y**3 + 9*y",
+  "z_of_y": "-151*kappa*y**5/2520 + 384*y**5 - 48*y**3 + 24*y + 1/y",
+  "y_of_p": "-p**7*(107*kappa - 10752000)/10713850560 + 56*p**5/19683 + 8*p**3/729 + p/9",
+  "z_of_p_through_degree_5": "-7*kappa*p**5/34012224 + 640*p**5/59049 + 40*p**3/729 + 16*p/9 + 9/p",
+  "transcendental_coefficient_multiplier": "-7/34012224",
+  "rational_coordinate_change_invertible": true,
+  "normalized_geometric_norm": "16*p**2/27 + z**2/6 - 16",
+  "local_monodromy_involutive_and_isometric": true,
+  "local_monodromy_characteristic_polynomial": "(qvar - 1)**4*(qvar + 1)",
+  "indicial_polynomial_at_psi_1": "-3*rho*(rho - 3)*(rho - 2)*(rho - 1)*(2*rho - 3)",
+  "integral_norm_of_108_alpha": "1944",
+  "five_fermat_jet_coefficients": [
+    1,
+    6,
+    72,
+    1296,
+    31104
+  ],
+  "all_exact_assertions_passed": true,
+  "limits": [
+    "No rational point has been certified or excluded by this series alone.",
+    "CDK, the Gamma-value transcendence theorem and analytic continuation are not formalized.",
+    "No proof or counterexample of the general rational Hodge conjecture is claimed."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "all exact assertions passed",
+  "H_order": 125,
+  "G_order": 15000,
+  "prime_order_2_3_elements_conjugated": {
+    "2": 425,
+    "3": 500
+  },
+  "involution_projection_types": {
+    "transposition": 50,
+    "double_transposition": 375
+  },
+  "twisted_five_cycles_checked": 3000,
+  "fixed_eigenpoints_checked": 15000,
+  "five_cycle_phase_conjugacy_classes": 5,
+  "five_cycle_class_sizes": {
+    "0": 25,
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+  },
+  "five_cycle_fixed_point_condition": "eta*zeta^theta=1; hence eta^5=1",
+  "pure_phase_group_sizes": [
+    [
+      1,
+      3,
+      1
+    ],
+    [
+      2,
+      1,
+      2
+    ]
+  ],
+  "surviving_pure_phase_group_sizes": [
+    2,
+    1,
+    2
+  ],
+  "involution_fixed_loci_suffice": 425,
+  "order_three_to_involution": "After H conjugation, the R31 order-three proof supplies a genuine odd transposition fixing the conic; conjugating back gives an involution in G.",
+  "pure_phase_factorization": "z3*(-5*eta*z1**2*z4**2/(rho*xi) + z3**4)",
+  "conclusion": "Every torus-meeting smooth conic with nontrivial H semidirect S5 stabilizer over nonconstant eta has an involution in its stabilizer. Exactly425 involution fixed loci suffice. Such a conic is an H-phase image of a conic with nontrivial S5 stabilizer, so the resulting quotient-class span equals the R31 symmetry span. Geometric representation and Chow assertions are proved in the accompanying note, not formally verified by this finite program."
+}

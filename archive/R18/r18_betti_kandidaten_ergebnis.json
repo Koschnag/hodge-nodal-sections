@@ -1,0 +1,168 @@
+{
+  "round": "R18",
+  "status": "Numerical candidates; no exact Hodge-point proof",
+  "mpmath_version": "1.3.0",
+  "numerical_checks": [
+    {
+      "row": "11",
+      "dps": 80,
+      "candidate_vector": [
+        23,
+        5,
+        7,
+        -2,
+        2
+      ],
+      "rational_reconstruction_difference": "2.64095442128e-81",
+      "computed_abs_period": "1.414384274e-79",
+      "computed_abs_derivative": "4.35299595539e-79",
+      "computed_relative_period": "6.6218298488e-82",
+      "computed_relative_derivative": "2.07279648803e-81"
+    },
+    {
+      "row": "12",
+      "dps": 80,
+      "candidate_vector": [
+        157,
+        28,
+        20,
+        -7,
+        10
+      ],
+      "rational_reconstruction_difference": "5.07729342837e-81",
+      "computed_abs_period": "2.36169329152e-78",
+      "computed_abs_derivative": "3.38175832502e-78",
+      "computed_relative_period": "1.46274087798e-81",
+      "computed_relative_derivative": "3.01471911852e-81"
+    },
+    {
+      "row": "13",
+      "dps": 80,
+      "candidate_vector": [
+        109,
+        7,
+        -9,
+        -9,
+        7
+      ],
+      "rational_reconstruction_difference": "7.9846468238e-80",
+      "computed_abs_period": "4.26398011443e-78",
+      "computed_abs_derivative": "3.46205780456e-78",
+      "computed_relative_period": "2.65090349834e-81",
+      "computed_relative_derivative": "9.97128122029e-80"
+    },
+    {
+      "row": "11",
+      "dps": 120,
+      "candidate_vector": [
+        23,
+        5,
+        7,
+        -2,
+        2
+      ],
+      "rational_reconstruction_difference": "7.50598320605e-121",
+      "computed_abs_period": "1.75808848851e-119",
+      "computed_abs_derivative": "7.22599086419e-119",
+      "computed_relative_period": "8.23097586991e-122",
+      "computed_relative_derivative": "3.44085054049e-121"
+    },
+    {
+      "row": "12",
+      "dps": 120,
+      "candidate_vector": [
+        157,
+        28,
+        20,
+        -7,
+        10
+      ],
+      "rational_reconstruction_difference": "6.0192520571e-121",
+      "computed_abs_period": "2.34165997843e-118",
+      "computed_abs_derivative": "3.55631313957e-118",
+      "computed_relative_period": "1.4503330238e-121",
+      "computed_relative_derivative": "3.17032862282e-121"
+    },
+    {
+      "row": "13",
+      "dps": 120,
+      "candidate_vector": [
+        109,
+        7,
+        -9,
+        -9,
+        7
+      ],
+      "rational_reconstruction_difference": "5.33021480609e-120",
+      "computed_abs_period": "3.37391444708e-118",
+      "computed_abs_derivative": "2.26546813201e-118",
+      "computed_relative_period": "2.0975523738e-121",
+      "computed_relative_derivative": "6.52491122769e-120"
+    }
+  ],
+  "exact_norm_checks": [
+    {
+      "row": "11",
+      "vector": [
+        23,
+        5,
+        7,
+        -2,
+        2
+      ],
+      "primitive": true,
+      "Q": "579/2",
+      "Clifford_q_486Q": "140697",
+      "squarefree_field_radicand": 193,
+      "Clifford_scale": 27
+    },
+    {
+      "row": "12",
+      "vector": [
+        157,
+        28,
+        20,
+        -7,
+        10
+      ],
+      "primitive": true,
+      "Q": "1824",
+      "Clifford_q_486Q": "886464",
+      "squarefree_field_radicand": 19,
+      "Clifford_scale": 216
+    },
+    {
+      "row": "13",
+      "vector": [
+        109,
+        7,
+        -9,
+        -9,
+        7
+      ],
+      "primitive": true,
+      "Q": "1075/18",
+      "Clifford_q_486Q": "29025",
+      "squarefree_field_radicand": 129,
+      "Clifford_scale": 15
+    }
+  ],
+  "independent_ode": {
+    "dps": 90,
+    "series_degree": 180,
+    "steps": 21,
+    "path": "0 to 0.7 to 0.7+0.3i to 1.4+0.3i to 5/3+0.1i to 5/3",
+    "computed_abs_period": "2.3740768138534e-88",
+    "computed_abs_derivative": "2.1428463593013e-88",
+    "derivative_two_not_required_to_vanish": "(4.9090934652977265531e-89 - 46.285714285714285714j)",
+    "certified_interval_enclosure": false
+  },
+  "all_program_checks_passed": true,
+  "elapsed_seconds": 35.42937812400123,
+  "limitations": [
+    "Floating point residuals do not prove exact vanishing.",
+    "Rational reconstruction is a candidate selection, not a rationality theorem.",
+    "No algebraic cycle or counterexample is constructed.",
+    "Paths and marking are essential; the interval (0,1) exclusions do not apply."
+  ]
+}

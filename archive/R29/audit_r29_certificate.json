@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "correct_left_null_vector": [
+    "-y**3",
+    "y**2",
+    "x*y**2 - y",
+    "-2*x*y + 1"
+  ],
+  "compatibility_factor": "(10*t - 5)*(p*x + (-t + x)*(16*x - 16))*(t + x - 1)/x**3",
+  "leading_coefficients": {
+    "0": "(300 - 800*t)/x",
+    "1": "(300*t - 100)/x",
+    "3": "(40 - 110*t)/x**2"
+  },
+  "f_leading_coefficient": "(157500 - 412500*t)/x**2",
+  "f_leading_simplification": "-7500*t**5/x**2",
+  "finite_field": {
+    "prime": 11,
+    "t": 5,
+    "x": 2,
+    "y": 8,
+    "p": 2,
+    "f": "-5*c**5 + 5*c**4 + 5*c**3 - c**2 + c + 3",
+    "g": "c**5 - 3*c**4 - c**3 - c**2 - 2*c + 2",
+    "bezout_u": "-2*c**4 - 2*c**3 - c**2 - 5*c - 2",
+    "bezout_v": "c**4 + 3*c**3 + 3*c**2 + c - 2",
+    "resultant": 6
+  },
+  "scope": "Generic Delta branches have finitely many (x,c), hence finitely many (A,B,p). The free-p exceptional point needs its separate resultant certificate.",
+  "audit_correction": "An earlier message erroneously wrote y*(2*t-1) instead of y*(t-1) in the left null vector. This script checks the corrected identity directly."
+}

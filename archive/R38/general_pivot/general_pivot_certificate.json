@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "status": "EXACT_SUPPORTING_CHECKS_PASSED; elementary proof supplied separately",
+  "sympy_version": "1.14.0",
+  "input_relative_to_package_root": "inputs/r37_general_system.json",
+  "input_sha256": "14f82bde2b2654ae2dbe810f113645c72d4d9e3b442aff2a11a8c27ba9a7ee3e",
+  "check_count": 20,
+  "checks": [
+    {
+      "name": "falling_factorial_determinant_is_vandermonde",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "distinct_degree_sequences_0_to_10",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "wronskian_degree_bound_28",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "root_weight_at_least_two",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bad_root_weight_at_least_three",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "at_most_eight_bad_roots",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "jet_coordinate_and_unit_matrix",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "jet_transformation_determinant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_four_cofactor_kernel_identities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "power_head_rows_0_1_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "f0_power_vanishes_in_head",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "f0_power_supported_only_row_five",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "standard_delta_closed_form",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prepared_input_standard_pivot_rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prepared_input_standard_pivot_columns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "prepared_input_delta_matches",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "first_quadric_normalization",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "product_endpoint_and_first_coefficients",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "endpoint_delta_closed_form",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixed_coordinate_remaining_eight_rows",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "main_conclusion": "At least two of the ten distinct roots have rank-three length-three jets; after relabeling and PGL2 normalization the prepared (0,1,2) by (1,2,3) pivot is nonzero.",
+  "limitations": [
+    "No claim that the pivot is nonzero in an arbitrary fixed original coordinate system.",
+    "No Groebner or saturation calculation was performed here.",
+    "No existence or emptiness result for the general seven-parameter system.",
+    "No Hodge conjecture or unproved geometric lemma used."
+  ]
+}

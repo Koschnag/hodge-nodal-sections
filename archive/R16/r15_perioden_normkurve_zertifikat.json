@@ -1,0 +1,38 @@
+{
+  "round": "R16, historical r15_ filename prefix",
+  "gamma_d1": "3*Gamma13**6/(4*Pi**3)",
+  "gamma_relations": "d0=d1^2/18, d3=8/d1, d4=4/(3*d1^2), d2=16/3",
+  "first_H_coefficients": [
+    "1/720",
+    "4/315",
+    "81/2240",
+    "64/945",
+    "625/6048"
+  ],
+  "p_of_x": "963*kappa*x**7/2240 - 1728*x**7 + 216*x**5 - 72*x**3 + 9*x",
+  "z_of_x": "-151*kappa*x**5/2520 + 384*x**5 - 48*x**3 + 24*x + 1/x",
+  "x_of_p": "p**7*(1600/1594323 - 107*kappa/10713850560) + 56*p**5/19683 + 8*p**3/729 + p/9",
+  "z_of_p_through_degree_5": "-7*kappa*p**5/34012224 + 640*p**5/59049 + 40*p**3/729 + 16*p/9 + 9/p",
+  "coefficient_of_d1_power_6_in_p5": "-7/34012224",
+  "same_series_from_direct_period_determinants": true,
+  "norm": "(3*A**2 - 58*A*C - 58*A + 3*C**2 + 1158*C + 3)/18",
+  "normalized_norm_F": "16*p**2/27 + z**2/6 - 16",
+  "F_first_derivative": "32*p/27 - 2*u*z/3",
+  "F_second_derivative": "4*u**2/3 + 32/27 - 2*u_psi*z/(3*p_psi)",
+  "F_at_p_1": "32/9",
+  "F_near_p_0": "104*p**2/81 - 32/3 + 27/(2*p**2)",
+  "PF_indicial_at_psi_1": "-3*rho*(rho - 3)*(rho - 2)*(rho - 1)*(2*rho - 3)",
+  "PF_exponents": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "3/2"
+  ],
+  "status": "all exact tests passed",
+  "limits": [
+    "No rational-point or Hodge-conjecture conclusion from the transcendental coefficient alone.",
+    "The source theorem, meromorphic endpoint argument and finite-intersection theorem are proved in the note.",
+    "No new bounded-height or bounded-norm search was performed."
+  ]
+}

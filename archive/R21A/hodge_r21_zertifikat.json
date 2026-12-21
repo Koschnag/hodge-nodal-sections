@@ -1,0 +1,39 @@
+{
+  "product_discriminant": {
+    "resultant": "16*b*d**2",
+    "difference_of_quadratic_discriminants": "8*A*d",
+    "split_factorization": "(w+v)*(w+b/v)",
+    "constant_pair_products_A_numerator": "-a + k*u - u**2"
+  },
+  "independent_square_test": {
+    "v_coefficient_after_solving": "-4*A*c",
+    "constant_after_solving": "4*c*(b - c)"
+  },
+  "sum_and_triple_maps": {
+    "sum_pole_residue": "-4/(P*b)",
+    "sum_b0_numerator_discriminant": "-16*A**2/P",
+    "sum_exception_inverse_product_residue": "1/k",
+    "triple_pole_residue": "-4/P"
+  },
+  "maps": {
+    "product": 90,
+    "sum": 90,
+    "triple": 20
+  },
+  "quintic_cover": {
+    "matrix": "Matrix([[4, -1, -1, -1], [-1, 4, -1, -1], [-1, -1, 4, -1], [-1, -1, -1, 4]])",
+    "det": 125,
+    "kernel_count": 125
+  },
+  "critical_polynomial": {
+    "expanded": "-r**6 + 40*r**5 - 640*r**4 + 5120*r**3 - 20480*r**2 + 32768*r + 3125",
+    "derivative": "-2*(r - 8)**4*(3*r - 4)",
+    "gcd_with_derivative": "1",
+    "degree": "6"
+  },
+  "rational_model_discriminant": {
+    "monomials": 245,
+    "total_degree": 9,
+    "sylvester_tests": 3
+  }
+}

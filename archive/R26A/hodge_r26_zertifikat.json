@@ -1,0 +1,29 @@
+{
+  "sympy": "1.14.0",
+  "alpha": "46*z**3/55 + 8*z**2/55 + 46*z/55",
+  "residual": "640*a**5*z**3 + 640*a**5*z**2 - 80*a**5 + 160*a**4*z**3 + 640*a**4*z**2 + 160*a**4*z",
+  "units": {
+    "A0": "-388619776*z**3/20131375 - 388619776*z**2/20131375 - 587737088/20131375",
+    "b1": "2296*z**3/605 + 2296*z**2/605 + 2528/605",
+    "p1": "-1618432*z**3/366025 - 1618432*z**2/366025 - 8520704/366025",
+    "B2": "21896704*z**3/366025 + 21896704*z**2/366025 + 45840384/366025",
+    "eta5_over_r": "87552*z**3/605 + 87552*z**2/605 - 54272/605",
+    "qS2": "188*z**3/605 + 188*z**2/605 + 1823/605",
+    "qST": "-8*z**3/55 - 8*z**2/55 + 156/55"
+  },
+  "valuations_on_normalized_signless_branch": {
+    "r": 1,
+    "B": 2,
+    "p": 1,
+    "b": 1,
+    "eta^5": 1
+  },
+  "valuations_after_fifth_roots": {
+    "r": 5,
+    "a2": -2,
+    "eta": 1
+  },
+  "base_change_eta_zero_unramified": true,
+  "all_assertions_passed": true,
+  "scope": "polynomial checks, not formal verification of analytic or Chow arguments"
+}

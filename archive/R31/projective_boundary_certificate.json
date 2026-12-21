@@ -1,0 +1,21 @@
+{
+  "status": "all exact assertions passed",
+  "sympy_version": "1.14.0",
+  "residue_coefficients": [
+    "-a**5 + 10*a**3*r*u - 5*a*r**2*u**2 + 5*u**2 - 10*u + 1",
+    "-5*(-2*a**3*r*v + a**2*eta*u + a**2*eta + 2*a*r**2*u*v + eta*r*u**2 + eta*r*u - 2*u*v + 2*v)",
+    "-5*(-2*a**3*r*w + a**2*eta*v + 2*a*r**2*u*w + a*r**2*v**2 + 2*eta*r*u*v + eta*r*v - 2*u*w - v**2 + 2*w)",
+    "-5*(a**2*eta*w + 2*a*r**2*v*w + 2*eta*r*u*w + eta*r*v**2 + eta*r*w - 2*v*w)",
+    "-5*w*(a*r**2*w + 2*eta*r*v - w)",
+    "-5*eta*r*w**2 + 16"
+  ],
+  "u": "-A/2 + 75*w**5*(B - 1)**2/2048 - 1/2",
+  "v": "w**3*(5/32 - 5*B/32)",
+  "L": "-2048*A*(3*B - 1) - 2048*B + 125*z*(B - 1)**3 + 6144",
+  "H0": "71*A**2*B**2 + 26*A**2*B - A**2 - 6*A*B**2 - 180*A*B - 6*A - B**2 + 26*B + 71",
+  "H1": "31*A**2*B**2 - 14*A**2*B - A**2 + 34*A*B**2 - 100*A*B + 34*A - B**2 - 14*B + 31",
+  "resultant": "-102400*(B - 1)**4*(B + 1)**2*(B**2 - 18*B + 1)",
+  "eta_fifth_power": "1048576*A/(3125*B**2*z**2)",
+  "generic_conclusion": "Every horizontal smooth invariant conic in c5=0 lies in a plane through an isolated boundary line; R24 applies.",
+  "scope": "Uses eta nonconstant, r != 0; all other chart normalization exceptions are treated geometrically in scope note."
+}

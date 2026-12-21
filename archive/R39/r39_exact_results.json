@@ -1,0 +1,18 @@
+{
+  "determinant": "250*(-b + b0)*(d1 - d2)*(d1 - d3)*(d2 - d3)",
+  "vandermonde": "500*(d0 - d1)*(d0 - d2)*(d0 - d3)*(d1 - d2)*(d1 - d3)*(d2 - d3)",
+  "sample": {
+    "ell": "2",
+    "b2": "1",
+    "d2": "1",
+    "b3": "1",
+    "d3": "2",
+    "b4": "1",
+    "d4": "3"
+  },
+  "open_checks_nonzero": 46,
+  "sample_delta": 100,
+  "sample_fifth_power_rank": 5,
+  "sample_minor": 2000,
+  "status": "all exact assertions passed"
+}

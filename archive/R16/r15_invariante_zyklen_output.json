@@ -1,0 +1,139 @@
+{
+  "vandermonde_test_values": [
+    {
+      "k": 1,
+      "determinant": "1"
+    },
+    {
+      "k": 2,
+      "determinant": "6"
+    },
+    {
+      "k": 3,
+      "determinant": "180"
+    },
+    {
+      "k": 4,
+      "determinant": "21600"
+    },
+    {
+      "k": 5,
+      "determinant": "7776000"
+    },
+    {
+      "k": 6,
+      "determinant": "5598720000"
+    },
+    {
+      "k": 7,
+      "determinant": "4031078400000"
+    }
+  ],
+  "multiplicity_partition_rank_at_least_three": [
+    [
+      2,
+      2,
+      2
+    ]
+  ],
+  "nonpencil_count_pairs_n_at_most_six": [],
+  "perfect_matchings": 15,
+  "phases_per_matching": 216,
+  "geometric_fermat_planes": 3240,
+  "known_R05_orbit_check": {
+    "group_order": 1296,
+    "orbit_sizes": [
+      108,
+      108
+    ],
+    "overlap_counts": {
+      "0": 62,
+      "1": 39,
+      "2": 6,
+      "3": 1
+    },
+    "P_dot_Z": 36,
+    "Z_squared": 3888,
+    "alpha_squared": "1/6",
+    "Z_minus_18h2_squared": 1944
+  },
+  "invariant_jets": {
+    "primitive_fermat_residue_count": 2605,
+    "invariant_monomials": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "hodge_grades": [
+      [
+        4,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "jet_coefficients": [
+      1,
+      6,
+      72,
+      1296,
+      31104
+    ],
+    "jet_matrix_determinant": "17414258688",
+    "macaulay_trace_pairing_determinant": "1",
+    "no_rational_Betti_marking_inferred": true
+  },
+  "all_exact_assertions_passed": true,
+  "scope": "Finite arithmetic checks; geometric proofs are in the note."
+}

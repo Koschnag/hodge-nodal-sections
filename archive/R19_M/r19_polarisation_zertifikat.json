@@ -1,0 +1,49 @@
+{
+  "status": "all_exact_checks_passed",
+  "norm_function": "1/(1-z)",
+  "jet_Gram_differential_residual": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "jet_Gram_at_zero_is_antidiagonal": true,
+  "phase_change_exp_i_pi_N_preserves_J": true,
+  "z11": "-729/4096",
+  "P_leading_coefficient": "965/192",
+  "norm_at_candidate": "193/9",
+  "general_norm_after_first_three_coefficients": "517/36 + 2*u4/P**2",
+  "forced_fourth_coefficient": "85*P**2/24",
+  "scope": "Exact algebra following the written norm derivation; it does not by itself establish the first four shifted coefficients."
+}

@@ -1,0 +1,70 @@
+{
+  "nodes": 125,
+  "degree5_monomials": 126,
+  "distinct_characters": 101,
+  "evaluation_rank_mod_11": 101,
+  "defect_numerical_via_known_formula": 24,
+  "trivial_monomials": [
+    [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "evaluation_invariant_rank": 1,
+  "invariant_evaluation_cokernel_dimension": 0,
+  "hessian_at_critical_point": "Matrix([[20*psi**3, -5*psi**3, -5*psi**3, -5*psi**3], [-5*psi**3, 20*psi**3, -5*psi**3, -5*psi**3], [-5*psi**3, -5*psi**3, 20*psi**3, -5*psi**3], [-5*psi**3, -5*psi**3, -5*psi**3, 20*psi**3]])",
+  "hessian_determinant": "78125*psi**12",
+  "critical_value": "1 - psi**5",
+  "torus_smith_diagonal": [
+    1,
+    5,
+    5,
+    5
+  ],
+  "v11_critical_values_distinct": true,
+  "note": "Exact algebraic checks, not a formal proof of topological or Chow statements.",
+  "van_geemen_product": "t**3 + 1",
+  "van_geemen_sum_fifth_powers": "30*t**3 + 3",
+  "van_geemen_discriminant_numerator": "-97200000*s**30 + 729*(k*s**5 - 1)**5",
+  "van_geemen_discriminant_denominator": "(k*s**5 - 1)**5",
+  "discriminant_pole_order_at_ks5_eq_1": 5,
+  "generic_line_trace_symbolic_checks": true
+}

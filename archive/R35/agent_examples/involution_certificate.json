@@ -1,0 +1,125 @@
+{
+  "claim": "Double-transposition invariant full-support rank-four branch has no product condition solution on ten-distinct-root chart in characteristic zero.",
+  "checks": [
+    "type_I_odd_sum_expansion",
+    "type_I_constant_v4",
+    "type_I_z3_relation",
+    "type_I_z1_after_substitution",
+    "type_I_product_z3",
+    "type_I_reduced_v_condition",
+    "type_I_v1_has_b0",
+    "type_I_vminus1_central_difference_zero",
+    "type_II_fifth_sum_coefficients",
+    "type_II_pair_product",
+    "type_II_minus1_odd_coefficients",
+    "type_II_minus1_ratio",
+    "type_II_sigma_not_minus1_contradiction",
+    "Phi10_irreducible",
+    "no_exceptional_quadratic_factor",
+    "nonzero_degree4_factor",
+    "case_1_linear_reconstruction_0",
+    "case_1_linear_reconstruction_1",
+    "case_1_linear_reconstruction_2",
+    "case_1_det_invertible",
+    "case_1_linear_solution",
+    "case_1_displayed_solution",
+    "case_1_rank_one_contradiction",
+    "case_1_Bezout_inverse",
+    "case_3_linear_reconstruction_0",
+    "case_3_linear_reconstruction_1",
+    "case_3_linear_reconstruction_2",
+    "case_3_det_invertible",
+    "case_3_linear_solution",
+    "case_3_displayed_solution",
+    "case_3_rank_one_contradiction",
+    "case_3_Bezout_inverse",
+    "case_7_linear_reconstruction_0",
+    "case_7_linear_reconstruction_1",
+    "case_7_linear_reconstruction_2",
+    "case_7_det_invertible",
+    "case_7_linear_solution",
+    "case_7_rank_one_contradiction",
+    "case_7_Bezout_inverse",
+    "case_9_linear_reconstruction_0",
+    "case_9_linear_reconstruction_1",
+    "case_9_linear_reconstruction_2",
+    "case_9_det_invertible",
+    "case_9_linear_solution",
+    "case_9_rank_one_contradiction",
+    "case_9_Bezout_inverse"
+  ],
+  "number_of_checks": 46,
+  "exact": true,
+  "field": "Q(r), Phi10(r)=r^4-r^3+r^2-r+1",
+  "cases": [
+    {
+      "k": 1,
+      "sigma": "r",
+      "equations": [
+        "-B*r**3 + E*r**3",
+        "B*(-2*r**3 - r + 1) + E*(r - 1) + H*(r**3 + 2*r - 2) - 2*r**3 - 2*r**2 + 2*r + 2",
+        "B*(1 - r**2) + H*(r**2 - 1) - r**3 + r"
+      ],
+      "determinant": "-r**3 - 2*r**2 + 5*r - 4",
+      "solution_B_E_H": [
+        "4*r**2 + 3*r + 4",
+        "4*r**2 + 3*r + 4",
+        "4*r**2 + 4*r + 4"
+      ],
+      "defect_H2_minus_BE": "8*r**3 + 7*r**2 + 8*r",
+      "defect_inverse_mod_Phi10": "-7*r**3/41 + 8*r/41 - 8/41"
+    },
+    {
+      "k": 3,
+      "sigma": "r**3",
+      "equations": [
+        "B*(-r**3 - r**2 - r) + E*(r**3 - r**2 + 1) - 2*r**3 - 4*r + 4",
+        "B*(-r**3 + r**2 + 2) + E*(r - 1) + H*(2*r**3 - 3*r**2 + 3*r - 2) + 3*r**2 + r + 3",
+        "B*(-r**3 + 2*r**2 - r + 1) + H*(-r**2 + 2*r - 2) + r**3 + 1"
+      ],
+      "determinant": "4*r**3 + 5*r**2 - 14*r + 10",
+      "solution_B_E_H": [
+        "-7*r**2/11 + r/11 - 7/11",
+        "37*r**3/11 + 34*r/11 - 34/11",
+        "5*r**3/11 - 7*r**2/11 + 5*r/11"
+      ],
+      "defect_H2_minus_BE": "489*r**3/121 - 309*r**2/121 + 309*r/121 - 489/121",
+      "defect_inverse_mod_Phi10": "20*r**2/109 - 163*r/327 + 20/109"
+    },
+    {
+      "k": 7,
+      "sigma": "-r**2",
+      "equations": [
+        "B*(r**3 - r**2 - 2) + E*(r**3 - 2*r**2 + 2*r - 1) - 4*r**2 + 2*r - 4",
+        "B*(2*r**3 - r**2 + r - 2) + E*(r - 1) + H*(-r**2 + 3*r - 1) + 3*r**3 - 3*r**2 - 4",
+        "B*(r**3 - r) + H*(-r**3 + r**2 + r - 1) + r**3 - 2*r**2 + r - 1"
+      ],
+      "determinant": "-4*r**3 - 5*r**2 + 14*r - 10",
+      "solution_B_E_H": [
+        "-7*r**2/11 + r/11 - 7/11",
+        "-34*r**3/11 - 3*r**2/11 - 34*r/11",
+        "2*r**3/11 - 7*r**2/11 + 7*r/11 - 2/11"
+      ],
+      "defect_H2_minus_BE": "-489*r**3/121 - 180*r/121 + 180/121",
+      "defect_inverse_mod_Phi10": "-20*r**3/109 + 163*r**2/327 - 20*r/109"
+    },
+    {
+      "k": 9,
+      "sigma": "-r**3 + r**2 - r + 1",
+      "equations": [
+        "B*(r**3 - r**2 + r - 1) + E*r",
+        "B*(-r**2 - r - 1) + E*(r - 1) + H*(2*r**3 - r**2 + 2*r) - 4*r**3 + 2*r**2 - 4*r",
+        "B*(-r**3 - 1) + H*(r**3 - r**2 + 2*r - 1) - r**3 + r**2 - 2*r + 1"
+      ],
+      "determinant": "r**3 + 2*r**2 - 5*r + 4",
+      "solution_B_E_H": [
+        "4*r**2 + 3*r + 4",
+        "-7*r**3 + 3*r**2 - 3*r + 7",
+        "-4*r**3 + 4*r**2 + 8"
+      ],
+      "defect_H2_minus_BE": "-8*r**3 + 8*r**2 + 15",
+      "defect_inverse_mod_Phi10": "8*r**3/41 - 8*r**2/41 + 7/41"
+    }
+  ],
+  "limits": "No claim for tuples with trivial PGL2 stabilizer or rank-five fifth powers; no Hodge claim."
+}

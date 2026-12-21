@@ -1,0 +1,58 @@
+{
+  "status": "all checks passed",
+  "field": "QQ",
+  "resultant_degree": 122,
+  "factor_degrees_powers": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      34
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      1
+    ]
+  ],
+  "unrestricted_affine_intersection_bound": 126,
+  "octic_branches_excluded": [
+    {
+      "branch": 0,
+      "degree": 8,
+      "membership_verified": true,
+      "unit_verified": true,
+      "membership_sha256": "9e877c0777a7678a1f24ec5439ee0e22c03cedac1d8c9c969e569acb6605fe45",
+      "unit_sha256": "dd957d0eed91df7a373983ea46c733d4e1abbf762a6f6dde836b9be13e2fa3de"
+    },
+    {
+      "branch": 1,
+      "degree": 8,
+      "membership_verified": true,
+      "unit_verified": true,
+      "membership_sha256": "93ae7715bfcd29b13ecefacf4cea8a24197814a4b458907ffe49bdba53e992b2",
+      "unit_sha256": "87838f3bf4d27f6291347ca0d8e881899226d008b3f19b13477008b8fa0d0c84"
+    }
+  ],
+  "source_sha256": "ab0effba7d250b8d811acac87bb674015333fc24125992b3b7ae46258f79f269",
+  "even_source_sha256": "04e50746c2b239dd0401bd4d7b5a0c4b8495a61f0f016f300c20cb6f0fbfb9a5",
+  "scope": "Conditional on parent-certified necessary equations and open factors. No univariate factor has been silently removed; this file excludes only the two degree8 branches.",
+  "no_groebner_method_or_numberfield_used_by_verifier": true
+}

@@ -1,0 +1,101 @@
+{
+  "status": "all_exact_assertions_passed",
+  "sympy_version": "1.14.0",
+  "scope": {
+    "quadric": "smooth quadric; every nonzero restricted coordinate is a decomposable (1,1) form",
+    "quadric_parameter": "all finite complex psi",
+    "toric": "monomial maps from a whole torus in the fixed Dwork coordinates",
+    "toric_parameter": "psi != 0",
+    "not_claimed": [
+      "absence of arbitrary quadrics",
+      "absence of arbitrary projective transforms of toric surfaces",
+      "absence of monomial covers from Fermat hypersurfaces",
+      "new nonzero invariant algebraic cycle"
+    ]
+  },
+  "support_two_determinant": "-p**12",
+  "support_three_determinant": "2*p**6*q**6*r**6",
+  "six_direction_example": {
+    "coefficient_rows": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        6
+      ]
+    ],
+    "linear_span_rank": 4,
+    "all_bilinear_forms_rank_one": true,
+    "all_pairs_nonproportional": true,
+    "is_example_on_dwork": false
+  },
+  "toric_necessary_patterns_central_group_first": [
+    [
+      6
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      2,
+      2
+    ]
+  ],
+  "toric_max_necessary_direction_count": 3,
+  "toric_max_affine_dimension_bound": 1,
+  "checks_are_not_a_substitute_for": "the universal proofs in r18_zyklen_entscheidungen.md"
+}

@@ -1,0 +1,47 @@
+{
+  "theorem": "two pairs mixed coefficients => independence for exponent >= 4",
+  "symbolic_determinant": "-r**3*(b - c)**2*(r - 1)*(s - t)*(u - v)",
+  "six_exact_power_checks": {
+    "4": {
+      "four_by_four_minor": -30720,
+      "formula": -30720
+    },
+    "5": {
+      "four_by_four_minor": -80000,
+      "formula": -80000
+    },
+    "6": {
+      "four_by_four_minor": -172800,
+      "formula": -172800
+    },
+    "7": {
+      "four_by_four_minor": -329280,
+      "formula": -329280
+    },
+    "8": {
+      "four_by_four_minor": -573440,
+      "formula": -573440
+    },
+    "11": {
+      "four_by_four_minor": -2129600,
+      "formula": -2129600
+    }
+  },
+  "r38_example": {
+    "parameters": {
+      "ell": "2",
+      "b2": "-3",
+      "d2": "7",
+      "b3": "1",
+      "d3": "2",
+      "b4": "1",
+      "d4": "4"
+    },
+    "all_46_geometric_open_factors_nonzero": true,
+    "delta": "-500",
+    "original_fifth_power_rank": 5,
+    "four_by_four_minor": "-80000"
+  },
+  "number_of_symbolic_determinant_assertions": 1,
+  "limitations": "No certificate for the generic saturated ideal I7:S50^infinity."
+}

@@ -1,0 +1,11 @@
+import sympy as s
+c=1+2/s.sqrt(5); d,h,j,e=s.symbols('d h j e'); K=s.QQ.algebraic_field(c)
+def p(x):return s.Poly(x,d,h,extension=c).as_expr()
+j0=p(-(2*(c-1)*d+c*c*h*h)/(c*(c+1)))
+e0=p(-(d*d+j0*(2*c+1)*d+2*c*d*h*h)/(2*(c-1)))
+f=p(h*(2*d*e0+j0*((2*c+1)*e0+d*d)+h*h*(2*c*e0+d*d)-2*c*h)+j0*(c+1))
+g=p(h*(e0*e0+2*j0*d*e0+2*d*e0*h*h-2*d*h)+j0*d)
+print('j',j0,'e',e0,flush=True)
+print('f',s.factor(f,extension=c),'g',s.factor(g,extension=c),flush=True)
+F=s.Poly(f,d,domain=K.poly_ring(h)); G=s.Poly(g,d,domain=K.poly_ring(h)); R=F.resultant(G); print('res degree',s.Poly(R,h,extension=c).degree(),flush=True);print(s.factor(R,extension=c),flush=True)
+print('f lead',F.LC(),'g lead',G.LC())

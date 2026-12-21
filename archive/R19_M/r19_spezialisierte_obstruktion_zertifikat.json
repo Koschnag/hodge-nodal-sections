@@ -1,0 +1,47 @@
+{
+  "method": "exact symbolic arithmetic and complete finite enumeration",
+  "residue_derivative_1": "0 (exact)",
+  "residue_derivative_2": "0 (exact)",
+  "residue_derivative_3": "0 (exact)",
+  "theta_ratio": "0 (exact)",
+  "theta_second": "0 (exact)",
+  "theta_third": "0 (exact)",
+  "psi_derivative_polynomial_1": "0 (exact)",
+  "psi_derivative_polynomial_2": "0 (exact)",
+  "psi_derivative_polynomial_3": "0 (exact)",
+  "W_second": "0 (exact)",
+  "W_derivative_ratio": "0 (exact)",
+  "A_over_c": "0 (exact)",
+  "B_over_c": "0 (exact)",
+  "D_over_c": "0 (exact)",
+  "B_over_A": "0 (exact)",
+  "D_over_A": "0 (exact)",
+  "D_over_B": "0 (exact)",
+  "rational_model_tau6": "0 (exact)",
+  "rational_model_mixed_coefficient": "0 (exact)",
+  "C3_coordinate_phase": "0 (exact)",
+  "C6_coordinate_phase": "0 (exact)",
+  "rational_BQ_over_AQ": "0 (exact)",
+  "rational_DQ_without_over_AQ": "0 (exact)",
+  "rational_DQ_with_over_AQ": "0 (exact)",
+  "tangent_dimension": 120,
+  "complete_invariant_triple_counts": {
+    "C3": 240,
+    "C6_without_5": 20,
+    "C6_with_5": 20
+  },
+  "C6_partition": "each of 120 variables occurs in exactly one C6 triple",
+  "unclassified_or_repeated_invariant_triples": 0,
+  "residue_ratios_at_psi0": {
+    "B/A": "-16/(75*psi0)",
+    "D/A": "3*psi0^2/25",
+    "D/B": "-4*I/3",
+    "A/c": "-9/20"
+  },
+  "rational_model_normalized_ratios": {
+    "BQ/AQ": "-4/25",
+    "DQ_without_5/AQ": "16/75",
+    "DQ_with_5/AQ": "-16/75"
+  },
+  "all_checks_passed": true
+}

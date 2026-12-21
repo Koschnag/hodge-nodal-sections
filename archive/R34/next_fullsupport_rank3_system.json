@@ -1,0 +1,121 @@
+{
+  "status": "exact remaining full-support rank-three formulation; global existence not solved",
+  "variables": [
+    "ell",
+    "b3",
+    "d3",
+    "b4",
+    "d4",
+    "b5",
+    "d5"
+  ],
+  "forms": [
+    "X*Y",
+    "(X - Y)*(X - Y*ell)",
+    "X**2 + X*Y*b3 + Y**2*d3",
+    "X**2 + X*Y*b4 + Y**2*d4",
+    "X**2 + X*Y*b5 + Y**2*d5"
+  ],
+  "B": [
+    [
+      "1",
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "-5*ell - 5",
+      "5*b3",
+      "5*b4",
+      "5*b5",
+      "-1"
+    ],
+    [
+      "10*ell**2 + 25*ell + 10",
+      "10*b3**2 + 5*d3",
+      "10*b4**2 + 5*d4",
+      "10*b5**2 + 5*d5",
+      "-b3 - b4 - b5 + ell + 1"
+    ],
+    [
+      "-10*ell**3 - 50*ell**2 - 50*ell - 10",
+      "10*b3**3 + 20*b3*d3",
+      "10*b4**3 + 20*b4*d4",
+      "10*b5**3 + 20*b5*d5",
+      "-b3*b4 - b3*b5 + b3*ell + b3 - b4*b5 + b4*ell + b4 + b5*ell + b5 - d3 - d4 - d5 - ell"
+    ],
+    [
+      "5*ell**4 + 50*ell**3 + 100*ell**2 + 50*ell + 5",
+      "5*b3**4 + 30*b3**2*d3 + 10*d3**2",
+      "5*b4**4 + 30*b4**2*d4 + 10*d4**2",
+      "5*b5**4 + 30*b5**2*d5 + 10*d5**2",
+      "-b3*b4*b5 + b3*b4*ell + b3*b4 + b3*b5*ell + b3*b5 - b3*d4 - b3*d5 - b3*ell + b4*b5*ell + b4*b5 - b4*d3 - b4*d5 - b4*ell - b5*d3 - b5*d4 - b5*ell + d3*ell + d3 + d4*ell + d4 + d5*ell + d5"
+    ],
+    [
+      "5*ell**5 + 50*ell**4 + 100*ell**3 + 50*ell**2 + 5*ell",
+      "5*b3**4*d3 + 30*b3**2*d3**2 + 10*d3**3",
+      "5*b4**4*d4 + 30*b4**2*d4**2 + 10*d4**3",
+      "5*b5**4*d5 + 30*b5**2*d5**2 + 10*d5**3",
+      "-b3*b4*b5*ell + b3*b4*d5*ell + b3*b4*d5 + b3*b5*d4*ell + b3*b5*d4 - b3*d4*d5 - b3*d4*ell - b3*d5*ell + b4*b5*d3*ell + b4*b5*d3 - b4*d3*d5 - b4*d3*ell - b4*d5*ell - b5*d3*d4 - b5*d3*ell - b5*d4*ell + d3*d4*ell + d3*d4 + d3*d5*ell + d3*d5 + d4*d5*ell + d4*d5"
+    ],
+    [
+      "-10*ell**5 - 50*ell**4 - 50*ell**3 - 10*ell**2",
+      "10*b3**3*d3**2 + 20*b3*d3**3",
+      "10*b4**3*d4**2 + 20*b4*d4**3",
+      "10*b5**3*d5**2 + 20*b5*d5**3",
+      "-b3*b4*d5*ell - b3*b5*d4*ell + b3*d4*d5*ell + b3*d4*d5 - b4*b5*d3*ell + b4*d3*d5*ell + b4*d3*d5 + b5*d3*d4*ell + b5*d3*d4 - d3*d4*d5 - d3*d4*ell - d3*d5*ell - d4*d5*ell"
+    ],
+    [
+      "10*ell**5 + 25*ell**4 + 10*ell**3",
+      "10*b3**2*d3**3 + 5*d3**4",
+      "10*b4**2*d4**3 + 5*d4**4",
+      "10*b5**2*d5**3 + 5*d5**4",
+      "-b3*d4*d5*ell - b4*d3*d5*ell - b5*d3*d4*ell + d3*d4*d5*ell + d3*d4*d5"
+    ],
+    [
+      "-5*ell**5 - 5*ell**4",
+      "5*b3*d3**4",
+      "5*b4*d4**4",
+      "5*b5*d5**4",
+      "-d3*d4*d5*ell"
+    ],
+    [
+      "ell**5",
+      "d3**5",
+      "d4**5",
+      "d5**5",
+      "0"
+    ]
+  ],
+  "B_row_monomial_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "C": "first three columns of B, corresponding to f2^5,f3^5,f4^5 modulo f1^5",
+  "q": "fourth column of B, corresponding to f5^5 modulo f1^5",
+  "h": "negative of fifth column of B, corresponding to P modulo f1^5",
+  "rank_reason": "Unique relation has all five entries nonzero, so every four pure-power columns are independent. Hence C has rank three.",
+  "patches": "Choose any of 120 three-row subsets R with Delta=det(C_R) nonzero. No additional pivot-column choices are needed.",
+  "fourteen_equations": "For each of the seven rows j outside R, det([C_R q_R; C_j q_j])=0 and det([C_R h_R; C_j h_j])=0.",
+  "pure_kernel": "r5=1; (r2,r3,r4)^t=-C_R^{-1}q_R; r1=-sum_{i=2}^5 r_i [X^5Y^5]f_i^5.",
+  "particular_weights": "lambda5^0=0; (lambda2^0,lambda3^0,lambda4^0)^t=C_R^{-1}h_R; lambda1^0=[X^5Y^5]P-sum_{i=2}^4 lambda_i^0 [X^5Y^5]f_i^5.",
+  "all_weights_mu1": "lambda_i(u)=lambda_i^0+u*r_i; exclude their finitely many zeros.",
+  "eta_fifth_power": "1/(5^5*product_i(lambda_i^0+u*r_i)); a degree-five rational map in u because product_i r_i is nonzero.",
+  "open_conditions": [
+    "Delta != 0",
+    "all r_i !=0",
+    "form span rank three",
+    "five discriminants !=0",
+    "ten pairwise homogeneous resultants !=0"
+  ],
+  "scope": "A single characteristic-zero point of this exact open system would give a dominant Dwork conic family after finite fifth-root covers, with trivial monomial stabilizer by R34. Existence/emptiness remains open. This is not a Chow or Hodge construction."
+}

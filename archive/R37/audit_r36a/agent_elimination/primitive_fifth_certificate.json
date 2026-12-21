@@ -1,0 +1,90 @@
+{
+  "claim": "The primitive fifth-root branch d^5=h^5=1, d!=1, c+e!=0 is empty under the stated full-relation and product conditions.",
+  "field": "QQ[r]/(r^4+r^3+r^2+r+1)",
+  "assumptions": [
+    "characteristic zero",
+    "all ten projective roots distinct",
+    "forms span dimension 3",
+    "fifth powers span dimension 4",
+    "unique fifth-power relation has all five coefficients nonzero",
+    "product belongs to fifth-power span",
+    "d has order 5",
+    "c+e!=0"
+  ],
+  "h_cases": [
+    "h=1 impossible by anti-power coefficients",
+    "h=d forces e=+/-c",
+    "h=d^4 gives invariant product contradiction",
+    "h=d^2 impossible by explicit unit certificate",
+    "h=d^3 reduces to h=d^2 by exchanging the last two forms"
+  ],
+  "q_reconstruction": "-2*r**3 + r + 1 + (r**3 + 2*r**2 + 2*r + 1)/C",
+  "g2": "4*C**2 - 6*C + r**3*(6*C**2 - 6*C - 2) + r**2*(2*C**2 - 12*C - 1) + r*(-2*C**2 - 6*C + 1) + 2",
+  "g3": "6*C**2 + r**3*(2 - 10*C) + r**2*(4 - 6*C**2) + r*(10*C + 3) + 1",
+  "sylvester_matrix": [
+    [
+      "6*r**3 + 2*r**2 - 2*r + 4",
+      "0",
+      "6 - 6*r**2",
+      "0"
+    ],
+    [
+      "-6*r**3 - 12*r**2 - 6*r - 6",
+      "6*r**3 + 2*r**2 - 2*r + 4",
+      "-10*r**3 + 10*r",
+      "6 - 6*r**2"
+    ],
+    [
+      "-2*r**3 - r**2 + r + 2",
+      "-6*r**3 - 12*r**2 - 6*r - 6",
+      "2*r**3 + 4*r**2 + 3*r + 1",
+      "-10*r**3 + 10*r"
+    ],
+    [
+      "0",
+      "-2*r**3 - r**2 + r + 2",
+      "0",
+      "2*r**3 + 4*r**2 + 3*r + 1"
+    ]
+  ],
+  "resultant_mod_Phi5": "140*r**3 + 140*r**2 + 20",
+  "resultant_norm": "484000000",
+  "bezout_multiplier_for_g2": "C*(-168*r**3 + 264*r**2 + 96*r + 48) + 552*r**3 + 224*r**2 + 276*r + 328",
+  "bezout_multiplier_for_g3": "C*(400*r**3 + 160*r**2 + 200*r + 240) - 188*r**3 - 176*r**2 - 164*r - 352",
+  "resultant_inverse_mod_Phi5": "7*r**3/1100 + 7*r**2/1100 + 3/550",
+  "number_of_checks": 30,
+  "checks": [
+    "first_three_fixed_0",
+    "first_three_fixed_1",
+    "first_three_fixed_2",
+    "anti_power_coefficient_1",
+    "anti_power_coefficient_2",
+    "anti_power_coefficient_3",
+    "anti_power_coefficient_4",
+    "anti_product_outer",
+    "anti_product_second",
+    "product_x8y2",
+    "outer_power_relation",
+    "Phi5_irreducible",
+    "h1_second_anticoefficient_nonzero",
+    "c_e_zero_first_odd",
+    "c_e_zero_remaining_odd",
+    "equal_h_difference",
+    "inverse_h_K",
+    "inverse_h_pair",
+    "T_is_well_defined",
+    "linear_q_coefficient",
+    "linear_q_unit",
+    "q_reconstruction",
+    "displayed_g2",
+    "displayed_g3",
+    "resultant_display",
+    "same_as_resultant_function",
+    "explicit_bezout",
+    "explicit_inverse",
+    "full_unit_certificate",
+    "norm"
+  ],
+  "status": "all exact assertions passed",
+  "limits": "No claim about arbitrary seven-parameter full-support configurations; no Hodge proof."
+}

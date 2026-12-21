@@ -1,0 +1,14 @@
+{
+  "status": "PASS: exact boundary identities verified",
+  "completed_boundaries": [
+    "c=0 or e=0",
+    "C+2d=B+2, without either pivot assumption"
+  ],
+  "nonzero_needed": "b!=0 from pairwise distinctness; after the first boundary, c,e!=0; no assumption on a-1-2B or the odd gap",
+  "last_exception": "B=-2,d^2=-1,h=-d,C=-2d,E=2d; independent odd vectors and endpoint contradiction checked",
+  "R34_dependencies": [
+    "c=e=0",
+    "P_odd=0, equivalently e=-c and h=d after c,e!=0"
+  ],
+  "scope": "Together with the already completed nonzero-odd-gap proof, this closes the entire monic six-parameter family under the original ten-root, form-rank3, power-rank4, full-relation and product-span hypotheses."
+}

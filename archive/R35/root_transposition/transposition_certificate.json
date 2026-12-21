@@ -1,0 +1,30 @@
+{
+  "status": "all exact assertions passed",
+  "field": "QQ and QQ(sqrt(-2))",
+  "apolar_E_over_30": [
+    "B**2*e1 - B**2 + 6*B*e1 - 4*B*e2 - 6*B + 2*e1 - 2*e2 + 2*e3 - 2",
+    "2*(B**2*e1 - B**2*e2 + 6*B*e1 - 6*B*e2 + 4*B*e3 - 4*B + 2*e1 - 2*e2 + 2*e3 - 2)",
+    "-B**2*e2 + B**2*e3 + 4*B*e1 - 6*B*e2 + 6*B*e3 + 2*e1 - 2*e2 + 2*e3 - 2"
+  ],
+  "apolar_product_over_6": [
+    "-B*e1**2 + 3*B*e2 + 2*e1**2 - e1*e2 - 6*e2 + 9*e3",
+    "2*(e1**2 + 3*e1*e3 - e2**2 - 3*e2)",
+    "-3*B*e1*e3 + B*e2**2 + e1*e2 + 6*e1*e3 - 2*e2**2 - 9*e3"
+  ],
+  "generic_determinant": "-2*B**3*(B + 8)",
+  "generic_product_obstruction": "2*B**2*(B + 8)/(B + 2)**2",
+  "exception_product_equations": [
+    "128*d*(9*d + 25)/75",
+    "256*d*(3*d + 5)/75",
+    "128*d*(21*d + 25)/75"
+  ],
+  "saturated_groebner_basis": [
+    "z + 1/8",
+    "e3 - 1",
+    "e2 - 1/3",
+    "e1 - 1/3",
+    "B + 8"
+  ],
+  "exception_relation_has_zero_coefficient_at": "(X+Y)^5",
+  "claim": "full five-support is impossible for this involution type"
+}

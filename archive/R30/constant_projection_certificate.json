@@ -1,0 +1,27 @@
+{
+  "status": "all exact assertions passed",
+  "original_equations": "direct scaled Fbar-Q*Cbar coefficient comparison",
+  "theta_handling": "necessary adjugate equations; no division by theta",
+  "symmetry": "f(x,y,p)=g(y,x,p)",
+  "symmetric_generator_order": "ascending p degree j=0,...,5; primitive sum then primitive divided difference",
+  "symmetric_contents": [
+    "13107200000",
+    "13107200000",
+    "819200000",
+    "819200000",
+    "12800000",
+    "12800000",
+    "800000",
+    "800000",
+    "50000",
+    "50000",
+    "3125",
+    "3125"
+  ],
+  "identity_one": "(u^2-4v)^2 is an explicit polynomial combination of the 12 symmetric inputs, verified by every dependency identity",
+  "identity_one_nodes": 52,
+  "identity_two": "(x^2+x-1)^5=sum of six explicit cofactors times f_j(x,x)",
+  "coefficient_identity_locus": "exactly x=y and x^2+x-1=0; all have Delta=0",
+  "conclusion": "No fixed (x,y) with Delta!=0 admits f(x,y,p)=g(x,y,p)=0 identically in p. Hence no horizontal constant-projection family in the original ansatz with AB!=0 and its eta relation.",
+  "limits": "No statement about moving (x,y), other plane/conic ansatzes, or arbitrary algebraic cycles."
+}

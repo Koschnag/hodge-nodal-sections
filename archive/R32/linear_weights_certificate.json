@@ -1,0 +1,132 @@
+{
+  "status": "all exact assertions passed",
+  "prime": 17,
+  "shape_point": {
+    "ell": 5,
+    "b3": 12,
+    "d3": 14,
+    "b4": 6,
+    "d4": 15,
+    "b5": 3,
+    "d5": 9
+  },
+  "eta": 3,
+  "eta5": 5,
+  "pivot_rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "Delta": 12,
+  "kernel_v": [
+    8,
+    12,
+    16,
+    15,
+    12
+  ],
+  "lambda1": 2,
+  "normalized_kernel": [
+    1,
+    4,
+    6,
+    8,
+    16,
+    6
+  ],
+  "six_equation_jacobian": [
+    [
+      10,
+      6,
+      9,
+      6,
+      1,
+      10,
+      10
+    ],
+    [
+      1,
+      9,
+      12,
+      4,
+      16,
+      8,
+      14
+    ],
+    [
+      2,
+      9,
+      5,
+      11,
+      5,
+      15,
+      3
+    ],
+    [
+      8,
+      12,
+      16,
+      12,
+      2,
+      9,
+      11
+    ],
+    [
+      7,
+      12,
+      2,
+      9,
+      6,
+      1,
+      0
+    ],
+    [
+      1,
+      10,
+      9,
+      6,
+      15,
+      10,
+      2
+    ]
+  ],
+  "eta5_derivative": [
+    16,
+    14,
+    0,
+    0,
+    11,
+    5,
+    4
+  ],
+  "extended_determinant_mod17": 9,
+  "coordinate_discriminants": [
+    1,
+    16,
+    3,
+    10,
+    7
+  ],
+  "pairwise_resultants": [
+    5,
+    14,
+    15,
+    9,
+    4,
+    10,
+    8,
+    16,
+    7,
+    12
+  ],
+  "rank_minor": 8,
+  "actual_coordinate_forms": [
+    "X*Y",
+    "4*X**2 + 10*X*Y + 3*Y**2",
+    "10*X**2 + X*Y + 4*Y**2",
+    "9*X**2 + 3*X*Y + 16*Y**2",
+    "16*X**2 + 14*X*Y + 8*Y**2"
+  ],
+  "scope": "The fixture is a known symmetric I2 conic. The nonzero determinants are exact modular certificates of rank and of a characteristic-zero nonempty etale patch, NOT a global absence or existence result for nonsymmetric conics."
+}

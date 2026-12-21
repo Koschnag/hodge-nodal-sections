@@ -1,0 +1,14 @@
+{
+  "status": "all exact assertions passed",
+  "original_quintic": "sum(z_i^5)-5*eta*product(z_i)",
+  "normalization": "16 times original restricted quintic equals the stated F exactly",
+  "parameter_relation": "p^5=eta^5*A^2*B^2",
+  "conic_coordinate_map": {
+    "x": "a2*b1/(a1*b2)",
+    "y": "a1*b3/(a2*b2)",
+    "b": "a1*b4/(a2*b2)"
+  },
+  "next_boundary_S5": "5*(r*u)^2-10*r*u+1",
+  "next_boundary_T5": "1-16*alpha-10*w+5*w^2+5*tau*r*w*(1+w)",
+  "scope": "Verifies our normalization independently; does not decide the origin of the discrepancy with the terse published x=3/4 identification."
+}

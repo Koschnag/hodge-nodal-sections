@@ -1,0 +1,61 @@
+{
+  "primitive_rank": 2605,
+  "hodge_numbers": [
+    1,
+    426,
+    1751,
+    426,
+    1
+  ],
+  "dwork_characters": 1296,
+  "pure_characters": 750,
+  "pure_rank": 1170,
+  "pure_blocks": [
+    {
+      "pattern": "001245",
+      "characters": 360,
+      "multiplicity": 1,
+      "rank": 360
+    },
+    {
+      "pattern": "001335",
+      "characters": 180,
+      "multiplicity": 2,
+      "rank": 360
+    },
+    {
+      "pattern": "001344",
+      "characters": 180,
+      "multiplicity": 2,
+      "rank": 360
+    },
+    {
+      "pattern": "002244",
+      "characters": 30,
+      "multiplicity": 3,
+      "rank": 90
+    }
+  ],
+  "old_720_fermat_lifts_all_paired": true,
+  "fermat_plane_pair_determinant": "6*rho**5*y**4 + 6*rho**4*x*y**3 + 6*rho**3*x**2*y**2 + 6*rho**2*x**3*y + 6*rho*x**4",
+  "cycle_degree": 12,
+  "cycle_self_intersection": 120,
+  "primitive_square": 96,
+  "two_branch_gram_determinant": 6912,
+  "shared_quadratic_subcover": "product_j(zeta6^(2j)*psi^2-1)=psi^6-1",
+  "certificates": [
+    {
+      "file": "hodge_r13_90klassen_zertifikat.json",
+      "rank": 90,
+      "prime": 7,
+      "sha256": "d247db4142cbef163d41fc18cb6685b59e1349ae10f63555882faa23ed2e5f46"
+    },
+    {
+      "file": "hodge_r13_360klassen_zertifikat.json",
+      "rank": 360,
+      "prime": 31,
+      "sha256": "8f975eedad38be82a39a7b542fb4da9c4e3dfcf46a6299f0c15e9f58af1e61d1"
+    }
+  ],
+  "limits": "Exact finite checks support the separately written geometry; no formal proof assistant and no general Hodge-conjecture proof."
+}

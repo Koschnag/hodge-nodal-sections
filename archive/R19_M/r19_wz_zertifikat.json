@@ -1,0 +1,15 @@
+{
+  "source": "https://arxiv.org/pdf/2503.00570, section 4.2",
+  "original_scalar_proof": "https://arxiv.org/pdf/2312.14051v4, Example VII",
+  "arithmetic": "exact rational functions over Q(n,k)",
+  "wz_residual": "0",
+  "R_at_k_0": "1930*n**2 + 549*n + 45",
+  "R_over_k_limit": "1152*n + 192",
+  "majorant_polynomial": "7*j**2/4 + 6*j*n + 19*j/4 + 6*n**2 + 9*n + 75/128",
+  "majorant_ratio": "3375/4096",
+  "normalized_u2": "-5/6",
+  "normalized_u3_after_integral_identities": "0",
+  "classical_shift_contiguity_residual": "0",
+  "scope": "Exact algebra supporting the written WZ and analytic audit; code alone does not prove analytic limits or a Hodge claim.",
+  "status": "PASS"
+}

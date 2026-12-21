@@ -1,0 +1,67 @@
+{
+  "status": "all independent exact retained-point checks passed",
+  "primes": [
+    {
+      "prime": 7,
+      "verified_dependencies": 44,
+      "counts": {
+        "raw_triples": 14625,
+        "open_shapes": 13197,
+        "pure_power_dependent": 44,
+        "pure_fullsupport5": 2,
+        "pure_support4": 42,
+        "rank3_product_shapes": 6,
+        "support4": 6,
+        "support5": 0,
+        "other": 0
+      }
+    },
+    {
+      "prime": 11,
+      "verified_dependencies": 14,
+      "counts": {
+        "raw_triples": 826929,
+        "open_shapes": 717241,
+        "pure_power_dependent": 14,
+        "pure_fullsupport5": 14,
+        "pure_support4": 0,
+        "rank3_product_shapes": 0,
+        "support4": 0,
+        "support5": 0,
+        "other": 0
+      }
+    },
+    {
+      "prime": 13,
+      "verified_dependencies": 214,
+      "counts": {
+        "raw_triples": 3328831,
+        "open_shapes": 2896591,
+        "pure_power_dependent": 214,
+        "pure_fullsupport5": 8,
+        "pure_support4": 206,
+        "rank3_product_shapes": 10,
+        "support4": 10,
+        "support5": 0,
+        "other": 0
+      }
+    },
+    {
+      "prime": 17,
+      "verified_dependencies": 28,
+      "counts": {
+        "raw_triples": 28857375,
+        "open_shapes": 25476067,
+        "pure_power_dependent": 28,
+        "pure_fullsupport5": 28,
+        "pure_support4": 0,
+        "rank3_product_shapes": 0,
+        "support4": 0,
+        "support5": 0,
+        "other": 0
+      }
+    }
+  ],
+  "scope": "C++ enumeration exhausts only stated rational Fp shape charts. Python independently verifies every retained pure-power dependency, its support, open conditions, and product-span membership. No characteristic-zero absence conclusion.",
+  "F7_agrees_with_R32": true
+}

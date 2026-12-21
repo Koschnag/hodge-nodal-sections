@@ -1,0 +1,158 @@
+{
+  "status": "all exact patch and boundary-gate assertions passed",
+  "fixtures": [
+    {
+      "prime": 7,
+      "shape": [
+        3,
+        1,
+        3,
+        5,
+        6,
+        6,
+        5
+      ],
+      "pivot_rows_reduced": [
+        0,
+        1,
+        2
+      ],
+      "Delta": 2,
+      "pure_relation": [
+        5,
+        4,
+        0,
+        2,
+        1
+      ],
+      "particular_lambda_mu1": [
+        1,
+        5,
+        2,
+        0,
+        0
+      ],
+      "pure_relation_full_support": false,
+      "product_in_span": true,
+      "schur_residual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "prime": 11,
+      "shape": [
+        5,
+        6,
+        5,
+        10,
+        6,
+        1,
+        6
+      ],
+      "pivot_rows_reduced": [
+        0,
+        1,
+        2
+      ],
+      "Delta": 2,
+      "pure_relation": [
+        2,
+        2,
+        9,
+        10,
+        1
+      ],
+      "particular_lambda_mu1": [
+        1,
+        2,
+        9,
+        0,
+        0
+      ],
+      "pure_relation_full_support": true,
+      "product_in_span": false,
+      "schur_residual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "scope": "A single characteristic-zero point of this exact open system would give a dominant Dwork conic family after finite fifth-root covers, with trivial monomial stabilizer by R34. Existence/emptiness remains open. This is not a Chow or Hodge construction."
+}

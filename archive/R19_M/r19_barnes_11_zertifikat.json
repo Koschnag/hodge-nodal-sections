@@ -1,0 +1,56 @@
+{
+  "exact_checks_passed": true,
+  "scope": "Exact coefficient and polarization algebra supporting the written contour proof.",
+  "weights": [
+    "-3/4 - 3*sqrt(3)*I/4",
+    "135/4 + 45*sqrt(3)*I/4",
+    "-93",
+    "135/4 - 45*sqrt(3)*I/4",
+    "-3/4 + 3*sqrt(3)*I/4"
+  ],
+  "cotangent_coefficients": [
+    "-9*I",
+    "-9*P",
+    "12*I*P**2",
+    "9*P**3",
+    "-36*I*P**4"
+  ],
+  "after_B_factor": [
+    "-9*I",
+    "-9*P",
+    "57*I*P**2",
+    "54*P**3",
+    "-144*I*P**4"
+  ],
+  "after_phase_correction": [
+    "-9*I",
+    "0",
+    "105*I*P**2/2",
+    "0",
+    "-939*I*P**4/8"
+  ],
+  "period_coefficients_H0_to_H4": [
+    "-313*I*P**2/48",
+    "0",
+    "35*I/12",
+    "0",
+    "-I/(2*P**2)"
+  ],
+  "J_eta": [
+    "313*P**2/24",
+    "0",
+    "-35/6",
+    "0",
+    "P**(-2)"
+  ],
+  "eta_norm": "193/9",
+  "geometric_vector_norm": "579/2",
+  "numerical_cross_check": {
+    "working_decimal_digits": 70,
+    "nonzero_comparison_rho_2": "(-2.027956861136238891289858 - 3.512524319045868119156982j)",
+    "barnes_comparison_absolute_difference": "2.07357255139e-69",
+    "candidate_R11_absolute": "1.27596691584e-65",
+    "candidate_theta_R11_absolute": "3.59329345848e-67",
+    "status": "Floating point cross-check, not an exact zero proof."
+  }
+}

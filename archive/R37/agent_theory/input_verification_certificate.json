@@ -1,0 +1,758 @@
+{
+  "status": "PASS: exact reconstruction of the current input; no elimination or saturation performed",
+  "date": "2026-12-05",
+  "sympy_version": "1.14.0",
+  "input_name": "r36_next_even_fixed_system.json",
+  "input_bytes": 27439,
+  "input_sha256": "7ab408ca45c98bef95047bc1cc19600b96a942cecacd5492ff627141ac295696",
+  "independent_construction": "Polynomial convolution, Cramer determinants, fourteen bordered determinants, homogeneous resultant coefficient formula; no historical generator imported",
+  "equation_count": 14,
+  "open_factor_count": 20,
+  "delta": "500*b*c*(a - 2*b**2 - 1)*(b**2 - c**2 - 2*d + 2)",
+  "checks_passed": 145,
+  "checks_by_group": {
+    "shape": 14,
+    "forms": 5,
+    "pivot": 10,
+    "schur": 14,
+    "equations": 14,
+    "reconstruction": 33,
+    "roots": 15,
+    "open_factors": 40
+  },
+  "checks": [
+    {
+      "group": "shape",
+      "name": "six variables in specified order",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "five forms",
+      "passed": true
+    },
+    {
+      "group": "forms",
+      "name": "g_0",
+      "passed": true
+    },
+    {
+      "group": "forms",
+      "name": "g_1",
+      "passed": true
+    },
+    {
+      "group": "forms",
+      "name": "g_2",
+      "passed": true
+    },
+    {
+      "group": "forms",
+      "name": "g_3",
+      "passed": true
+    },
+    {
+      "group": "forms",
+      "name": "g_4",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "power matrix is 11 by 5",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "product vector has eleven rows",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "pivot rows",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "pivot columns",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "remaining rows",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "seven power equations",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "seven product equations",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "closed determinant formula",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "stored determinant",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "power pivot row 0",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "product pivot row 0",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "power pivot row 1",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "product pivot row 1",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "power pivot row 2",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "product pivot row 2",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "power pivot row 3",
+      "passed": true
+    },
+    {
+      "group": "pivot",
+      "name": "product pivot row 3",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 4",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 4",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 4",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 4",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 5",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 5",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 5",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 5",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 6",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 6",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 6",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 6",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 7",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 7",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 7",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 7",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 8",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 8",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 8",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 8",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 9",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 9",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 9",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 9",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "power bordered determinant row 10",
+      "passed": true
+    },
+    {
+      "group": "schur",
+      "name": "product bordered determinant row 10",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored power equation row 10",
+      "passed": true
+    },
+    {
+      "group": "equations",
+      "name": "stored product equation row 10",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "five relation coefficients",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "five product numerators",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "relation coefficient 0",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "product numerator 0",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "relation coefficient 1",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "product numerator 1",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "relation coefficient 2",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "product numerator 2",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "relation coefficient 3",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "product numerator 3",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "relation coefficient 4",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "product numerator 4",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "product denominator",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 0",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 0",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 1",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 1",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 2",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 2",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 3",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 3",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 4",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 4",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 5",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 5",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 6",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 6",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 7",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 7",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 8",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 8",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 9",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 9",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full relation residual row 10",
+      "passed": true
+    },
+    {
+      "group": "reconstruction",
+      "name": "full product residual row 10",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "five discriminants",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "discriminant 0",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "discriminant 1",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "discriminant 2",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "discriminant 3",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "discriminant 4",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 01",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 02",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 03",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 04",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 12",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 13",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 14",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 23",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 24",
+      "passed": true
+    },
+    {
+      "group": "roots",
+      "name": "homogeneous resultant 34",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "exact ten resultant labels",
+      "passed": true
+    },
+    {
+      "group": "shape",
+      "name": "exactly twenty open factors",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 0",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 0 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 1",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 1 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 2",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 2 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 3",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 3 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 4",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 4 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 5",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 5 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 6",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 6 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 7",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 7 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 8",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 8 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 9",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 9 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 10",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 10 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 11",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 11 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 12",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 12 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 13",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 13 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 14",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 14 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 15",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 15 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 16",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 16 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 17",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 17 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 18",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 18 is not the zero polynomial",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 19",
+      "passed": true
+    },
+    {
+      "group": "open_factors",
+      "name": "open factor 19 is not the zero polynomial",
+      "passed": true
+    }
+  ],
+  "logical_implications_not_encoded_as_new_equations": [
+    "delta!=0 makes the first four fifth-power columns independent; the seven power equations therefore give power rank exactly four.",
+    "The four Cramer numerators and delta are the five relation coefficients up to signs; their nonvanishing gives full support.",
+    "The seven product equations give P=sum(v_i/delta)*g_i^5 for i=0,...,3.",
+    "The five discriminants and ten homogeneous resultants give ten distinct projective roots.",
+    "Form rank three follows from distinct form lines and power rank four by the pencil/Vandermonde lemma in input_audit.md; it is not asserted from delta alone."
+  ],
+  "coverage": "Only the stated monic six-parameter even-fixed chart on delta!=0; delta=0, coefficient-boundary charts and other rank patches remain open."
+}

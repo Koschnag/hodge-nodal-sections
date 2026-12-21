@@ -1,0 +1,137 @@
+{
+  "status": "exact rank-patch formulation; global component classification NOT performed",
+  "variables": [
+    "ell",
+    "b3",
+    "d3",
+    "b4",
+    "d4",
+    "b5",
+    "d5"
+  ],
+  "forms": [
+    "X*Y",
+    "(X - Y)*(X - Y*ell)",
+    "X**2 + X*Y*b3 + Y**2*d3",
+    "X**2 + X*Y*b4 + Y**2*d4",
+    "X**2 + X*Y*b5 + Y**2*d5"
+  ],
+  "coefficient_matrix": [
+    [
+      "0",
+      "1",
+      "1",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "-5*ell - 5",
+      "5*b3",
+      "5*b4",
+      "5*b5",
+      "-1"
+    ],
+    [
+      "0",
+      "10*ell**2 + 25*ell + 10",
+      "10*b3**2 + 5*d3",
+      "10*b4**2 + 5*d4",
+      "10*b5**2 + 5*d5",
+      "-b3 - b4 - b5 + ell + 1"
+    ],
+    [
+      "0",
+      "-10*ell**3 - 50*ell**2 - 50*ell - 10",
+      "10*b3**3 + 20*b3*d3",
+      "10*b4**3 + 20*b4*d4",
+      "10*b5**3 + 20*b5*d5",
+      "-b3*b4 - b3*b5 + b3*ell + b3 - b4*b5 + b4*ell + b4 + b5*ell + b5 - d3 - d4 - d5 - ell"
+    ],
+    [
+      "0",
+      "5*ell**4 + 50*ell**3 + 100*ell**2 + 50*ell + 5",
+      "5*b3**4 + 30*b3**2*d3 + 10*d3**2",
+      "5*b4**4 + 30*b4**2*d4 + 10*d4**2",
+      "5*b5**4 + 30*b5**2*d5 + 10*d5**2",
+      "-b3*b4*b5 + b3*b4*ell + b3*b4 + b3*b5*ell + b3*b5 - b3*d4 - b3*d5 - b3*ell + b4*b5*ell + b4*b5 - b4*d3 - b4*d5 - b4*ell - b5*d3 - b5*d4 - b5*ell + d3*ell + d3 + d4*ell + d4 + d5*ell + d5"
+    ],
+    [
+      "1",
+      "-ell**5 - 25*ell**4 - 100*ell**3 - 100*ell**2 - 25*ell - 1",
+      "b3**5 + 20*b3**3*d3 + 30*b3*d3**2",
+      "b4**5 + 20*b4**3*d4 + 30*b4*d4**2",
+      "b5**5 + 20*b5**3*d5 + 30*b5*d5**2",
+      "b3*b4*b5*ell + b3*b4*b5 - b3*b4*d5 - b3*b4*ell - b3*b5*d4 - b3*b5*ell + b3*d4*ell + b3*d4 + b3*d5*ell + b3*d5 - b4*b5*d3 - b4*b5*ell + b4*d3*ell + b4*d3 + b4*d5*ell + b4*d5 + b5*d3*ell + b5*d3 + b5*d4*ell + b5*d4 - d3*d4 - d3*d5 - d3*ell - d4*d5 - d4*ell - d5*ell"
+    ],
+    [
+      "0",
+      "5*ell**5 + 50*ell**4 + 100*ell**3 + 50*ell**2 + 5*ell",
+      "5*b3**4*d3 + 30*b3**2*d3**2 + 10*d3**3",
+      "5*b4**4*d4 + 30*b4**2*d4**2 + 10*d4**3",
+      "5*b5**4*d5 + 30*b5**2*d5**2 + 10*d5**3",
+      "-b3*b4*b5*ell + b3*b4*d5*ell + b3*b4*d5 + b3*b5*d4*ell + b3*b5*d4 - b3*d4*d5 - b3*d4*ell - b3*d5*ell + b4*b5*d3*ell + b4*b5*d3 - b4*d3*d5 - b4*d3*ell - b4*d5*ell - b5*d3*d4 - b5*d3*ell - b5*d4*ell + d3*d4*ell + d3*d4 + d3*d5*ell + d3*d5 + d4*d5*ell + d4*d5"
+    ],
+    [
+      "0",
+      "-10*ell**5 - 50*ell**4 - 50*ell**3 - 10*ell**2",
+      "10*b3**3*d3**2 + 20*b3*d3**3",
+      "10*b4**3*d4**2 + 20*b4*d4**3",
+      "10*b5**3*d5**2 + 20*b5*d5**3",
+      "-b3*b4*d5*ell - b3*b5*d4*ell + b3*d4*d5*ell + b3*d4*d5 - b4*b5*d3*ell + b4*d3*d5*ell + b4*d3*d5 + b5*d3*d4*ell + b5*d3*d4 - d3*d4*d5 - d3*d4*ell - d3*d5*ell - d4*d5*ell"
+    ],
+    [
+      "0",
+      "10*ell**5 + 25*ell**4 + 10*ell**3",
+      "10*b3**2*d3**3 + 5*d3**4",
+      "10*b4**2*d4**3 + 5*d4**4",
+      "10*b5**2*d5**3 + 5*d5**4",
+      "-b3*d4*d5*ell - b4*d3*d5*ell - b5*d3*d4*ell + d3*d4*d5*ell + d3*d4*d5"
+    ],
+    [
+      "0",
+      "-5*ell**5 - 5*ell**4",
+      "5*b3*d3**4",
+      "5*b4*d4**4",
+      "5*b5*d5**4",
+      "-d3*d4*d5*ell"
+    ],
+    [
+      "0",
+      "ell**5",
+      "d3**5",
+      "d4**5",
+      "d5**5",
+      "0"
+    ]
+  ],
+  "row_monomial": "row j corresponds to X^(10-j)*Y^j; first column is e_5",
+  "N": "columns 1 through 5 in zero-based indexing of M",
+  "pivot_rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "remaining_rows": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "kernel": "v_j=(-1)^j det(N[pivot_rows, columns other than j]), j=0,...,4",
+  "weights": "lambda_1=-N[row 5]*v; (lambda_2,lambda_3,lambda_4,lambda_5,mu)=v",
+  "six_equations": "N[row]*v=0 for row in remaining_rows; equivalently the six five-by-five determinants obtained by appending that row to the four pivot rows",
+  "open_conditions": [
+    "rank of the four pivot rows is 4",
+    "all lambda_i and mu nonzero",
+    "five quadratic forms span dimension 3",
+    "all five discriminants and ten pairwise homogeneous resultants nonzero"
+  ],
+  "specific_verified_patch": "Delta=det(N[pivot_rows, first four columns]) != 0, so mu=Delta !=0",
+  "eta_fifth_power": "mu^5/(5^5*lambda_1*lambda_2*lambda_3*lambda_4*lambda_5)",
+  "exceptions": "Other pivot charts, rank at most 3 of N with row5 removed, zero weights, tangency/shared-root boundaries, and all nonsymmetric component classification remain unclassified."
+}

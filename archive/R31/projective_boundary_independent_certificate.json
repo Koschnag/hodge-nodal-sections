@@ -1,0 +1,8 @@
+{
+  "status": "all independent exact assertions passed",
+  "method": "dehomogenized residue, separate exact derivation",
+  "resultant": "-102400*(B - 1)**4*(B + 1)**2*(B**2 - 18*B + 1)",
+  "leading_coefficient_gcd": "1",
+  "eta5": "1048576*A/(3125*B**2*z**2)",
+  "scope": "All B!=1 solutions have finite eta. B=1 means A=1 and a plane through an isolated boundary line; use prior R24 for Galois-invariants. Plane eigen-types(3,0),(2,1),(1,2) covered as detailed in audit note."
+}

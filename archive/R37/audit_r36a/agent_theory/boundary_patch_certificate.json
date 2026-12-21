@@ -1,0 +1,50 @@
+{
+  "research_date": "2026-12-05",
+  "status": "all exact assertions passed",
+  "claim": "All admissible full-five-support points of the partial reflection chart have (d-1)*(h-1)*Delta nonzero.",
+  "hypotheses": [
+    "algebraically closed characteristic zero",
+    "ten distinct projective roots",
+    "forms rank three",
+    "fifth powers rank four",
+    "unique relation full support",
+    "product in fifth-power span"
+  ],
+  "number_of_checks": 25,
+  "checks": [
+    "swap_fixed_form_0",
+    "swap_fixed_form_1",
+    "swap_fixed_form_2",
+    "swap_fixed_form_3",
+    "fifth_power_invariance_ideal_is_h_minus_one",
+    "power_row_zero",
+    "power_row_two_0",
+    "power_row_two_1",
+    "power_row_two_2",
+    "power_row_two_3",
+    "power_row_two_4",
+    "product_row_zero",
+    "product_row_two",
+    "row_elimination_identity",
+    "h_equals_d_after_middle_opposition",
+    "T_action_0",
+    "T_action_1",
+    "T_action_2",
+    "T_action_3",
+    "T_action_4",
+    "odd_row_one",
+    "odd_row_three",
+    "odd_elimination",
+    "linear_boundary_contradiction",
+    "final_boundary_ideal"
+  ],
+  "sympy_version": "1.14.0",
+  "swap_invariance_groebner_basis": [
+    "h - 1"
+  ],
+  "final_boundary_groebner_basis": [
+    "-B + C",
+    "d - 1"
+  ],
+  "limitations": "Does not decide the remaining open patch; does not cover all five-quadric configurations."
+}

@@ -1,0 +1,148 @@
+{
+  "all_exact_assertions_passed": true,
+  "primitive_rank": 2605,
+  "pure_middle_rank": 1170,
+  "mixed_rank": 1435,
+  "F3_seeds": 427,
+  "jets_tested": 2562,
+  "nonzero_jets": 1200,
+  "zero_jets": 1362,
+  "every_seed_reaches_all_valid_lifts": 427,
+  "D_rank": 1195,
+  "conjugate_D_rank": 1195,
+  "intersection_rank": 955,
+  "D_plus_conjugate_D_rank": 1435,
+  "mixed_patterns": {
+    "000000": {
+      "characters": 1,
+      "rank_each": 5,
+      "Hodge_numbers_40_to_04": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "D_rank_each": 5,
+      "D_plus_conjugate_rank_each": 5
+    },
+    "000015": {
+      "characters": 30,
+      "rank_each": 3,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "D_rank_each": 3,
+      "D_plus_conjugate_rank_each": 3
+    },
+    "000024": {
+      "characters": 30,
+      "rank_each": 3,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "D_rank_each": 3,
+      "D_plus_conjugate_rank_each": 3
+    },
+    "000033": {
+      "characters": 15,
+      "rank_each": 4,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "D_rank_each": 4,
+      "D_plus_conjugate_rank_each": 4
+    },
+    "000114": {
+      "characters": 60,
+      "rank_each": 3,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "D_rank_each": 3,
+      "D_plus_conjugate_rank_each": 3
+    },
+    "000123": {
+      "characters": 120,
+      "rank_each": 2,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "D_rank_each": 2,
+      "D_plus_conjugate_rank_each": 2
+    },
+    "000222": {
+      "characters": 20,
+      "rank_each": 4,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "D_rank_each": 4,
+      "D_plus_conjugate_rank_each": 4
+    },
+    "000255": {
+      "characters": 60,
+      "rank_each": 3,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "D_rank_each": 3,
+      "D_plus_conjugate_rank_each": 3
+    },
+    "000345": {
+      "characters": 120,
+      "rank_each": 2,
+      "Hodge_numbers_40_to_04": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "D_rank_each": 0,
+      "D_plus_conjugate_rank_each": 2
+    },
+    "001122": {
+      "characters": 90,
+      "rank_each": 3,
+      "Hodge_numbers_40_to_04": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "D_rank_each": 3,
+      "D_plus_conjugate_rank_each": 3
+    }
+  },
+  "scope": "Exact Fermat residue reductions; analytic continuation and very-general conclusion are proved in r14_generic_monodromy.md."
+}

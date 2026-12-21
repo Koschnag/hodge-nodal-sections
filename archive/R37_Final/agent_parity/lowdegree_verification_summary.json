@@ -1,0 +1,52 @@
+{
+  "status": "all five low-degree p branches excluded by direct rational identities",
+  "plane_identities": [
+    {
+      "branch": "p",
+      "target": "S",
+      "verified": true
+    },
+    {
+      "branch": "p - 1",
+      "target": "S*(S - 2)*(61*S**4 + 52*S**3 - 128*S**2 - 80*S + 48)/61",
+      "verified": true
+    },
+    {
+      "branch": "35*p**2 + 66*p + 35",
+      "target": "S - 5*p - 5",
+      "verified": true
+    },
+    {
+      "branch": "p**2 - 6*p + 1",
+      "target": "S",
+      "verified": true
+    },
+    {
+      "branch": "p**2 + 1",
+      "target": "S**5 + S**4*p + S**4 - 4*S**3*p - 4*S**2*p + 4*S**2 - 4*S - 4*p - 4",
+      "verified": true
+    }
+  ],
+  "unit_identities": [
+    {
+      "branch": "q35",
+      "target": "1",
+      "verified": true,
+      "generators_used": 2
+    },
+    {
+      "branch": "p1_quartic",
+      "target": "1",
+      "verified": true,
+      "generators_used": 2
+    }
+  ],
+  "exclusion_reasons": {
+    "p=0": "forces S=0, excluded by h!=-d; no assumption p!=0 was used",
+    "p^2-6p+1=0": "forces S=0 (also K=0), outside the generic open set",
+    "p^2+1=0": "forces (S^2-2p)^3=0, hence A=0, outside the generic open set",
+    "35p^2+66p+35=0": "forces S=5(p+1); Qa and necessary even equations have unit ideal",
+    "p=1": "S=0 or S=2 are outside the generic open set; the remaining quartic branch has a unit identity"
+  },
+  "limits": "Only the five specified factors of the parent resultant. The two octic factors are handled separately."
+}

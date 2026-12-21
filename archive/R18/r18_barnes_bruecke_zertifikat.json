@@ -1,0 +1,49 @@
+{
+  "exact_checks_passed": true,
+  "gamma_ratios_d_kappa_over_kappa2": [
+    "1/12",
+    "9/4",
+    "16/3",
+    "9/4",
+    "1/12"
+  ],
+  "trigonometric_weights": [
+    "-21/4 - 9*sqrt(3)*I/4",
+    "567/4 + 117*sqrt(3)*I/4",
+    "-336",
+    "567/4 - 117*sqrt(3)*I/4",
+    "-21/4 + 9*sqrt(3)*I/4"
+  ],
+  "trigonometric_coefficients": [
+    "-18*I",
+    "0",
+    "24*I*P**2",
+    "0",
+    "-120*I*P**4"
+  ],
+  "after_B_factor_coefficients": [
+    "-18*I",
+    "0",
+    "114*I*P**2",
+    "0",
+    "-336*I*P**4"
+  ],
+  "normalization_common": "1/(18*P**2)",
+  "AG_polarization_product": [
+    "56*P**2/3",
+    "0",
+    "-19/3",
+    "0",
+    "P**(-2)"
+  ],
+  "numerical_cross_check": {
+    "working_decimal_digits": 65,
+    "series_terms_at_lambda_1e_6": 100,
+    "nonzero_comparison_psi_2_original": "(1.652228787762204982060344e-63 - 1.925404211199953605176229j)",
+    "nonzero_comparison_psi_2_barnes": "(0.0 - 1.925404211199953605176229j)",
+    "comparison_absolute_difference": "3.49424071857e-63",
+    "candidate_R_absolute": "5.83407682299e-62",
+    "candidate_theta_R_absolute": "4.68131489866e-63",
+    "status": "Floating point cross-check only; no interval enclosure or exact zero proof."
+  }
+}

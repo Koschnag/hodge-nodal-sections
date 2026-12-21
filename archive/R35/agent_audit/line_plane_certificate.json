@@ -1,0 +1,29 @@
+{
+  "status": "all_exact_assertions_passed",
+  "field": "QQ",
+  "sympy_version": "1.14.0",
+  "equations": [
+    "B**2*k + 1",
+    "B*k*(A + k**2) + 1",
+    "10*A**2*k + 20*A*k**3 + 2*k**5 + m**5 + 2",
+    "-A + 3*B + k**2"
+  ],
+  "lex_order": [
+    "A",
+    "B",
+    "m",
+    "k"
+  ],
+  "reduced_groebner_basis": [
+    "A + 2*k**2",
+    "B + k**2",
+    "m**5",
+    "k**5 + 1"
+  ],
+  "after_imposing_m_nonzero": [
+    "1"
+  ],
+  "all_plane_conic_factors_checked": true,
+  "scope": "Only the Klein-four normal form of conics in Fermat line-containing planes; the separate geometric reduction uses Mustata Corollary 7.1.",
+  "not_claimed": "No exclusion of all full-five-support configurations; no Hodge proof or counterexample."
+}

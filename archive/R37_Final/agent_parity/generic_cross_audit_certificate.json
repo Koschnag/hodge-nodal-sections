@@ -1,0 +1,27 @@
+{
+  "status": "all listed generic reduction identities verified exactly; no emptiness claim",
+  "symmetric_notation": {
+    "A": "-2*p + s**2",
+    "Z": "p**2 - 2*p + s**2 + 1",
+    "K": "p**2 - 6*p + 3*s**2 + 1",
+    "m": "p + s + 1"
+  },
+  "odd_middle_G_compact": "8*s*(-2*p + s**2)*(p + s + 1)*(p**2 - 2*p + s**2 + 1) + 3*s*(p + s + 1)*(p**2 - 6*p + 3*s**2 + 1)**2 - (-64*p + 32*s**2)*(p**2 - 6*p + 3*s**2 + 1)*(p**2 - 2*p + s**2 + 1)",
+  "k": "(-8*p + 4*s**2)/(p**2 - 6*p + 3*s**2 + 1)",
+  "kappa": "-d**2*(18*k**2 + 6) + 16*k*(d**3 + d) + (d**4 + 1)*(k**2 - 5)",
+  "N": "64*(1 - k)**2",
+  "W": "16*k*(-p + s**2 + 1) + s*(-18*k**2 + (k**2 - 5)*(-2*p + s**2) - 6)",
+  "pi": "-64*s*(1 - k)**2*(-2*p + s**2)/(16*k*(-p + s**2 + 1) + s*(-18*k**2 + (k**2 - 5)*(-2*p + s**2) - 6)) + 1",
+  "sigma": "8*(pi+p^2)/K",
+  "ratio_polynomial": "2*d*(-d + s) - k*s + 2*k*z*(-d*(-d + s) + 1) + z**2*(k*s - 2)",
+  "ratio_polynomial_symmetric": "(k*s-2)*z^2+2*k*(1-p)*z+2*p-k*s",
+  "remaining_even_product_coefficients": [
+    "1",
+    "a + d + h + 2*k + r*(-2*d + k*(d**2 + 1))",
+    "a*(d + h + 2*k + r*(-2*d + k*(d**2 + 1))) + d*h + 2*k*(d + h + r*(-2*d + k*(d**2 + 1))) + 1",
+    "a*(d*h + 2*k*(d + h + r*(-2*d + k*(d**2 + 1))) + 1) + 2*d*h*k + d + h + r*(-2*d + k*(d**2 + 1))",
+    "a*(2*d*h*k + d + h + r*(-2*d + k*(d**2 + 1))) + d*h",
+    "a*d*h"
+  ],
+  "limits": "Only the generic branch after excluding L=0,d^2=1,h^2=1,h=+/-d; all denominator and open-condition arguments must be retained."
+}

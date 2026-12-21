@@ -1,0 +1,27 @@
+{
+  "status": "PASS: read-only reconstruction audit; system remains PREPARED ONLY",
+  "source_sha256": "14f82bde2b2654ae2dbe810f113645c72d4d9e3b442aff2a11a8c27ba9a7ee3e",
+  "generator_sha256": "ff49d74cdf60a579eaf866ee9da2879be35ad89cd24f95d9d3eda88394fa9349",
+  "parameters": 7,
+  "row_patches": 120,
+  "equations": 14,
+  "open_factor_entries": 50,
+  "open_factor_counts": {
+    "full_relation_including_pivot": 5,
+    "discriminants": 5,
+    "resultants": 10,
+    "R37_invariants": 30
+  },
+  "ambient_minor_witness": {
+    "ell": 2,
+    "b2": 3,
+    "d2": 5,
+    "b3": 7,
+    "d3": 11,
+    "b4": 13,
+    "d4": 17
+  },
+  "ambient_witness_caution": "Only proves that all 120 minor polynomials are nonzero polynomials; not a solution of the power/product equations and not an admissible point.",
+  "no_input_mutation": true,
+  "no_saturation_or_solution_computed": true
+}

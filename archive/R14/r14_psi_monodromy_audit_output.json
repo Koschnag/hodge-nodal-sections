@@ -1,0 +1,188 @@
+{
+  "all_exact_assertions_passed": true,
+  "coefficient_field": "Q(zeta_6), zeta_6^2-zeta_6+1=0",
+  "generators": "A^j (A^(-1) B) A^(-j), j=0,...,5; A^6=I",
+  "mixed_patterns": [
+    {
+      "pattern": "000000",
+      "rank": 5,
+      "alpha_numerators_mod6": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "psi_generated_associative_algebra_dimension": 25,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000015",
+      "rank": 3,
+      "alpha_numerators_mod6": [
+        2,
+        3,
+        4
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        0
+      ],
+      "psi_generated_associative_algebra_dimension": 9,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000024",
+      "rank": 3,
+      "alpha_numerators_mod6": [
+        1,
+        3,
+        5
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        0
+      ],
+      "psi_generated_associative_algebra_dimension": 9,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000033",
+      "rank": 4,
+      "alpha_numerators_mod6": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "psi_generated_associative_algebra_dimension": 16,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000114",
+      "rank": 3,
+      "alpha_numerators_mod6": [
+        1,
+        3,
+        4
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        5
+      ],
+      "psi_generated_associative_algebra_dimension": 9,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000123",
+      "rank": 2,
+      "alpha_numerators_mod6": [
+        1,
+        2
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0
+      ],
+      "psi_generated_associative_algebra_dimension": 4,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000222",
+      "rank": 4,
+      "alpha_numerators_mod6": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "psi_generated_associative_algebra_dimension": 16,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000255",
+      "rank": 3,
+      "alpha_numerators_mod6": [
+        2,
+        3,
+        5
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0,
+        1
+      ],
+      "psi_generated_associative_algebra_dimension": 9,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "000345",
+      "rank": 2,
+      "alpha_numerators_mod6": [
+        4,
+        5
+      ],
+      "beta_numerators_mod6": [
+        0,
+        0
+      ],
+      "psi_generated_associative_algebra_dimension": 4,
+      "absolutely_irreducible_on_actual_psi_base": true
+    },
+    {
+      "pattern": "001122",
+      "rank": 3,
+      "alpha_numerators_mod6": [
+        1,
+        2,
+        3
+      ],
+      "beta_numerators_mod6": [
+        0,
+        5,
+        4
+      ],
+      "psi_generated_associative_algebra_dimension": 9,
+      "absolutely_irreducible_on_actual_psi_base": true
+    }
+  ],
+  "pure_split_control": {
+    "pattern": "002244",
+    "rank": 3,
+    "alpha_numerators_mod6": [
+      1,
+      3,
+      5
+    ],
+    "beta_numerators_mod6": [
+      0,
+      4,
+      2
+    ],
+    "psi_generated_associative_algebra_dimension": 3,
+    "absolutely_irreducible_on_actual_psi_base": false
+  },
+  "scope": "Actual psi-base irreducibility only; no automatic claim of irreducibility after every finite cover. The generic Hodge proof has an independent jet argument."
+}

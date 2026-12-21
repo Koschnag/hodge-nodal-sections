@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "branch": "h=-d, T_d=T_h=0, on the prepared R37 open chart",
+  "split": "d=0 forbidden by a common root of g3,g4; k=0 or d^2=-1",
+  "d_squared_minus_one": "pure endpoint equations contradict full support after odd product forces a=t=+/-1",
+  "B2": "six necessary equations generate unit ideal over QQ[a,t]; explicit exact certificates checked",
+  "checks": {
+    "pure": {
+      "target": "a - 3*t",
+      "multiplier_terms": 49
+    },
+    "unit": {
+      "target": "1",
+      "multiplier_terms": 92
+    }
+  },
+  "R34_dependency": false,
+  "no_division_by_a_minus_5_needed_for_unit_certificate": true,
+  "coverage_limit": "No conclusion for other h/d branches or coefficient-boundary charts"
+}

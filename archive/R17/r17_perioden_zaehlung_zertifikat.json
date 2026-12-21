@@ -1,0 +1,103 @@
+{
+  "round": "R17",
+  "S_indices": [
+    0,
+    1,
+    4
+  ],
+  "Gram_S": [
+    [
+      "1/6",
+      "-29/18",
+      "-29/18"
+    ],
+    [
+      "-29/18",
+      "1/6",
+      "193/6"
+    ],
+    [
+      "-29/18",
+      "193/6",
+      "1/6"
+    ]
+  ],
+  "det_Gram_S": "-512/81",
+  "det_full_Gram": "32768/243",
+  "S_orthogonal_complement_basis": [
+    [
+      "29/2",
+      "29"
+    ],
+    [
+      "1/2",
+      "0"
+    ],
+    [
+      "0",
+      "2"
+    ],
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "standard_isotropic_plane_rank": 2,
+  "standard_restriction_rank": 2,
+  "standard_target_line": [
+    1,
+    0,
+    0
+  ],
+  "exact_norm_polynomial": "a**2/6 + 29*a*u/9 - 64*d**2 - 64*d*u + u**2/6",
+  "norm_lower_coefficient_given_R15_A_bound": "7873/56454",
+  "height_conclusion": "H=a<3*sqrt(Q) for primitive rational Hodge lines on (0,1)",
+  "height_examples": [
+    {
+      "primitive": [
+        49,
+        -2,
+        1
+      ],
+      "projective_height": 49,
+      "coordinatewise_affine_height": 49
+    },
+    {
+      "primitive": [
+        100,
+        -11,
+        2
+      ],
+      "projective_height": 100,
+      "coordinatewise_affine_height": 50
+    },
+    {
+      "primitive": [
+        1001,
+        -31,
+        17
+      ],
+      "projective_height": 1001,
+      "coordinatewise_affine_height": 1001
+    },
+    {
+      "primitive": [
+        997,
+        -991,
+        31
+      ],
+      "projective_height": 997,
+      "coordinatewise_affine_height": 997
+    }
+  ],
+  "all_exact_assertions_passed": true,
+  "limits": [
+    "Pila--Wilkie bounds distinct rational projective lines/parameters, not their integral multiples.",
+    "No rational point is found or excluded by the asymptotic estimate alone.",
+    "The external monodromy and counting theorems are not formalized."
+  ]
+}

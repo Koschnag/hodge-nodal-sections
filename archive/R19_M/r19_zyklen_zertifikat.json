@@ -1,0 +1,138 @@
+{
+  "status": "all_exact_assertions_passed",
+  "sympy_version": "1.14.0",
+  "p3_equations": [
+    "x3-x4-kappa*(x0-x1)",
+    "x3-x5-kappa*(x0-x2)"
+  ],
+  "p3_restriction_at_t0": "k**6*x**6 + k**6*y**6 + k**6*z**6 - 6*k**3*psi*x**2*y**2*z**2 + x**6 + y**6 + z**6",
+  "p3_first_transverse_jet": "6*k**2*(k**3*x**5 + k**3*y**5 + k**3*z**5 - psi*x**2*y**2*z - psi*x**2*y*z**2 - psi*x*y**2*z**2)",
+  "conic_factorization_checks": [
+    {
+      "eta": "1",
+      "residue": "0"
+    },
+    {
+      "eta": "omega",
+      "residue": "0"
+    },
+    {
+      "eta": "omega**2",
+      "residue": "0"
+    }
+  ],
+  "critical_u_polynomial_at_psi_5_over_3": "27*u**6 + 81*u**4 - 1000*u**3 + 81*u**2 + 27",
+  "critical_u_factorization": "(u - 3)*(3*u - 1)*(9*u**4 + 30*u**3 + 118*u**2 + 30*u + 9)",
+  "critical_quartic_discriminant": 108591840000,
+  "critical_quartic_discriminant_square_class": 19,
+  "critical_quartic_discriminant_square_multiplier": 75600,
+  "obstruction_elimination_resultant": "-(psi - 1)*(psi + 1)*(psi**2 - psi + 1)*(psi**2 + psi + 1)",
+  "explicit_first_jet_obstructions": [
+    {
+      "conic_pair": [
+        0,
+        1
+      ],
+      "point": [
+        "1",
+        "-omega**2",
+        "omega"
+      ],
+      "kappa_cubed": "3",
+      "first_jet": "-16*k**2*omega"
+    },
+    {
+      "conic_pair": [
+        0,
+        1
+      ],
+      "point": [
+        "1",
+        "-omega**2",
+        "omega"
+      ],
+      "kappa_cubed": "1/3",
+      "first_jet": "16*k**2*omega"
+    },
+    {
+      "conic_pair": [
+        0,
+        2
+      ],
+      "point": [
+        "1",
+        "-omega",
+        "omega**2"
+      ],
+      "kappa_cubed": "3",
+      "first_jet": "16*k**2*omega + 16*k**2"
+    },
+    {
+      "conic_pair": [
+        0,
+        2
+      ],
+      "point": [
+        "1",
+        "-omega",
+        "omega**2"
+      ],
+      "kappa_cubed": "1/3",
+      "first_jet": "-16*k**2*omega - 16*k**2"
+    },
+    {
+      "conic_pair": [
+        1,
+        2
+      ],
+      "point": [
+        "1",
+        "1",
+        "1"
+      ],
+      "kappa_cubed": "3",
+      "first_jet": "24*k**2"
+    },
+    {
+      "conic_pair": [
+        1,
+        2
+      ],
+      "point": [
+        "1",
+        "1",
+        "1"
+      ],
+      "kappa_cubed": "1/3",
+      "first_jet": "-24*k**2"
+    }
+  ],
+  "degenerate_t0_corner_jets": [
+    "6*k**5",
+    "6*k**5",
+    "6*k**5"
+  ],
+  "segre_surface_generators": [
+    "x0*x4-x1*x3",
+    "x0*x5-x2*x3",
+    "x1*x5-x2*x4",
+    "sum(xi**6)-10*product(xi)"
+  ],
+  "segre_class_on_smooth_sextic": "3*h^2",
+  "segre_primitive_G_average": "0",
+  "K3_equation_at_psi_5_over_3": "-10*U*V*q0*q1*q2 + (U**2 + V**2)*(q0**3 + q1**3 + q2**3)",
+  "K3_map": {
+    "q_i": "p_i^2",
+    "U": "a^3",
+    "V": "b^3",
+    "generic_degree": 12
+  },
+  "K3_singularity_elimination_resultant": "-64*(psi - 1)*(psi + 1)*(psi**2 - psi + 1)*(psi**2 + psi + 1)",
+  "scope": [
+    "Universal proofs require psi != 0 and psi^6 != 1.",
+    "P3 irreducibility concerns only the stated one-parameter family and its symmetry images.",
+    "The determinantal surface is irreducible and has zero primitive G-average.",
+    "The occurrence of sqrt(19) does not identify a Betti/Asai correspondence.",
+    "No new nonzero invariant Hodge cycle or counterexample is claimed."
+  ]
+}
