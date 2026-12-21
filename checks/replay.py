@@ -67,6 +67,7 @@ def main():
     parser.add_argument("--family", action="store_true", help="include the full polynomial family check (C17, GMP)")
     parser.add_argument("--conic", action="store_true", help="add four jet ranks (C++17, FLINT 3)")
     parser.add_argument("--dihedral", action="store_true", help="add AA (Singular and PARI/GP)")
+    parser.add_argument("--surface", action="store_true", help="explicit sextic surfaces and plane tests (Singular)")
     parser.add_argument("--catalog", action="store_true", help="regenerate the 42 cubic nets in AD")
     parser.add_argument("--lean", action="store_true", help="also use the selected Lean 4 toolchain")
     args = parser.parse_args()
@@ -81,7 +82,7 @@ def main():
                  "elliptic_rank", "marked_obstruction", "period_square",
                  "three_summands", "fermat_sum", "nodal_sums",
                  "nodal_separator", "coordinate_section", "ci_projection", "ci_trace",
-                 "invariant_lattice", "averaged_triples", "smoothing_twists"):
+                 "invariant_lattice", "averaged_triples", "smoothing_twists", "split_conic"):
         python(HERE / (name+".py"))
     if args.full:
         python(HERE / "dwork.py")
@@ -103,6 +104,8 @@ def main():
     if args.dihedral:
         python(HERE / "dihedral_exclusion.py", markers=("Prime 839,", "Prime 3329,",
                                                         "cross determinants verified."))
+    if args.surface:
+        python(HERE / "split_surface.py", markers=("Both degree-84 signs", "D_5 = 216.", "Projected square 456"))
     if args.catalog:
         python(HERE / "split_catalog.py", markers=("All 42 split cubic complete-intersection orbits reproduced.",))
     if args.lean:

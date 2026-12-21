@@ -2,6 +2,8 @@
 
 **Research draft · 21 December 2026 · AI-assisted, unrefereed.** [Exact plane and norm computations](../checks/invariant_lattice.py) · [High-degree smoothing](high-degree-smoothing.md) · [Consequences for small sums](averaged-triples.md)
 
+**Later check.** The [explicit sign surfaces](split-surface.md) give the projected square and the same integral lattice by a [direct computation on the special fiber](surface-pairings.md). The integral link lift below additionally supplies an integral algebraic representative of the primitive generator.
+
 ## 1. Statement and inputs
 
 Let $X\subset\mathbf P^5_{\mathbf C}$ be given by $\sum z_i^6=10\prod z_i$, with $h$ the hyperplane class, $H=h^2$ and $H^2=6$. Write $G$ for the product-one diagonal sixth roots modulo scalars, of order $1296$. Let $P$ be the group average followed by orthogonal projection away from $H$. Write $\mathrm{Hdg}^4(X,\mathbf Z)$ for integral cohomology classes of type $(2,2)$.

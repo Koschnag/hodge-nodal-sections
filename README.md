@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Equations for two degree-84 surfaces
+
+[Surface equations and irreducibility](research/split-surface.md) · [Direct intersections and integral lattice](research/surface-pairings.md) · [Rank-four bundle and support test](research/surface-bundle.md) · [Conic check](checks/split_conic.py) · [Ideal and plane check](checks/split_surface.py)
+
+On the coefficient-ten Dwork sextic we give two explicit sign ideals over the rationals. Their surfaces have degree **84** each. On the smooth reduction at five, one sign meets a fixed plane with intersection number 18 and the other with 10. The resulting detector values are **216 and −216**. Computing the pairings on 60 planes recovers the invariant square **456** independently of the earlier nodal periods. The two sign cycles together have zero primitive part.
+
+The computed resolution gives an algebraic rank-four bundle whose second Chern class has the desired nonzero projection. A separate period criterion tests a proposed nodal support. The construction uses the special equations of this fourfold. A method producing the first algebraic representative from arbitrary rational Hodge data is still missing.
+
 ## An integral generator and smooth representatives
 
 [The invariant lattice](research/invariant-lattice.md) · [One smooth representative at each high degree](research/high-degree-smoothing.md) · [Restrictions on small sums](research/averaged-triples.md) · [Plane test](checks/invariant_lattice.py) · [Twist arithmetic](checks/smoothing_twists.py) · [Triple test](checks/averaged_triples.py)
@@ -212,14 +220,14 @@ The [annotated archive](archive/README.md) links the reports, proof attempts, co
 
 ## Reproduce the checks
 
-The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH the arithmetic for AI–AL and the inverse tests in the research log. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. The geometric arguments and external theorems require separate mathematical review.
+The first command runs the shorter supplement checks, including X, the repeated marks of Y, AB, AC, the supplied catalogue in AD, AF, AG, AH the arithmetic for AI–AL and the inverse tests in the research log. Add `--catalog` to regenerate the complete list in AD from scratch. The second adds Notes I–IV and selected archive checks with PARI/GP and a C17 compiler named `cc`. The third includes W, which requires the GMP development library and about 1 GiB of available memory. To run W alone use `python3 -B checks/three_parameters.py`. Set `FAMILY_OPENMP=1 OMP_NUM_THREADS=4` for optional parallel compilation and execution with a compiler supporting OpenMP. The fourth adds the conic ranks in Z and needs a C++17 compiler (`c++` or `CXX`) plus FLINT 3 and GMP development libraries. Add `--dihedral` to any command for AA, which needs Singular and PARI/GP. Add `--surface` to run the two sign ideals, graded resolution and 60 plane pairs with Singular. The geometric arguments and external theorems require separate mathematical review.
 
 ~~~sh
 python3 -B checks/replay.py
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family
 OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --full --archive --family --conic
-OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --archive --dihedral --catalog
+OPENBLAS_NUM_THREADS=1 python3 -B checks/replay.py --archive --dihedral --catalog --surface
 ~~~
 
 Python 3.12 was used with the package versions in [requirements.txt](requirements.txt). From a clean environment at the repository root run

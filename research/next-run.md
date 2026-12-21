@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — produce the initial algebraic cycle from Hodge data
+## Current priority — extend the explicit surface construction
+
+[Sign ideals](split-surface.md) · [Direct projection](surface-pairings.md) · [Bundle and period criterion](surface-bundle.md)
+
+1. The degree-84 sign surfaces give opposite primitive classes. The direct plane calculation gives square 456 without the earlier residue formula. The twelve translates of one sign give an explicit integral cycle with primitive part twice the invariant generator. Seek a direct ideal or integral combination with primitive part the generator itself. The integral link lift gives existence by a different argument.
+2. On the resolved threefold compare the two sign surfaces at the exceptional quadrics. Test which divisorial sheaves admit a square root after adding ambient and exceptional terms. A solution must track the integral classes in the Picard group and their actual sections.
+3. For other hypersurfaces try the projected nodal criterion before attempting bundle resolutions. Search for auxiliary sections whose node evaluations survive the Jacobian relations. For six-line double covers, derive further splitting curves by pairing branch factors and test their fields of definition.
+4. The rank-four bundle here is obtained from a specific ideal. Producing the ideal or bundle from general Hodge data remains the central open problem. The twenty-five three-term complete intersection patterns remain a separate restricted search.
+
+## Earlier search for an initial algebraic cycle from Hodge data
 
 [Invariant integral classes](invariant-lattice.md) · [High-degree smoothing](high-degree-smoothing.md) · [Remaining triples](averaged-triples.md)
 
