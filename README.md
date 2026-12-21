@@ -5,6 +5,14 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Recovering a complete intersection and testing first-order motion
+
+[Period ideal and its square](research/period-square.md) · [The reduced obstruction space](research/reduced-obstruction.md) · [Two contrasting examples](research/obstruction-examples.md) · [Recovery checks](checks/period_square.py) · [Motion checks](checks/marked_obstruction.py)
+
+The proposed inverse criterion for a smooth hypersurface uses a complete-intersection period ideal and membership of the equation in its ordinary square. It recovers a single projective complete-intersection class up to scale, when the test succeeds. A fixture recovers three quadrics without a linear annihilator. A rational sum of planes fails the square test. The earlier coefficient-ten ranks rule out a single complete intersection there and would require at least three summands in any such decomposition.
+
+A separate calculation identifies which node-value obstructions are tested by infinitesimal periods. Two sets of sixteen marked points on the same equation give the same primitive line but different first-order lifting behavior. In a sextic example with **439 marked nodes** the nineteen-dimensional obstruction pairing is perfect. These are local results with known supports. General existence remains open.
+
 ## Rank growth and the obstruction to moving marked points
 
 [First-order identity and trace on a support](research/marked-motion.md) · [Arbitrarily long rank plateaus](research/elliptic-plateaus.md) · [Four independent rows](research/elliptic-symbols.md) · [Exact checks](checks/elliptic_rank.py)

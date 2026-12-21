@@ -6,6 +6,8 @@ We study a linear functional obtained by evaluating a first-jet symbol on a fini
 
 For context, the prolongation construction occurs in [Green and Griffiths, §4.4.2](https://publications.ias.edu/sites/default/files/acycles1%28609%29.pdf#page=31). The identification of the infinitesimal period map with Kodaira–Spencer contraction is classical, see [Carlson, Green, Griffiths and Harris, §2(a)](https://publications.ias.edu/sites/default/files/infinitesI.pdf#page=35). We claim no priority.
 
+**Clarification on choices.** In §2 a chosen last term gives a functional on the value cokernel. Varying that representative can change the functional on the full cokernel. The [reduced value spaces](reduced-obstruction.md) give the canonical pairing and explain why it is well defined on actual obstruction vectors.
+
 ## 1. The first-jet quotient, with a choice of sign
 
 Let $X$ be smooth complex projective of dimension $2p$, $p\ge2$, and $L$ a very ample line bundle. Write

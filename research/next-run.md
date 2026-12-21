@@ -2,7 +2,16 @@
 
 **21 December 2026 · AI-assisted, unrefereed.** The earlier run started from [a0adf34](https://github.com/Koschnag/hodge-nodal-sections/commit/a0adf34eeaaef7d01799825be327b9cccb685448). The original allocation and the coefficient formulas are retained below for reproducibility.
 
-## Current priority — escaping the first-order obstruction
+## Current priority — sums of classes and the next inverse test
+
+[Period-square criterion](period-square.md) · [Canonical obstruction quotient](reduced-obstruction.md) · [Examples](obstruction-examples.md)
+
+1. Audit the degree-balance argument for the period ideal, especially middle-degree generators and specialization of scheme cycles. Check whether a stronger result already appears in work on reconstruction of complete intersections.
+2. On the coefficient-ten fourfold the middle ranks 300 and 306 each exceed twice the single complete-intersection maximum 141. Test necessary conditions for three summands using the lower moment matrices and the equations for each candidate summand. An exclusion of three summands would still leave arbitrary sums and non-complete-intersection cycles open.
+3. For an input with no supplied support, search for a finite set and section satisfying the reduced obstruction pairing. Require the candidate to reproduce the target functional, including directions outside the image of infinitesimal variation. The two sixteen-point examples show why equality of class lines does not imply equality of liftability.
+4. Distinguish formal inversion at a known flag from global construction of a first flag. Investigate ramified lifts before discarding a candidate on a failed first-order motion. Maintain the positive nineteen-dimensional test and the distinct two-dimensional example as controls.
+
+## Earlier plan for first-order obstructions
 
 [Two Koszul calculations](marked-motion.md) · [Rank growth in a family](elliptic-plateaus.md) · [Explicit mixed directions](elliptic-symbols.md)
 
