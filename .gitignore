@@ -6,3 +6,5 @@ __pycache__/
 *.log
 *.synctex.gz
 .DS_Store
+
+.hodge-runs/

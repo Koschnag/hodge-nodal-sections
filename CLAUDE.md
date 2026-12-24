@@ -2,6 +2,10 @@
 
 This is a research notebook. The general rational Hodge conjecture is open. Treat repository proofs as proposals requiring independent scrutiny.
 
+## Research rounds
+
+[Run a Claude, ChatGPT or hybrid round](research/orchestration.md) to draft, critique and revise a proof attempt. Each stage uses a fresh session. Running `python3 tools/orchestrate.py --mode hybrid` prepares the first prompt locally. Add `--execute` to invoke the signed-in CLIs.
+
 ## Start a general proof attempt
 
 Read [the handoff](research/claude-handoff.md) first. Follow its fourfold experiment before generalizing. The separate [Dwork plan](research/next-run.md) concerns a special family. Open the linked sections as needed. Avoid loading the archive or running the full replay by default.

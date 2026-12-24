@@ -5,6 +5,10 @@ These research notes give a construction when suitable algebraic representatives
 
 **Status** — Unrefereed, AI-assisted mathematical drafts. The general rational Hodge conjecture remains open. The new nodal quadric argument concerns one invariant line on a specific fourfold. No proof of the general existence statement is claimed.
 
+## Research rounds
+
+[Run a Claude, ChatGPT or hybrid round](research/orchestration.md) to draft, critique and revise a proof attempt. Each stage uses a fresh session. Running `python3 tools/orchestrate.py --mode hybrid` prepares the first prompt locally. Add `--execute` to invoke the signed-in CLIs.
+
 ## A local construction and a global obstruction
 
 [Nine nodes at each shared point](research/collision-model.md) · [Bounds for other collision patterns](research/collision-bounds.md) · [Checker](checks/collision_model.py) · [Next run](research/next-run.md)
