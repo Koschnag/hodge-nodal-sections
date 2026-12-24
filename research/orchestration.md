@@ -37,10 +37,14 @@ python3 tools/orchestrate.py --mode hybrid --execute \
 
 Use `--task "Check the marked-node pairing in dimension four"` for a narrower question. Each CLI starts in a fresh temporary directory. Claude built-in tools are disabled and Codex runs in a read-only sandbox. The research context comes from the committed versions of the handoff, first jets, marked circuits and detection in families at HEAD. Review those inputs and the task before sharing. Hybrid mode sends the draft to OpenAI and the critique back to Anthropic. Keep private data out of prompts and answers.
 
+## Model selection and refusals
+
+The manifest records the requested model. When using the web app, record the model shown on the actual answer, including any automatic switch. A CLI refusal can be a false positive on legitimate algebraic geometry. Keep the affected stage pending and use the provider's feedback channel. Do not treat a refusal as a research result. See [Anthropic's explanation of Opus model switching and feedback](https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-models).
+
 ## Review and recovery
 
 Each run has a unique directory with a manifest, frozen context, prompts and successive answers. Git ignores the directory. Resume with its ID to reuse the original settings and completed stages. You can switch between manual and CLI execution at any stage. An interrupted provider call may have consumed usage. Inspect the last prompt before explicitly retrying. Changing an earlier answer after generating its successor prompt requires a fresh run.
 
-Check mathematical claims against the source texts. Run the [arithmetic controls](../CLAUDE.md) separately. Promote only reviewed material to a new note under `research/` with the source commit, actual models, precise hypotheses, checks and unresolved steps. The runner never commits, pushes or submits results.
+Check mathematical claims against the source texts. Run the [arithmetic controls](../CLAUDE.md) separately. Promote only reviewed material to a new note under `research/` with the source commit, actual models, precise hypotheses, checks and unresolved steps. The runner only prepares drafts. A Git-enabled Claude session may independently review and publish substantive progress on `research/claude` under the [publication instructions](../CLAUDE.md#publish-substantive-progress).
 
 For offline regression tests run `python3 tools/test_orchestrate.py`.

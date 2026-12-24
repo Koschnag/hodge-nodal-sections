@@ -112,12 +112,22 @@ def invoke(provider, model, effort, prompt, cwd):
                    "-c", f'model_reasoning_effort="{effort}"', "-"]
     result = subprocess.run(command, cwd=cwd, input=prompt, text=True,
                             capture_output=True, timeout=3600)
+    payload = None
+    if provider == "claude" and not result.returncode:
+        payload = json.loads(result.stdout)
+    if provider == "claude" and (result.returncode or payload.get("is_error")):
+        # A safeguard refusal can be wrapped in a JSON result with subtype "success".
+        message = (result.stdout + result.stderr).lower()
+        if "safeguard" in message and ("flagged" in message or "blocked" in message):
+            category = " (cybersecurity)" if "cybersecurity" in message else ""
+            raise SystemExit(f"Claude declined the request under its safeguards{category}. "
+                             "For a benign research request, report a possible false positive "
+                             "to Anthropic. No automatic retry or model switch.")
     if result.returncode:
         raise SystemExit(f"{provider} exited with {result.returncode}. Check model access, "
                          "CLI version and usage limits. No automatic retry.")
     answer = result.stdout
     if provider == "claude":
-        payload = json.loads(answer)
         if payload.get("is_error") or payload.get("subtype") != "success":
             raise SystemExit("Claude returned an unsuccessful result.")
         answer = payload.get("result")

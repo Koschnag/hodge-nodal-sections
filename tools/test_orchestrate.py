@@ -81,6 +81,18 @@ class ResearchRound(unittest.TestCase):
                          ["claude", "codex", "codex", "claude"])
         self.assertEqual((folder / "3-revision.md").read_text(), "answer-4\n")
 
+    def test_claude_safeguard_refusal_is_not_a_draft(self):
+        message = "API Error: safeguards flagged this message for a cybersecurity topic."
+        failure = subprocess.CompletedProcess([], 1, json.dumps(
+            dict(subtype="success", is_error=True, result=message)), "")
+        with patch.object(runner, "preflight"), patch.object(subprocess, "run",
+                                                             return_value=failure) as call:
+            with self.assertRaisesRegex(SystemExit, "safeguards.*cybersecurity"):
+                self.cli("--mode", "claude", "--execute")
+        self.assertEqual(call.call_count, 1)
+        folder, = self.runs.iterdir()
+        self.assertFalse((folder / "1-draft.md").exists())
+
     def test_preflight_before_generation(self):
         os.environ["OPENAI_API_KEY"] = "fixture"
         with self.assertRaisesRegex(SystemExit, "subscription environment"):
