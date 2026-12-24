@@ -8,6 +8,8 @@ Read [nodal link norms §§1–9](nodal-link-norms.md) and its [exact checks](..
 
 Use Opus 5.6 at extra-high effort for the main pass. Ask a fresh read-only `hodge-referee` for adversarial review of a candidate result. If the referee finds a substantive gap, the proof is disputed, or a decisive inference requires a more capable model, ask `hodge-escalation` once for independent analysis by Fable 5.2. If the repository agents were not loaded at session start, use the Agent tool with the corresponding model aliases `opus` and `fable` and the same review instructions. Use the stronger model for the hard inference, then revise and verify the result. Inspect the actual model recorded by the runtime when available. Model selection is a request, and the platform may apply its own availability or safeguard rules.
 
+Start each scheduled session on the configured Opus 5.6 model. If the main session switches to an older model, record the change. At the next distinct review stage, request the fresh `hodge-referee` with its pinned Opus 5.6 model even if the primary session is still on 5.5. Pass only the candidate argument and relevant sources. Respect any refusal or fallback in that review. Do not retry the same blocked request, restart a running session or spend extra usage just to change its model. Report the actual model if known and distinguish a requested model from a confirmed one.
+
 If the stronger review is unavailable or inconclusive, retain only the conclusions you can justify. Do not retry a safeguard refusal in a loop. A repeated gap, a routine status update, or an unverified claim does not justify a public commit. If blocked, record the precise blocker in the run summary.
 
 ## Publication
